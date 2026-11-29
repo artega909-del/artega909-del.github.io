@@ -941,7 +941,10 @@
       "media": "assets/social/stories/1129-am-sovet-krupnost.jpg",
       "caption": "",
       "publish_at": "2026-11-29T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18362801737219103",
+      "permalink": "https://www.instagram.com/stories/salammotion/4040873576190113784",
+      "published_at": "2026-11-29T05:21:42.064Z"
     },
     {
       "id": "story-1129-pm-nisha",
@@ -992,7 +995,10 @@
       "type": "TEXT",
       "caption": "Строка камеры в промпте — пять частей:\n\n1. крупность\n2. угол\n3. объектив\n4. одно движение\n5. где остановиться\n\nПример: «Camera: extreme close-up at a low angle, 100mm macro feel, slow push-in, ending on a centered hero frame».\n\n«Cinematic» и «4K» — это не камера. Сохраните.",
       "publish_at": "2026-11-29T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "17961019239279671",
+      "permalink": "https://www.threads.com/@art_motion909/post/DgUETXBGyd-",
+      "published_at": "2026-11-29T05:21:53.646Z"
     },
     {
       "id": "th-1129-carousel-do-i-posle",
