@@ -2269,7 +2269,10 @@
       "media": "assets/social/en-s-describe-clean/01.jpg",
       "caption": "Describe the clean frame first 💡\nNegatives work unevenly across models. Say what you want before what you don't.\n\nBad: \"no text, no logo, no extra fingers\"\nBetter: \"clean unbranded frame, natural relaxed hands\"\n\nSave this.\n\n#aivideo #promptengineering #aifilmmaking #contentcreator #aitips",
       "publish_at": "2026-12-04T17:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "17941896294124437",
+      "permalink": "https://www.instagram.com/p/DgiOlnDDTei/",
+      "published_at": "2026-12-04T17:21:05.933Z"
     },
     {
       "id": "en-th-s-describe-clean",
@@ -2279,7 +2282,10 @@
       "type": "TEXT",
       "caption": "Describe the clean frame first\n\nNegatives work unevenly across models. Say what you want before what you don't.\n\nBad: \"no text, no logo, no extra fingers\"\nBetter: \"clean unbranded frame, natural relaxed hands\"",
       "publish_at": "2026-12-04T17:12:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18141235339640815",
+      "permalink": "https://www.threads.com/@artega.videodesigner/post/DgiOmtSFGjy",
+      "published_at": "2026-12-04T17:21:22.900Z"
     },
     {
       "id": "en-ig-s-why-built",
