@@ -2,7 +2,8 @@
   {
     "channel": true,
     "description": "Salam Motion — рекламные ролики из одной фразы. Пишете идею, ИИ раскладывает её на сценарий по секундам и генерирует видео.\n\nЗдесь: шортсы и примеры рекламы для бизнеса, разборы промптов, мультфильмы и короткие истории, сделанные нейросетями.\n\n🏆 Победитель регионального этапа Startup World Cup (Ашхабад, 2026), участник финала в Сан-Франциско.\n\nПопробовать: salammotion.com\n\nSalam Motion turns one phrase into a video ad: AI writes a shot-by-shot script and generates the video.",
-    "keywords": "Salam Motion \"ИИ реклама\" нейросети \"видео из фразы\" \"AI video\" \"AI ads\""
+    "keywords": "Salam Motion \"ИИ реклама\" нейросети \"видео из фразы\" \"AI video\" \"AI ads\"",
+    "applied": "2026-12-04T10:42:58.951Z"
   },
   {
     "idHash": "bf4535e94e9dc0cb",
@@ -24,7 +25,8 @@
     ],
     "privacy": "public",
     "thumbnail": "social-bot/yt-thumbs/eralash-po-turkmenski.jpg",
-    "ai": true
+    "ai": true,
+    "applied": "2026-12-04T10:43:03.195Z"
   },
   {
     "idHash": "3c374a1480b377b3",
@@ -46,7 +48,8 @@
     ],
     "privacy": "public",
     "thumbnail": "social-bot/yt-thumbs/yartygulak.jpg",
-    "ai": true
+    "ai": true,
+    "applied": "2026-12-04T10:43:06.373Z"
   },
   {
     "id": "0iLliZl2k68",
@@ -64,6 +67,7 @@
       "ai video",
       "salam motion"
     ],
-    "ai": true
+    "ai": true,
+    "applied": "2026-12-04T10:43:07.273Z"
   }
 ]
