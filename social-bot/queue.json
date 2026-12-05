@@ -4033,6 +4033,66 @@
       "caption": "Спасибо, что были с нами в 2026 году.\n\nЗа этот год Salam Motion стал победителем регионального этапа Startup World Cup в Ашхабаде, вышел в финал в Сан-Франциско и занял 2 место на AICA Awards.\n\nЧто разобрать в 2027? С наступающим!",
       "publish_at": "2026-12-31T05:10:00Z",
       "status": "scheduled"
+    },
+    {
+      "id": "tt-phrase-restaurant",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "assets/salam-shorts-phrase-restaurant-ru.mp4",
+      "caption": "Одна фраза → реклама ресторана 🍽\nЯ написал одну фразу — ИИ расписал сценарий по кадрам и сгенерировал видео. Без съёмки.\n\nХотите такую рекламу для своего бизнеса? Напишите РЕКЛАМА в комментариях.\nВидео сгенерировано ИИ.\n\n#ии #нейросети #реклама #видеореклама #salammotion",
+      "publish_at": "2026-12-05T05:47:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-sm-flowers",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "assets/salam-shorts-sm-flowers-ru.mp4",
+      "caption": "Как из одной фразы получается реклама цветочного магазина 💐\nФраза → сценарий по секундам → видео.\n\nНапишите РЕКЛАМА — покажу, как сделать такую же.\nИнтерфейс показан схематично. Сценарий и видео сделаны ИИ.\n\n#ии #нейросети #реклама #видеореклама #salammotion",
+      "publish_at": "2026-12-06T08:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-phrase-lemonade",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "assets/salam-shorts-phrase-lemonade-ru.mp4",
+      "caption": "Этот лимонад никто не снимал 🍋\nЛёд, ягоды и лимонад собираются в стакан сами — каждый кадр сгенерировал ИИ.\n\nНапишите РЕКЛАМА — сделаем такую для вашего товара.\nВидео сгенерировано ИИ.\n\n#ии #нейросети #реклама #видеореклама #salammotion",
+      "publish_at": "2026-12-07T08:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-sm-restaurant",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "assets/salam-shorts-sm-restaurant-ru.mp4",
+      "caption": "Фраза → сценарий → реклама ресторана за минуту 🎬\nМакро соуса, пинцет, взгляд шефа, наезд на тарелку — всё из одной фразы.\n\nНапишите РЕКЛАМА в комментариях.\nИнтерфейс показан схематично. Сценарий и видео сделаны ИИ.\n\n#ии #нейросети #реклама #видеореклама #salammotion",
+      "publish_at": "2026-12-08T08:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-phrase-flowers",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "assets/salam-shorts-phrase-flowers-ru.mp4",
+      "caption": "Одна фраза → реклама цветочного магазина 💐\nФлорист собирает букет пионов. Никто ничего не снимал — всё сделал ИИ.\n\nНапишите РЕКЛАМА — сделаем такую для вашего бизнеса.\nВидео сгенерировано ИИ.\n\n#ии #нейросети #реклама #видеореклама #salammotion",
+      "publish_at": "2026-12-09T08:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-sm-lemonade",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "assets/salam-shorts-sm-lemonade-ru.mp4",
+      "caption": "Предметная съёмка без съёмки: лимонад из одной фразы 🍹\nОдна фраза → сценарий по секундам → видео, где продукт собирается в воздухе.\n\nНапишите РЕКЛАМА в комментариях.\nИнтерфейс показан схематично. Сценарий и видео сделаны ИИ.\n\n#ии #нейросети #реклама #видеореклама #salammotion",
+      "publish_at": "2026-12-10T08:00:00Z",
+      "status": "scheduled"
     }
   ]
 }
