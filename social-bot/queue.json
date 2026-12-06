@@ -3297,7 +3297,10 @@
       "media": "assets/social/stories/1206-am-sovet-teni.jpg",
       "caption": "",
       "publish_at": "2026-12-06T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "17930180118204409",
+      "permalink": "https://www.instagram.com/stories/salammotion/4045947080798709264",
+      "published_at": "2026-12-06T05:21:50.079Z"
     },
     {
       "id": "story-1206-pm-restoran",
@@ -3828,7 +3831,10 @@
       "type": "TEXT",
       "caption": "Ресторанам реклама нужна каждую неделю: новое блюдо, бизнес-ланч, праздники. Съёмка каждый раз — дорого.\n\nПлан ИИ-ролика на 22 секунды: огонь → соус → готовая тарелка → гость → блюдо в пару. Пять клипов, одна идея.\n\nКакую нишу расписать следующей? Напишите в ответах.",
       "publish_at": "2026-12-06T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "17916658743664248",
+      "permalink": "https://www.threads.com/@art_motion909/post/DgmF4eNkaAX",
+      "published_at": "2026-12-06T05:22:06.902Z"
     },
     {
       "id": "th-1207-text",
