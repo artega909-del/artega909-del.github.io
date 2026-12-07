@@ -2368,7 +2368,10 @@
       "media": "assets/social/en-s-settings-not-prompt/01.jpg",
       "caption": "Format goes in settings, not the prompt 💡\nAspect ratio, length and quality live in the interface. In the text they just add noise.\n\nBad: \"vertical 9:16 8 seconds 4K\"\nBetter: \"Close-up: steam rising from the cup…\" + 9:16, 8 s in settings\n\nSave this.\n\n#aivideo #promptengineering #aifilmmaking #contentcreator #aitips",
       "publish_at": "2026-12-07T17:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "17991372236885899",
+      "permalink": "https://www.instagram.com/p/Dgp9BBKj4kY/",
+      "published_at": "2026-12-07T17:21:38.262Z"
     },
     {
       "id": "en-th-s-settings-not-prompt",
@@ -2378,7 +2381,10 @@
       "type": "TEXT",
       "caption": "Format goes in settings, not the prompt\n\nAspect ratio, length and quality live in the interface. In the text they just add noise.\n\nBad: \"vertical 9:16 8 seconds 4K\"\nBetter: \"Close-up: steam rising from the cup…\" + 9:16, 8 s in settings",
       "publish_at": "2026-12-07T17:12:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18112833956254075",
+      "permalink": "https://www.threads.com/@artega.videodesigner/post/Dgp9DVRGvyO",
+      "published_at": "2026-12-07T17:21:50.451Z"
     },
     {
       "id": "en-ig-s-pod-skincare",
