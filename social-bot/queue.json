@@ -3338,7 +3338,10 @@
       "media": "assets/social/stories/1207-am-sovet-material.jpg",
       "caption": "",
       "publish_at": "2026-12-07T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18110428109548630",
+      "permalink": "https://www.instagram.com/stories/salammotion/4046671706114887617",
+      "published_at": "2026-12-07T05:21:33.473Z"
     },
     {
       "id": "story-1207-pm-krossovki",
@@ -3861,7 +3864,10 @@
       "type": "TEXT",
       "caption": "Почему в промпте нужны секунды.\n\n«Кроссовок падает, камера облетает» — нейросеть не знает, когда что.\n«0-2s: lands, dust lifts. 2-5s: the camera orbits. 5-8s: it settles» — знает.\n\nТри отрезка на 8 секунд — оптимально.",
       "publish_at": "2026-12-07T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "17992498155107919",
+      "permalink": "https://www.threads.com/@art_motion909/post/DgoqpVCIGN5",
+      "published_at": "2026-12-07T05:21:45.710Z"
     },
     {
       "id": "th-1208-text",
