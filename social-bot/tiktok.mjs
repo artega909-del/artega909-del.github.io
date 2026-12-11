@@ -1,5 +1,6 @@
-// TikTok: загрузка видео черновиком во «Входящие» автора (Content Posting API, режим Upload, scope video.upload).
-// Автор открывает уведомление в TikTok, при желании добавляет звук и нажимает «Опубликовать».
+// TikTok: загрузка черновиком во «Входящие» автора (Content Posting API, режим Upload, scope video.upload).
+// Видео (type DRAFT) приходит без подписи — у API загрузки видео нет поля для текста, подпись вставляет автор.
+// Фото-карусель (type PHOTO_DRAFT) приходит уже с заголовком и подписью. Автор открывает уведомление и нажимает «Опубликовать».
 //
 // Токен. Доступ живёт 2 часа, ключ обновления — 180 дней и меняется при каждом обновлении
 // (старый сразу перестаёт работать). GitHub Secrets бот перезаписать не может, поэтому токены хранятся
@@ -76,7 +77,36 @@ export function chunksFor(size) {
   const chunk = 10 * MB; return { chunk, count: Math.floor(size / chunk) };
 }
 
+// Фото-карусель черновиком (type PHOTO_DRAFT): TikTok сам забирает картинки с GitHub Pages (адрес подтверждён в приложении)
+// и кладёт черновик во «Входящие» уже с заголовком и подписью — автору остаётся добавить звук и нажать «Опубликовать».
+const siteUrl = (m, site) => /^https:\/\//i.test(m) ? m : site + '/' + String(m).replace(/^\/+/, '').split('/').map(encodeURIComponent).join('/');
+export const photoTitle = item => [...String(item.title || String(item.caption || '').split('\n')[0]).trim()].slice(0, 90).join('');
+
+async function publishTikTokPhotos(item, ctx) {
+  const tt = ctx.tt, site = ctx.site || 'https://artega909-del.github.io';
+  const urls = [].concat(item.media).map(m => siteUrl(m, site));
+  for (const url of urls) { // GitHub Pages обновляется не мгновенно: без файлов на сайте ждём следующего запуска
+    const h = await ctx.fetchFn(url, { method: 'HEAD', redirect: 'follow' }).catch(() => null);
+    if (!h || !h.ok) return { skipped: `картинка ещё не на сайте (${h ? h.status : 'нет ответа'}: ${url}), попробую в следующий запуск` };
+  }
+  const init = await tt.call('/v2/post/publish/content/init/', {
+    post_info: { title: photoTitle(item), description: item.caption || '' },
+    source_info: { source: 'PULL_FROM_URL', photo_cover_index: Math.min(Math.max(0, item.cover_index || 0), urls.length - 1), photo_images: urls },
+    post_mode: 'MEDIA_UPLOAD', media_type: 'PHOTO' });
+  if (!init.publish_id) throw new Error('TikTok не вернул номер публикации');
+  let st = {};
+  for (let i = 0; i < (ctx.maxPolls || 60); i++) {
+    st = await tt.call('/v2/post/publish/status/fetch/', { publish_id: init.publish_id });
+    if (['SEND_TO_USER_INBOX', 'PUBLISH_COMPLETE'].includes(st.status)) break;
+    if (st.status === 'FAILED') throw new Error(`TikTok не обработал фото: ${st.fail_reason || 'причина не указана'}`);
+    await ctx.sleep(ctx.pollMs || 5000);
+  }
+  if (!['SEND_TO_USER_INBOX', 'PUBLISH_COMPLETE'].includes(st.status)) throw new Error(`TikTok долго обрабатывает фото (статус ${st.status || 'нет'}), проверьте «Входящие» TikTok позже`);
+  return { media_id: init.publish_id, permalink: null, note: 'фото-черновик во «Входящих» TikTok, подпись уже вставлена: откройте уведомление, добавьте звук и нажмите «Опубликовать»' };
+}
+
 export async function publishTikTok(item, ctx) {
+  if (item.type === 'PHOTO_DRAFT') return publishTikTokPhotos(item, ctx);
   const tt = ctx.tt;
   let bytes = null;
   if (!/^https:\/\//i.test(item.media)) bytes = await readFile(path.join(ctx.repoRoot, item.media)).catch(() => null);
@@ -100,11 +130,20 @@ export async function publishTikTok(item, ctx) {
   return { media_id: init.publish_id, permalink: null, note: 'черновик во «Входящих» TikTok: откройте уведомление, вставьте подпись из caption и нажмите «Опубликовать»' };
 }
 
+const badPath = m => !/^https:\/\//i.test(m) && (/^[a-z][a-z0-9+.-]*:/i.test(m) || m.split('/').includes('..'));
 export function validateTikTok(item, errs) {
-  if (item.type !== 'DRAFT') errs.push('для TikTok type должен быть DRAFT (черновик во «Входящие»)');
-  if (typeof item.media !== 'string' || !/\.(mp4|mov)$/i.test(item.media)) errs.push('для TikTok нужен один файл .mp4 или .mov');
-  else if (!/^https:\/\//i.test(item.media) && (/^[a-z][a-z0-9+.-]*:/i.test(item.media) || item.media.split('/').includes('..'))) errs.push('media: путь внутри репозитория (assets/…) или ссылка https://');
-  if (typeof (item.caption ?? '') !== 'string' || [...(item.caption || '')].length > 2200) errs.push('подпись TikTok: до 2200 символов');
+  if (item.type === 'PHOTO_DRAFT') { // фото-карусель: 1–35 картинок JPG/WEBP, подпись до 4000 знаков, заголовок до 90
+    const m = item.media;
+    if (!Array.isArray(m) || !m.length || m.length > 35 || m.some(x => typeof x !== 'string' || !/\.(jpe?g|webp)$/i.test(x))) errs.push('для фото TikTok нужен список из 1–35 картинок .jpg или .webp');
+    else if (m.some(badPath)) errs.push('media: пути внутри репозитория (assets/…) или ссылки https://');
+    if (typeof (item.caption ?? '') !== 'string' || [...(item.caption || '')].length > 4000) errs.push('подпись фото TikTok: до 4000 символов');
+    if (item.title !== undefined && (typeof item.title !== 'string' || [...item.title].length > 90)) errs.push('title фото TikTok: до 90 символов');
+  } else {
+    if (item.type !== 'DRAFT') errs.push('для TikTok type должен быть DRAFT (видео-черновик) или PHOTO_DRAFT (фото-карусель)');
+    if (typeof item.media !== 'string' || !/\.(mp4|mov)$/i.test(item.media)) errs.push('для TikTok нужен один файл .mp4 или .mov');
+    else if (badPath(item.media)) errs.push('media: путь внутри репозитория (assets/…) или ссылка https://');
+    if (typeof (item.caption ?? '') !== 'string' || [...(item.caption || '')].length > 2200) errs.push('подпись TikTok: до 2200 символов');
+  }
   if (item.account !== undefined && !/^[a-z]{2,10}$/.test(item.account)) errs.push('account: короткое имя аккаунта латиницей, например en');
   if (Number.isNaN(Date.parse(item.publish_at))) errs.push('publish_at: время вида 2026-12-01T09:00:00Z');
   return errs;

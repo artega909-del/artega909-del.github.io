@@ -705,4 +705,32 @@ console.log('ok 30 оформление видео YouTube');
 }
 console.log('ok 31 TikTok');
 
+// 32. TikTok: фото-карусель черновиком — подпись и заголовок уже вставлены; без файлов на сайте запись ждёт
+{
+  const { photoTitle } = await import('./tiktok.mjs');
+  const root = path.join(dir, 'ttroot'); const tEnv = { TIKTOK_CLIENT_KEY: 'ck', TIKTOK_CLIENT_SECRET: 'tt-client-SECRET-xyz', REPO_ROOT: root };
+  let live = false, polls = 0; const calls = [];
+  const h = (method, u, p) => {
+    if (method === 'HEAD') return { status: live ? 200 : 404 };
+    if (u.pathname === '/v2/post/publish/content/init/') return { status: 200, json: { data: { publish_id: 'p_photo~1' }, error: { code: 'ok' } } };
+    if (u.pathname === '/v2/post/publish/status/fetch/') return { status: 200, json: { data: { status: ++polls < 2 ? 'PROCESSING_DOWNLOAD' : 'SEND_TO_USER_INBOX' }, error: { code: 'ok' } } };
+  };
+  const ph = (o = {}) => ({ id: 'ph1', platform: 'tiktok', type: 'PHOTO_DRAFT', media: ['assets/social/x/01.jpg', 'assets/social/x/02.jpg'], caption: 'Первая строка подписи\nВторая #ai', publish_at: new Date(Date.now() - 3600e3).toISOString(), status: 'scheduled', ...o });
+  assert.deepEqual(validate(ph()), []);
+  assert.ok(validate(ph({ media: ['a.mp4'] })).length); assert.ok(validate(ph({ media: [] })).length); assert.ok(validate(ph({ title: 'x'.repeat(91) })).length);
+  assert.ok(validate(ph({ caption: 'я'.repeat(4001) })).length); assert.deepEqual(validate(ph({ caption: 'я'.repeat(3000) })), []);
+  assert.equal(photoTitle(ph()), 'Первая строка подписи'); assert.equal(photoTitle(ph({ title: 'Свой' })), 'Свой');
+  const q = await writeQueue([ph()], 'qph.json');
+  const go = () => main({ mode: 'publish', env: { ...env, ...tEnv }, fetchFn: fakeFetch(h, calls), sleep: async () => {}, queuePath: q, log: () => {} });
+  let s = await go(); assert.deepEqual(s.published, []); assert.equal((await readPosts(q))[0].status, 'scheduled', 'картинок ещё нет на сайте — ждёт');
+  assert.ok(!calls.some(c => c.url.endsWith('/content/init/')));
+  live = true; s = await go(); assert.deepEqual(s.published, ['ph1']);
+  const init = calls.find(c => c.url.endsWith('/content/init/')).params;
+  assert.equal(init.post_mode, 'MEDIA_UPLOAD'); assert.equal(init.media_type, 'PHOTO');
+  assert.equal(init.post_info.description, 'Первая строка подписи\nВторая #ai'); assert.equal(init.post_info.title, 'Первая строка подписи');
+  assert.deepEqual(init.source_info.photo_images, ['https://artega909-del.github.io/assets/social/x/01.jpg', 'https://artega909-del.github.io/assets/social/x/02.jpg']);
+  const saved = (await readPosts(q))[0]; assert.equal(saved.media_id, 'p_photo~1'); assert.match(saved.note, /подпись уже вставлена/);
+}
+console.log('ok 32 TikTok фото');
+
 console.log('\nВсе проверки пройдены');
