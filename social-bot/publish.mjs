@@ -97,6 +97,10 @@ export function validate(item) {
   if (Number.isNaN(Date.parse(item.publish_at))) errs.push('publish_at: время вида 2026-12-01T09:00:00Z');
   if (item.cover_ms !== undefined && !(Number.isInteger(item.cover_ms) && item.cover_ms >= 0)) errs.push('cover_ms: целое число миллисекунд от начала видео (кадр-обложка)');
   if (item.cover_ms !== undefined && item.type !== 'REELS') errs.push('cover_ms бывает только у REELS');
+  if (item.cover !== undefined) { // своя обложка Reels: картинка JPEG из репозитория или https-ссылка
+    if (item.type !== 'REELS' || item.platform === 'threads') errs.push('cover (своя обложка) бывает только у REELS');
+    else if (typeof item.cover !== 'string' || !/\.jpe?g$/i.test(item.cover)) errs.push('cover: картинка .jpg');
+  }
   return errs;
 }
 
@@ -140,7 +144,7 @@ async function checkFiles(item, ctx) {
 async function publishOne(item, ctx) {
   const { api, igId, fetchFn, sleep } = ctx;
   // Файлы должны уже быть доступны по ссылке (GitHub Pages обновляется не мгновенно) — иначе ждём следующего запуска.
-  const files = await checkFiles(item, ctx);
+  const files = await checkFiles(item.cover ? { ...item, media: [].concat(item.media, item.cover) } : item, ctx);
   if (files.bad) return { skipped: `файл пока не доступен по ссылке (${files.bad.status}): ${files.bad.url}` };
   const url = files.urls[0];
   const waitReady = async id => { // ждём, пока Instagram обработает файл
@@ -171,6 +175,7 @@ async function publishOne(item, ctx) {
   } else if (item.type === 'REELS') {
     params.media_type = 'REELS'; params.video_url = url; params.share_to_feed = 'true';
     if (item.cover_ms !== undefined) params.thumb_offset = String(item.cover_ms);
+    if (item.cover) params.cover_url = mediaUrl(item.cover, ctx.site);
   } else if (item.type === 'CAROUSEL') { // сначала каждый слайд отдельно, потом общий контейнер
     const children = [];
     for (const u of files.urls) {

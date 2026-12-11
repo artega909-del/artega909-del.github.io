@@ -6278,6 +6278,159 @@
       "publish_at": "2026-12-11T06:45:00Z",
       "status": "failed",
       "error": "TikTok API 403: url_ownership_unverified — Please review our URL ownership verification rules at https://developers.tiktok.com/doc/content-posting-api-media-transfer-guide/#pull_from_url"
+    },
+    {
+      "id": "tt-reel-g-class",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "assets/social/reels-2026-12/g-class.mp4",
+      "caption": "На меня летит шестиколёсный внедорожник, а я спокойно сижу в походном кресле 🏜️\nНи машины, ни пустыни, ни каскадёров — это полностью ИИ-видео с моим лицом.\n\nРаньше такой кадр — это площадка, трюковая команда и бюджет как у клипа. Сейчас — точное описание: крупность, действие по секундам, один свет.\n\nКакую сцену с собой вы бы хотели увидеть? Пишите в комментариях 👇\nВидео сделано ИИ. Не реклама автомобильного бренда.\n\n#ии #нейросети #иивидео #aivideo #видеомонтаж",
+      "publish_at": "2026-12-13T08:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "reel-ru-g-class",
+      "brand": "salam",
+      "platform": "instagram",
+      "type": "REELS",
+      "media": "assets/social/reels-2026-12/g-class.mp4",
+      "cover": "assets/social/reels-2026-12/g-class-ru.jpg",
+      "caption": "На меня летит шестиколёсный внедорожник, а я спокойно сижу в походном кресле 🏜️\nНи машины, ни пустыни, ни каскадёров — это полностью ИИ-видео с моим лицом.\n\nРаньше такой кадр — это площадка, трюковая команда и бюджет как у клипа. Сейчас — точное описание: крупность, действие по секундам, один свет.\n\nКакую сцену с собой вы бы хотели увидеть? Пишите в комментариях 👇\nВидео сделано ИИ. Не реклама автомобильного бренда.\n\n#ии #нейросети #иивидео #aivideo #видеомонтаж",
+      "publish_at": "2026-12-13T17:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "yt-ru-g-class",
+      "brand": "salam",
+      "platform": "youtube",
+      "type": "SHORT",
+      "media": "assets/social/reels-2026-12/g-class.mp4",
+      "title": "На меня летит внедорожник — и никто это не снимал #shorts",
+      "caption": "На меня летит шестиколёсный внедорожник, а я спокойно сижу в походном кресле 🏜️\nНи машины, ни пустыни, ни каскадёров — это полностью ИИ-видео с моим лицом.\n\nРаньше такой кадр — это площадка, трюковая команда и бюджет как у клипа. Сейчас — точное описание: крупность, действие по секундам, один свет.\n\nКакую сцену с собой вы бы хотели увидеть? Пишите в комментариях 👇\nВидео сделано ИИ. Не реклама автомобильного бренда.",
+      "tags": [
+        "ии видео",
+        "нейросети",
+        "ai video",
+        "видеомонтаж",
+        "спецэффекты"
+      ],
+      "publish_at": "2026-12-13T16:05:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-reel-g-class",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "REELS",
+      "media": "assets/social/reels-2026-12/g-class.mp4",
+      "cover": "assets/social/reels-2026-12/g-class-en.jpg",
+      "caption": "A six-wheeled off-roader flies over my head. I don’t even flinch 🏜️\nNo car, no desert, no stunt team — this whole shot is AI video with my face.\n\nA few years ago this meant a stunt crew, permits and a music-video budget. Now it starts with a precise description: shot size, action by the second, one light.\n\nWhat scene would you put yourself in? Tell me below 👇\nMade with AI. Not affiliated with any car brand.\n\n#aivideo #aifilm #videoediting #vfx #creativeai",
+      "publish_at": "2026-12-13T21:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-reel-miami-night",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "assets/social/reels-2026-12/miami-night.mp4",
+      "caption": "Ночной Майами, неон, дым из-под колёс — и я смеюсь за рулём кабриолета 🌴\nНи одной камеры, ни одного дня съёмок: это ИИ-видео с моим лицом.\n\nСамое сложное здесь не машина, а «селфи»-камера: дрожь в руке, блики, живая улыбка. Не опишешь их — и кадр выглядит как рендер.\n\nСохраните, если хотите такой ролик про себя 📌\nВидео сделано ИИ. Не реклама автомобильного бренда.\n\n#ии #нейросети #иивидео #aivideo #майами",
+      "publish_at": "2026-12-15T08:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "reel-ru-miami-night",
+      "brand": "salam",
+      "platform": "instagram",
+      "type": "REELS",
+      "media": "assets/social/reels-2026-12/miami-night.mp4",
+      "cover": "assets/social/reels-2026-12/miami-night-ru.jpg",
+      "caption": "Ночной Майами, неон, дым из-под колёс — и я смеюсь за рулём кабриолета 🌴\nНи одной камеры, ни одного дня съёмок: это ИИ-видео с моим лицом.\n\nСамое сложное здесь не машина, а «селфи»-камера: дрожь в руке, блики, живая улыбка. Не опишешь их — и кадр выглядит как рендер.\n\nСохраните, если хотите такой ролик про себя 📌\nВидео сделано ИИ. Не реклама автомобильного бренда.\n\n#ии #нейросети #иивидео #aivideo #майами",
+      "publish_at": "2026-12-15T17:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "yt-ru-miami-night",
+      "brand": "salam",
+      "platform": "youtube",
+      "type": "SHORT",
+      "media": "assets/social/reels-2026-12/miami-night.mp4",
+      "title": "Ночной Майами без единой камеры — это ИИ #shorts",
+      "caption": "Ночной Майами, неон, дым из-под колёс — и я смеюсь за рулём кабриолета 🌴\nНи одной камеры, ни одного дня съёмок: это ИИ-видео с моим лицом.\n\nСамое сложное здесь не машина, а «селфи»-камера: дрожь в руке, блики, живая улыбка. Не опишешь их — и кадр выглядит как рендер.\n\nСохраните, если хотите такой ролик про себя 📌\nВидео сделано ИИ. Не реклама автомобильного бренда.",
+      "tags": [
+        "ии видео",
+        "нейросети",
+        "ai video",
+        "майами",
+        "видеомонтаж"
+      ],
+      "publish_at": "2026-12-15T16:05:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-reel-miami-night",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "REELS",
+      "media": "assets/social/reels-2026-12/miami-night.mp4",
+      "cover": "assets/social/reels-2026-12/miami-night-en.jpg",
+      "caption": "Miami nights, neon, tire smoke — and me laughing behind the wheel 🌴\nZero cameras, zero shoot days: this is AI video with my face.\n\nThe hard part isn’t the car. It’s the selfie camera — the hand shake, the flares, the real laugh. Leave them out of the description and it looks like a render.\n\nSave this if you’d want one of yourself 📌\nMade with AI. Not affiliated with any car brand.\n\n#aivideo #aifilm #miami #videoediting #creativeai",
+      "publish_at": "2026-12-15T21:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-reel-zombie-dance",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "assets/social/reels-2026-12/zombie-dance.mp4",
+      "caption": "Танцую посреди ночной улицы — а за мной толпа зомби 🧟\nНи массовки, ни грима, ни перекрытой улицы. Это ИИ-видео с моим лицом.\n\n22 года я монтировал то, что снимали другие. Теперь сцена, на которую раньше нужна была съёмочная ночь и полсотни человек, начинается с описания.\n\nКакой ролик мне сделать следующим? Пишите 👇\nВидео сделано ИИ.\n\n#ии #нейросети #иивидео #aivideo #танец",
+      "publish_at": "2026-12-17T08:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "reel-ru-zombie-dance",
+      "brand": "salam",
+      "platform": "instagram",
+      "type": "REELS",
+      "media": "assets/social/reels-2026-12/zombie-dance.mp4",
+      "cover": "assets/social/reels-2026-12/zombie-dance-ru.jpg",
+      "caption": "Танцую посреди ночной улицы — а за мной толпа зомби 🧟\nНи массовки, ни грима, ни перекрытой улицы. Это ИИ-видео с моим лицом.\n\n22 года я монтировал то, что снимали другие. Теперь сцена, на которую раньше нужна была съёмочная ночь и полсотни человек, начинается с описания.\n\nКакой ролик мне сделать следующим? Пишите 👇\nВидео сделано ИИ.\n\n#ии #нейросети #иивидео #aivideo #танец",
+      "publish_at": "2026-12-17T17:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "yt-ru-zombie-dance",
+      "brand": "salam",
+      "platform": "youtube",
+      "type": "SHORT",
+      "media": "assets/social/reels-2026-12/zombie-dance.mp4",
+      "title": "Танцую с толпой зомби — и это всё ИИ #shorts",
+      "caption": "Танцую посреди ночной улицы — а за мной толпа зомби 🧟\nНи массовки, ни грима, ни перекрытой улицы. Это ИИ-видео с моим лицом.\n\n22 года я монтировал то, что снимали другие. Теперь сцена, на которую раньше нужна была съёмочная ночь и полсотни человек, начинается с описания.\n\nКакой ролик мне сделать следующим? Пишите 👇\nВидео сделано ИИ.",
+      "tags": [
+        "ии видео",
+        "нейросети",
+        "ai video",
+        "зомби",
+        "танец"
+      ],
+      "publish_at": "2026-12-17T16:05:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-reel-zombie-dance",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "REELS",
+      "media": "assets/social/reels-2026-12/zombie-dance.mp4",
+      "cover": "assets/social/reels-2026-12/zombie-dance-en.jpg",
+      "caption": "Dancing down a wet night street with a crowd of zombies behind me 🧟\nNo extras, no makeup, no closed street. This is AI video with my face.\n\nFor 22 years I edited footage other people shot. Now a scene that used to take a night shoot and fifty people starts with a description.\n\nWhat should I make next? Tell me 👇\nMade with AI.\n\n#aivideo #aifilm #dance #videoediting #creativeai",
+      "publish_at": "2026-12-17T21:10:00Z",
+      "status": "scheduled"
     }
   ]
 }
