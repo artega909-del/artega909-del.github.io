@@ -10,3 +10,13 @@ export default [
   { ...RU, out: `${D}/zombie-dance-ru.jpg`, video: `${D}/zombie-dance.mp4`, t: 1.1, kick: 'Без единой съёмки', title: 'Танцую<br>с <span class="pk">зомби</span>' },
   { ...EN, out: `${D}/zombie-dance-en.jpg`, video: `${D}/zombie-dance.mp4`, t: 1.1, kick: 'Zero shoot days', title: 'Dance-off<br>with <span class="pk">zombies</span>' },
 ];
+export const more = [
+  { ...RU, out: `${D}/superhero-gift-ru.jpg`, video: `${D}/superhero-gift.mp4`, t: 12.0, kick: 'Новогодний ИИ-ролик', title: 'Супергерой<br>дарит <span class="pk">парфюм</span>' },
+  { ...EN, out: `${D}/superhero-gift-en.jpg`, video: `${D}/superhero-gift.mp4`, t: 12.0, kick: 'A holiday AI spot', title: 'A superhero<br><span class="pk">perfume ad</span>' },
+  { ...RU, out: `${D}/rain-scooter-ru.jpg`, video: `${D}/rain-scooter.mp4`, t: 4.5, kick: 'Мы в аниме', title: 'Дождь,<br>мопед <span class="pk">и мы</span>' },
+  { ...EN, out: `${D}/rain-scooter-en.jpg`, video: `${D}/rain-scooter.mp4`, t: 4.5, kick: 'Us, as anime', title: 'Rain.<br>Scooter.<br><span class="pk">Us.</span>' },
+  { ...RU, out: `${D}/autumn-road-ru.jpg`, video: `${D}/autumn-road.mp4`, t: 25.5, kick: 'Мультфильм про нас', title: 'Едем<br>в <span class="pk">осень</span>' },
+  { ...EN, out: `${D}/autumn-road-en.jpg`, video: `${D}/autumn-road.mp4`, t: 25.5, kick: 'A cartoon about us', title: 'Autumn<br><span class="pk">road trip</span>' },
+  { ...RU, out: `${D}/magic-school-ru.jpg`, video: `${D}/magic-school.mp4`, t: 0.6, kick: 'Мне пришло письмо', title: 'Новый год<br>в <span class="pk">школе магии</span>' },
+  { ...EN, out: `${D}/magic-school-en.jpg`, video: `${D}/magic-school.mp4`, t: 0.6, kick: 'My letter arrived', title: 'New Year<br>at <span class="pk">magic school</span>' },
+];
