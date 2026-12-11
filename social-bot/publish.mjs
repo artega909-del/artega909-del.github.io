@@ -42,6 +42,8 @@ function validateYouTube(item, errs) { // YouTube Shorts: вертикально
   if (typeof (item.caption ?? '') !== 'string' || [...(item.caption || '')].length > 5000 || /[<>]/.test(item.caption || '')) errs.push('описание YouTube: до 5000 символов, без < и >');
   if (item.tags !== undefined && (!Array.isArray(item.tags) || item.tags.join(',').length > 450)) errs.push('tags: список слов, всего до 450 символов');
   if (item.account !== undefined && !/^[a-z]{2,10}$/.test(item.account)) errs.push('account: короткое имя аккаунта латиницей, например en');
+  if (item.thumbnail !== undefined && (typeof item.thumbnail !== 'string' || !/\.(jpe?g|png)$/i.test(item.thumbnail) || /^[a-z][a-z0-9+.-]*:/i.test(item.thumbnail) || item.thumbnail.split('/').includes('..')))
+    errs.push('thumbnail: картинка .jpg или .png из репозитория (assets/…)');
   if (Number.isNaN(Date.parse(item.publish_at))) errs.push('publish_at: время вида 2026-12-01T09:00:00Z');
   return errs;
 }
@@ -312,8 +314,16 @@ async function publishYouTube(item, ctx) {
   if (!loc) throw new Error('YouTube не вернул адрес для загрузки файла');
   const done = await yt.json(await ctx.fetchFn(loc, { method: 'PUT', headers: { 'content-type': 'video/mp4' }, body: bytes }), 'загрузка файла');
   const got = done.status && done.status.privacyStatus;
-  const note = got && got !== privacy ? `YouTube выставил доступ «${got}» вместо «${privacy}»: видимо, API-проект ещё не прошёл проверку YouTube` : null;
-  return { media_id: done.id, permalink: `https://www.youtube.com/shorts/${done.id}`, note };
+  const notes = [];
+  if (got && got !== privacy) notes.push(`YouTube выставил доступ «${got}» вместо «${privacy}»: видимо, API-проект ещё не прошёл проверку YouTube`);
+  if (item.thumbnail) { // своя обложка; если YouTube её не примет, видео всё равно опубликовано
+    try {
+      const img = await readFile(path.join(ctx.repoRoot, item.thumbnail));
+      await yt.json(await ctx.fetchFn(`https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=${done.id}&uploadType=media`, {
+        method: 'POST', headers: { authorization: 'Bearer ' + await yt.token(), 'content-type': /\.png$/i.test(item.thumbnail) ? 'image/png' : 'image/jpeg' }, body: img }), 'обложка');
+    } catch (e) { notes.push('обложка не поставилась: ' + e.message); }
+  }
+  return { media_id: done.id, permalink: `https://www.youtube.com/shorts/${done.id}`, note: notes.join('; ') || null };
 }
 
 // Токен Threads живёт 60 дней. Пока он действует, его можно продлевать запросом — бот делает это сам.
