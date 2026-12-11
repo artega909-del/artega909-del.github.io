@@ -6276,7 +6276,8 @@
       ],
       "caption": "Странные руки в ИИ-видео? 🖐\nЛишние пальцы, сломанный хват, руки «плывут». Листайте: четыре правки промпта, после которых руки выглядят естественно.\n\nНапишите свой промпт в комментариях — подскажем, что поправить.\n\n#промпт #нейросети #ии #видеомаркетинг #salammotion",
       "publish_at": "2026-12-11T06:45:00Z",
-      "status": "scheduled"
+      "status": "failed",
+      "error": "TikTok API 403: url_ownership_unverified — Please review our URL ownership verification rules at https://developers.tiktok.com/doc/content-posting-api-media-transfer-guide/#pull_from_url"
     }
   ]
 }
