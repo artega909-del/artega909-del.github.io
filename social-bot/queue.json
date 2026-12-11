@@ -5236,6 +5236,1047 @@
       "caption": "Ask me anything about AI ads\n\nPrompts, editing, tools, mistakes — drop your question. I’ll answer the best ones in posts this month.\n\nYour question in the comments 👇",
       "publish_at": "2027-01-10T17:12:00Z",
       "status": "scheduled"
+    },
+    {
+      "id": "en-ig-51-hero-shot",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-51-hero-shot/01.mp4",
+        "assets/social/en-51-hero-shot/02.jpg",
+        "assets/social/en-51-hero-shot/03.jpg",
+        "assets/social/en-51-hero-shot/04.jpg",
+        "assets/social/en-51-hero-shot/05.jpg",
+        "assets/social/en-51-hero-shot/06.jpg"
+      ],
+      "caption": "How to end an AI ad: the hero shot 🏁\nThe product alone, the longest shot, an empty top third, motion that stops. Prompt inside — copy it.\n\nComment PROMPT with your product and I'll write one for you.\n\n#aivideo #videoediting #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-12T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-51-hero-shot",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "The last shot of an ad is the one people remember.\n\nMy rules for the hero shot:\n— the product alone, in its best light\n— the longest shot: 3–4 seconds\n— top third empty for the logo\n— the motion slows down and stops\n\nWrite the stop into the prompt: \"3-4s: the camera settles and holds still.\"",
+      "publish_at": "2027-01-12T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-52-materials",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-52-materials/01.mp4",
+        "assets/social/en-52-materials/02.jpg",
+        "assets/social/en-52-materials/03.jpg",
+        "assets/social/en-52-materials/04.jpg",
+        "assets/social/en-52-materials/05.jpg",
+        "assets/social/en-52-materials/06.jpg"
+      ],
+      "caption": "Name the material — that's what makes AI shots look real 🪵\nMatte ceramic, brushed steel, frosted glass, raw linen, oiled wood — with the exact words to copy.\n\nTell me your product — I'll give you the words.\n\n#aivideo #promptengineering #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-13T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-52-materials",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "\"A cup\" in a prompt can be anything — so it often comes out looking like plastic.\n\nName the material:\nmatte speckled ceramic\nbrushed stainless steel\nfrosted glass in backlight\nraw linen with a visible weave\noiled walnut with visible grain\n\nOne shiny material per shot. Keep the rest matte.",
+      "publish_at": "2027-01-13T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-53-niche-florist",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-53-niche-florist/01.mp4",
+        "assets/social/en-53-niche-florist/02.jpg",
+        "assets/social/en-53-niche-florist/03.jpg",
+        "assets/social/en-53-niche-florist/04.jpg",
+        "assets/social/en-53-niche-florist/05.jpg",
+        "assets/social/en-53-niche-florist/06.jpg"
+      ],
+      "caption": "A flower shop ad with no shoot 💐\nBloom → craft → the wrap → the gift. Edit plan, the details line and the main-moment prompt inside. Valentine's is a month away.\n\nComment PLAN for one for your business.\n\n#aivideo #aiads #smallbusiness #videomarketing #adplan",
+      "publish_at": "2027-01-14T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-53-niche-florist",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Flower shop ad, no shoot — the main moment:\n\n0–3s the kraft paper folds around the stems\n3–6s the hands turn the bouquet a quarter turn\n6–8s they let go, the bouquet stands still\n\nSlow push-in, soft window light from the left. Valentine's is a month away.",
+      "publish_at": "2027-01-14T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-54-shot-length",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-54-shot-length/01.mp4",
+        "assets/social/en-54-shot-length/02.jpg",
+        "assets/social/en-54-shot-length/03.jpg",
+        "assets/social/en-54-shot-length/04.jpg",
+        "assets/social/en-54-shot-length/05.jpg",
+        "assets/social/en-54-shot-length/06.jpg"
+      ],
+      "caption": "How long should one shot be? ⏱\nHook 1–2 s, detail 1.5–2 s, main moment 3–5 s, hero shot 3–4 s. Five equal shots feel flat — vary them.\n\nTell me your ad length — I'll split it into shots.\n\n#aivideo #videoediting #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-15T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-54-shot-length",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "AI gives you an 8-second clip. Your ad needs about 2 seconds of it.\n\nMy defaults:\nhook — 1–2 s\ndetail — 1.5–2 s\nmain moment — 3–5 s\nhero shot — 3–4 s\n\nIf you notice the shot, it's too long.",
+      "publish_at": "2027-01-15T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-55-ad-year",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-55-ad-year/01.mp4",
+        "assets/social/en-55-ad-year/02.jpg",
+        "assets/social/en-55-ad-year/03.jpg",
+        "assets/social/en-55-ad-year/04.jpg",
+        "assets/social/en-55-ad-year/05.jpg",
+        "assets/social/en-55-ad-year/06.jpg"
+      ],
+      "caption": "Plan your 2027 ads in 4 lines 🗓\nValentine's, spring, summer, holidays. One sentence for each — what you sell, who it's for, the one moment to show.\n\nTell me your business — I'll write the first sentence.\n\n#aivideo #aiads #smallbusiness #videomarketing #marketingplan",
+      "publish_at": "2027-01-16T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-55-ad-year",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "A small business runs the same four ad moments every year:\n\nValentine's\nspring\nsummer\nthe holidays\n\nPlan them now. One sentence each: what you sell, who it's for, the one moment you want to show.\n\nWhich one is first for you?",
+      "publish_at": "2027-01-16T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-56-niche-barbershop",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-56-niche-barbershop/01.mp4",
+        "assets/social/en-56-niche-barbershop/02.jpg",
+        "assets/social/en-56-niche-barbershop/03.jpg",
+        "assets/social/en-56-niche-barbershop/04.jpg",
+        "assets/social/en-56-niche-barbershop/05.jpg",
+        "assets/social/en-56-niche-barbershop/06.jpg"
+      ],
+      "caption": "A barbershop ad made with AI 💈\nSound → precision → the reveal → the ritual. Edit plan, the details line and the mirror-reveal prompt inside.\n\nComment PLAN for one for your business.\n\n#aivideo #aiads #smallbusiness #videomarketing #adplan",
+      "publish_at": "2027-01-17T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-56-niche-barbershop",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Barbershop ad, no shoot. Start with a sound, not a picture:\n\n0s the clipper buzz\nthen the razor on a leather strop\nthe mirror reveal — a clean fade\nhot towel, steam in warm light\nthe empty chair and the logo",
+      "publish_at": "2027-01-17T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-57-aica",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-57-aica/01.mp4",
+        "assets/social/en-57-aica/02.jpg",
+        "assets/social/en-57-aica/03.jpg",
+        "assets/social/en-57-aica/04.jpg",
+        "assets/social/en-57-aica/05.jpg"
+      ],
+      "caption": "2nd place at AICA Awards 🏆\nCategory: AI breakthrough in media. The idea: one sentence → a shot list → a video ad — built by an editor, labeled as AI.\n\nWant to see the script for your business? Comment SCRIPT.\n\n#founder #startup #aivideo #buildinpublic #salammotion",
+      "publish_at": "2027-01-18T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-57-aica",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Salam Motion took 2nd place at AICA Awards — AI breakthrough in media.\n\nThe idea is simple: you write one sentence about what you sell, it writes the shot list and makes the ad.\n\nThe plan comes first. The AI label stays on.",
+      "publish_at": "2027-01-18T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-58-pre-post-check",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-58-pre-post-check/01.mp4",
+        "assets/social/en-58-pre-post-check/02.jpg",
+        "assets/social/en-58-pre-post-check/03.jpg",
+        "assets/social/en-58-pre-post-check/04.jpg",
+        "assets/social/en-58-pre-post-check/05.jpg",
+        "assets/social/en-58-pre-post-check/06.jpg"
+      ],
+      "caption": "Before you post an AI ad: my 6-point check ✅\nSame product in every shot, no extra parts, no scrambled text, count the fingers, eyes that look at something, the AI label on.\n\nWhich point fails most for you? Reply with the number.\n\n#aivideo #videoediting #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-19T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-58-pre-post-check",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "My check before any AI ad goes out:\n\n1 the product is the same in every shot\n2 no extra handles, caps, buttons\n3 the text on the product isn't scrambled\n4 count the fingers\n5 the eyes look at something\n6 the AI label is on\n\nFound a problem? Regenerate the shot. Don't hide it with text.",
+      "publish_at": "2027-01-19T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-59-verbs",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-59-verbs/01.mp4",
+        "assets/social/en-59-verbs/02.jpg",
+        "assets/social/en-59-verbs/03.jpg",
+        "assets/social/en-59-verbs/04.jpg",
+        "assets/social/en-59-verbs/05.jpg",
+        "assets/social/en-59-verbs/06.jpg"
+      ],
+      "caption": "Verbs that move AI video 🎬\n\"Coffee in a cup\" is a photo. \"Coffee pours into a cup and fills it\" is a video. Verbs for liquids, air, objects and fabric — and why every verb needs an end.\n\nTell me your product — I'll give you three verbs.\n\n#aivideo #promptengineering #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-20T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-59-verbs",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "\"Coffee in a cup\" is a photo.\n\"Coffee pours into the cup and fills it\" is a video.\n\nVerbs that work:\nliquids — pours, fills, drips\nair — rises, curls, drifts\nobjects — slides, lands, settles\nfabric — unfolds, falls away\n\nAnd give every verb an ending.",
+      "publish_at": "2027-01-20T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-60-niche-tea-house",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-60-niche-tea-house/01.mp4",
+        "assets/social/en-60-niche-tea-house/02.jpg",
+        "assets/social/en-60-niche-tea-house/03.jpg",
+        "assets/social/en-60-niche-tea-house/04.jpg",
+        "assets/social/en-60-niche-tea-house/05.jpg",
+        "assets/social/en-60-niche-tea-house/06.jpg"
+      ],
+      "caption": "A tea house ad for a cold January 🍵\nHeat → patience → the pour → warmth. Edit plan, the details line and the pour prompt inside.\n\nComment PLAN for one for your business.\n\n#aivideo #aiads #smallbusiness #videomarketing #adplan",
+      "publish_at": "2027-01-21T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-60-niche-tea-house",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Tea house ad for January, no shoot:\n\nhot water hits the leaves\nthe leaves unfold in a glass teapot\nthe pour — steam curling in warm backlight\nhands around the cup\nthe tea set by a frosted window\n\nMake the cold outside part of the ad.",
+      "publish_at": "2027-01-21T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-61-text-on-screen",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-61-text-on-screen/01.mp4",
+        "assets/social/en-61-text-on-screen/02.jpg",
+        "assets/social/en-61-text-on-screen/03.jpg",
+        "assets/social/en-61-text-on-screen/04.jpg",
+        "assets/social/en-61-text-on-screen/05.jpg",
+        "assets/social/en-61-text-on-screen/06.jpg"
+      ],
+      "caption": "Text on screen: 4 rules for AI ads 🔤\nFive words max, at least two seconds, one font, never over the main moment. And keep it out of the bottom fifth.\n\nPaste your ad line in the comments — I'll cut it to five words.\n\n#aivideo #videoediting #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-22T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-61-text-on-screen",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Most AI ads have too much text on screen.\n\nMy rules:\n5 words max per line\n2 seconds or longer\none font, two weights\nnever over the main moment\n\n\"Our handmade cakes are baked fresh every morning with love\" → \"Baked this morning.\"",
+      "publish_at": "2027-01-22T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-62-ai-or-shoot",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-62-ai-or-shoot/01.mp4",
+        "assets/social/en-62-ai-or-shoot/02.jpg",
+        "assets/social/en-62-ai-or-shoot/03.jpg",
+        "assets/social/en-62-ai-or-shoot/04.jpg",
+        "assets/social/en-62-ai-or-shoot/05.jpg"
+      ],
+      "caption": "AI ad or a real shoot? An honest answer 🎥\nFilm faces, your place and anything that must look exactly real. Generate mood, macro and the shots you can't afford. Best ads use both — and label the AI part.\n\nTell me your business — I'll tell you what to film.\n\n#aivideo #videoediting #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-23T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-62-ai-or-shoot",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "AI or a real shoot? Honestly — both.\n\nFilm: real people, reviews, your actual shop, a product that must look exactly like it is.\n\nGenerate: steam, splashes, macro, slow motion — the shots you'd never afford.\n\nCut them into one ad. Label the AI part.",
+      "publish_at": "2027-01-23T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-63-niche-furniture",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-63-niche-furniture/01.mp4",
+        "assets/social/en-63-niche-furniture/02.jpg",
+        "assets/social/en-63-niche-furniture/03.jpg",
+        "assets/social/en-63-niche-furniture/04.jpg",
+        "assets/social/en-63-niche-furniture/05.jpg",
+        "assets/social/en-63-niche-furniture/06.jpg"
+      ],
+      "caption": "A furniture store ad with no shoot 🛋\nLight → touch → the piece → the life around it. Edit plan, the details line and the orbit prompt inside.\n\nComment PLAN for one for your business.\n\n#aivideo #aiads #smallbusiness #videomarketing #adplan",
+      "publish_at": "2027-01-24T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-63-niche-furniture",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Furniture ad, no shoot — the main moment:\n\nan olive bouclé armchair, oiled oak legs\n0–5s slow half orbit, eye level\n5–8s the camera stops at three-quarters\n\nLow morning light from the side. That's what shows the texture.",
+      "publish_at": "2027-01-24T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-64-habits-in-code",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-64-habits-in-code/01.mp4",
+        "assets/social/en-64-habits-in-code/02.jpg",
+        "assets/social/en-64-habits-in-code/03.jpg",
+        "assets/social/en-64-habits-in-code/04.jpg",
+        "assets/social/en-64-habits-in-code/05.jpg"
+      ],
+      "caption": "22 years of editing habits, now in code ✂️\nStart with motion, one main moment, calm-busy-calm, the same details in every shot, a still hero shot at the end. Salam Motion writes every script this way.\n\nComment SCRIPT with your product — I'll show you the plan.\n\n#founder #startup #aivideo #buildinpublic #salammotion",
+      "publish_at": "2027-01-25T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-64-habits-in-code",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Five habits from 22 years of editing that I put into Salam Motion:\n\n1 start with motion, never a logo\n2 one main moment per ad\n3 calm, busy, calm\n4 the same details in every shot\n5 end on a still hero shot\n\nAI is fast. Without a plan it's fast and random.",
+      "publish_at": "2027-01-25T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-65-three-shots",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-65-three-shots/01.mp4",
+        "assets/social/en-65-three-shots/02.jpg",
+        "assets/social/en-65-three-shots/03.jpg",
+        "assets/social/en-65-three-shots/04.jpg",
+        "assets/social/en-65-three-shots/05.jpg",
+        "assets/social/en-65-three-shots/06.jpg"
+      ],
+      "caption": "The 3-shot ad: problem → product → result 🎞\nTen seconds, three prompts, one story. Example for a coffee shop inside — copy the structure.\n\nTell me your product — I'll write your three shots.\n\n#aivideo #videoediting #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-26T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-65-three-shots",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "The shortest ad that still sells has three shots:\n\n1 the problem — a hand hits snooze in a dim room\n2 the product — espresso pours into a white cup\n3 the result — the cup on a sunny windowsill\n\nSame room, same light in 1 and 3. Only the mood changes.",
+      "publish_at": "2027-01-26T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-66-color-moods",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-66-color-moods/01.mp4",
+        "assets/social/en-66-color-moods/02.jpg",
+        "assets/social/en-66-color-moods/03.jpg",
+        "assets/social/en-66-color-moods/04.jpg",
+        "assets/social/en-66-color-moods/05.jpg",
+        "assets/social/en-66-color-moods/06.jpg"
+      ],
+      "caption": "5 color moods for AI video prompts 🎨\nWarm amber, cool steel, soft pastel, noir, earth & linen — with the words to copy. One mood per ad, in every clip.\n\nTell me your product — I'll pick the mood.\n\n#aivideo #promptengineering #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-27T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-66-color-moods",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Color tells people how to feel before they read a word.\n\nPick one mood and write it plainly:\nwarm amber light, honey tones\ncool blue light, steel grey\nsoft pastel, airy light\ndeep black background, one hard light\nearthy tones, linen and clay\n\nNot \"cinematic, moody, vibrant, neon\".",
+      "publish_at": "2027-01-27T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-67-niche-pizza",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-67-niche-pizza/01.mp4",
+        "assets/social/en-67-niche-pizza/02.jpg",
+        "assets/social/en-67-niche-pizza/03.jpg",
+        "assets/social/en-67-niche-pizza/04.jpg",
+        "assets/social/en-67-niche-pizza/05.jpg",
+        "assets/social/en-67-niche-pizza/06.jpg"
+      ],
+      "caption": "A pizza place ad made with AI 🍕\nCraft → detail → fire → the pull. Edit plan, the details line and the out-of-the-oven prompt inside.\n\nComment PLAN for one for your business.\n\n#aivideo #aiads #smallbusiness #videomarketing #adplan",
+      "publish_at": "2027-01-28T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-67-niche-pizza",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Pizza place ad, no shoot — the main moment:\n\n0–3s the peel pulls the pizza out of the fire\n3–6s steam and small sparks rise\n6–8s it stops, the pizza fills the frame\n\nFor the cheese pull, give it an ending: \"the strands stretch and break\".",
+      "publish_at": "2027-01-28T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-68-same-clips",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-68-same-clips/01.mp4",
+        "assets/social/en-68-same-clips/02.jpg",
+        "assets/social/en-68-same-clips/03.jpg",
+        "assets/social/en-68-same-clips/04.jpg",
+        "assets/social/en-68-same-clips/05.jpg",
+        "assets/social/en-68-same-clips/06.jpg"
+      ],
+      "caption": "Same 5 clips, 3 different ads ✂️\nCraft, craving or morning — the order of shots decides what the ad says. Bakery example inside.\n\nWhich one would you run: 1, 2 or 3?\n\n#aivideo #videoediting #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-29T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-68-same-clips",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Same five bakery clips, three different ads:\n\nflour → kneading → oven → torn crust → the loaf\n= \"made by hand\"\n\ntorn crust → oven → the loaf\n= \"you want this now\"\n\nthe loaf → flour → oven → torn crust\n= \"fresh every morning\"\n\nThe edit decides what the ad says.",
+      "publish_at": "2027-01-29T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-69-valentines-ideas",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-69-valentines-ideas/01.mp4",
+        "assets/social/en-69-valentines-ideas/02.jpg",
+        "assets/social/en-69-valentines-ideas/03.jpg",
+        "assets/social/en-69-valentines-ideas/04.jpg",
+        "assets/social/en-69-valentines-ideas/05.jpg"
+      ],
+      "caption": "Valentine's is in two weeks: 5 AI ads with no shoot 💝\nCafé, florist, bakery, jewelry, restaurant — one idea each, plus a full prompt for the opening rose.\n\nComment LOVE with your niche — I'll write your plan.\n\n#aivideo #aiads #smallbusiness #videomarketing #valentinesday",
+      "publish_at": "2027-01-30T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-69-valentines-ideas",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Valentine's is in two weeks. Five ads with no shoot:\n\ncafé — a heart in the latte art\nflorist — a red rose opens in macro\nbakery — a heart-shaped cake, a slice lifted\njewelry — a ring box opens in soft light\nrestaurant — candles lit, two glasses touch\n\nPost the idea in the first week, the offer in the second.",
+      "publish_at": "2027-01-30T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-70-niche-chocolate",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-70-niche-chocolate/01.mp4",
+        "assets/social/en-70-niche-chocolate/02.jpg",
+        "assets/social/en-70-niche-chocolate/03.jpg",
+        "assets/social/en-70-niche-chocolate/04.jpg",
+        "assets/social/en-70-niche-chocolate/05.jpg",
+        "assets/social/en-70-niche-chocolate/06.jpg"
+      ],
+      "caption": "A chocolate shop ad for Valentine's 🍫\nSound → texture → the reveal → the gift. Edit plan, the details line and the gift-box prompt inside.\n\nComment PLAN for one for your business.\n\n#aivideo #aiads #smallbusiness #videomarketing #adplan",
+      "publish_at": "2027-01-31T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-70-niche-chocolate",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Chocolate shop ad for Feb 14, no shoot:\n\nthe snap of a bar — the hook is a sound\ncocoa dust in a beam of light\nthe ribbon slides off, the lid lifts\ntruffles inside, the camera holds\n\nQuiet piano after the snap. Nothing else.",
+      "publish_at": "2027-01-31T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-71-your-plan",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "CAROUSEL",
+      "media": [
+        "assets/social/en-71-your-plan/01.mp4",
+        "assets/social/en-71-your-plan/02.jpg",
+        "assets/social/en-71-your-plan/03.jpg",
+        "assets/social/en-71-your-plan/04.jpg",
+        "assets/social/en-71-your-plan/05.jpg"
+      ],
+      "caption": "Tell me your business — I'll plan your ad 📝\nThis month: flowers, barbers, tea, furniture, pizza, chocolate. In February I'll write plans for your niches — edit plan, details line, main-moment prompt.\n\nComment PLAN and your business in one line.\n\n#founder #startup #aivideo #buildinpublic #salammotion",
+      "publish_at": "2027-02-01T00:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-71-your-plan",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "January plans: flowers, barbers, tea, furniture, pizza, chocolate.\n\nFebruary is yours. Reply with your business in one line — I'll pick a few and write full plans: five shots with timing, the details line, the main-moment prompt.\n\nFree to copy.",
+      "publish_at": "2027-02-01T00:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-pod-tea",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-pod-tea/01.jpg",
+      "caption": "Prompt of the day: tea in a glass cup 🎬\nCopy it and swap the details for your product:\n\nClose-up: a clear glass cup on a dark wooden tray. 0-3s: amber tea pours in and fills it. 3-6s: steam rises and curls in warm backlight. 6-8s: the pour stops, the surface settles. Eye level, 85mm feel, static camera. Dark background. Clean unbranded frame.\n\nSettings: 9:16, 8 seconds.\nWant a prompt for your product? Comment PROMPT.\n\n#aivideo #promptengineering #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-11T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-pod-tea",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Prompt of the day — tea in a glass cup:\n\nClose-up: a clear glass cup on a dark wooden tray. 0-3s: amber tea pours in and fills it. 3-6s: steam rises and curls in warm backlight. 6-8s: the pour stops, the surface settles. Eye level, 85mm feel, static camera. Dark background. Clean unbranded frame.\n\nSwap the details for your product. 9:16, 8 seconds.",
+      "publish_at": "2027-01-11T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-name-material",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-name-material/01.jpg",
+      "caption": "Name the material 💡\n\"A cup\" can be anything, so it often looks like plastic. \"A matte ceramic cup\" can only be one thing.\n\nBad: \"a cup on a table\"\nBetter: \"a matte speckled ceramic cup on oiled oak\"\n\nSave this.\n\n#aivideo #promptengineering #aifilmmaking #contentcreator #aitips",
+      "publish_at": "2027-01-12T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-name-material",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Name the material\n\n\"A cup\" can be anything, so it often looks like plastic. \"A matte ceramic cup\" can only be one thing.\n\nBad: \"a cup on a table\"\nBetter: \"a matte speckled ceramic cup on oiled oak\"",
+      "publish_at": "2027-01-12T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-pod-peonies",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-pod-peonies/01.jpg",
+      "caption": "Prompt of the day: peonies in morning light 🎬\nCopy it and swap the details for your product:\n\nMedium close-up: pale pink peonies in a clear glass vase on a windowsill. 0-4s: a soft breeze moves the petals. 4-8s: the petals settle and the camera holds. Morning light from the left, warm white wall behind. Eye level, slow push-in. Clean unbranded frame.\n\nSettings: 9:16, 8 seconds.\nWant a prompt for your product? Comment PROMPT.\n\n#aivideo #promptengineering #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-13T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-pod-peonies",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Prompt of the day — peonies in morning light:\n\nMedium close-up: pale pink peonies in a clear glass vase on a windowsill. 0-4s: a soft breeze moves the petals. 4-8s: the petals settle and the camera holds. Morning light from the left, warm white wall behind. Eye level, slow push-in. Clean unbranded frame.\n\nSwap the details for your product. 9:16, 8 seconds.",
+      "publish_at": "2027-01-13T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-dark-background",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-dark-background/01.jpg",
+      "caption": "Describe the background 💡\nA dark background makes the product glow. A busy one steals the shot.\n\nBad: \"a bottle in a kitchen\"\nBetter: \"a bottle on dark stone, soft-focus dark background\"\n\nSave this.\n\n#aivideo #promptengineering #aifilmmaking #contentcreator #aitips",
+      "publish_at": "2027-01-14T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-dark-background",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Describe the background\n\nA dark background makes the product glow. A busy one steals the shot.\n\nBad: \"a bottle in a kitchen\"\nBetter: \"a bottle on dark stone, soft-focus dark background\"",
+      "publish_at": "2027-01-14T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-next-niche",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-next-niche/01.jpg",
+      "caption": "Which niche should I plan next? 🤔\n\n1 — pet shop\n2 — ice cream\n3 — bookstore\n4 — car rental\n\nReply with a number — the top one gets a full plan in February.\n\n#aivideo #contentcreator #smallbusiness #videomarketing #aiads",
+      "publish_at": "2027-01-15T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-next-niche",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Which niche should I plan next?\n\n1 — pet shop\n2 — ice cream\n3 — bookstore\n4 — car rental\n\nReply with a number — the top one gets a full plan in February.",
+      "publish_at": "2027-01-15T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-pod-barber-tools",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-pod-barber-tools/01.jpg",
+      "caption": "Prompt of the day: barber tools on leather 🎬\nCopy it and swap the details for your product:\n\nOverhead shot: a straight razor, a comb and a brass brush on a dark leather tray. 0-4s: slow push-in from above. 4-8s: the camera stops, warm light glints along the razor edge. Warm tungsten light from the right. Clean unbranded frame.\n\nSettings: 9:16, 8 seconds.\nWant a prompt for your product? Comment PROMPT.\n\n#aivideo #promptengineering #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-16T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-pod-barber-tools",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Prompt of the day — barber tools on leather:\n\nOverhead shot: a straight razor, a comb and a brass brush on a dark leather tray. 0-4s: slow push-in from above. 4-8s: the camera stops, warm light glints along the razor edge. Warm tungsten light from the right. Clean unbranded frame.\n\nSwap the details for your product. 9:16, 8 seconds.",
+      "publish_at": "2027-01-16T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-one-sentence",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-one-sentence/01.jpg",
+      "caption": "Every ad starts with one sentence\n\nBefore prompts, before clips, I write what the ad is about in one line. If I can't, the ad isn't ready yet. Salam Motion starts the same way.\n\nWrite your product in one sentence below 👇\n\n#founder #startup #aivideo #buildinpublic #salammotion",
+      "publish_at": "2027-01-17T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-one-sentence",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Every ad I make starts with one sentence.\n\nBefore prompts, before clips — what is this ad about, in one line? If I can't write it, the ad isn't ready yet.\n\nWhat's yours?",
+      "publish_at": "2027-01-17T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-pod-olive-oil",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-pod-olive-oil/01.jpg",
+      "caption": "Prompt of the day: an olive oil pour 🎬\nCopy it and swap the details for your product:\n\nMacro: golden olive oil pours from a glass bottle into a small ceramic dish. 0-4s: the thin stream fills the dish. 4-6s: the surface ripples. 6-8s: the pour stops, the oil settles. Eye level, 100mm macro feel, static camera. Warm backlight makes the oil glow. Dark background. Clean unbranded frame.\n\nSettings: 9:16, 8 seconds.\nWant a prompt for your product? Comment PROMPT.\n\n#aivideo #promptengineering #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-18T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-pod-olive-oil",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Prompt of the day — an olive oil pour:\n\nMacro: golden olive oil pours from a glass bottle into a small ceramic dish. 0-4s: the thin stream fills the dish. 4-6s: the surface ripples. 6-8s: the pour stops, the oil settles. Eye level, 100mm macro feel, static camera. Warm backlight makes the oil glow. Dark background. Clean unbranded frame.\n\nSwap the details for your product. 9:16, 8 seconds.",
+      "publish_at": "2027-01-18T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-one-verb",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-one-verb/01.jpg",
+      "caption": "One verb per moment 💡\n\"Pours, spins, splashes and explodes\" is four clips. Pick one and give it an ending.\n\nBad: \"the coffee pours, spins and splashes\"\nBetter: \"0-4s: the coffee pours into the cup and fills it\"\n\nSave this.\n\n#aivideo #promptengineering #aifilmmaking #contentcreator #aitips",
+      "publish_at": "2027-01-19T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-one-verb",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "One verb per moment\n\n\"Pours, spins, splashes and explodes\" is four clips. Pick one and give it an ending.\n\nBad: \"the coffee pours, spins and splashes\"\nBetter: \"0-4s: the coffee pours into the cup and fills it\"",
+      "publish_at": "2027-01-19T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-pod-croissant",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-pod-croissant/01.jpg",
+      "caption": "Prompt of the day: a croissant torn open 🎬\nCopy it and swap the details for your product:\n\nClose-up: a golden croissant on a dark wooden board. 0-3s: two hands tear it open. 3-6s: thin flakes fall, steam rises in warm backlight. 6-8s: the hands stop, the layers face the camera. Eye level, 85mm feel, static camera. Clean unbranded frame.\n\nSettings: 9:16, 8 seconds.\nWant a prompt for your product? Comment PROMPT.\n\n#aivideo #promptengineering #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-20T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-pod-croissant",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Prompt of the day — a croissant torn open:\n\nClose-up: a golden croissant on a dark wooden board. 0-3s: two hands tear it open. 3-6s: thin flakes fall, steam rises in warm backlight. 6-8s: the hands stop, the layers face the camera. Eye level, 85mm feel, static camera. Clean unbranded frame.\n\nSwap the details for your product. 9:16, 8 seconds.",
+      "publish_at": "2027-01-20T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-five-words",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-five-words/01.jpg",
+      "caption": "Five words on screen, max 💡\nPeople read text on screen in a second or two. Long lines get skipped.\n\nBad: \"Visit our new store for the best deals in town\"\nBetter: \"New store. Open today.\"\n\nSave this.\n\n#aivideo #promptengineering #aifilmmaking #contentcreator #aitips",
+      "publish_at": "2027-01-21T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-five-words",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Five words on screen, max\n\nPeople read text on screen in a second or two. Long lines get skipped.\n\nBad: \"Visit our new store for the best deals in town\"\nBetter: \"New store. Open today.\"",
+      "publish_at": "2027-01-21T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-hardest-part",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-hardest-part/01.jpg",
+      "caption": "What's the hardest part of an AI ad for you? 🤔\n\n1 — the idea\n2 — the shot list\n3 — the prompt\n4 — the edit\n\nReply with a number — I'll post about the top one.\n\n#aivideo #contentcreator #smallbusiness #videomarketing #aiads",
+      "publish_at": "2027-01-22T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-hardest-part",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "What's the hardest part of an AI ad for you?\n\n1 — the idea\n2 — the shot list\n3 — the prompt\n4 — the edit\n\nReply with a number — I'll post about the top one.",
+      "publish_at": "2027-01-22T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-pod-honey",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-pod-honey/01.jpg",
+      "caption": "Prompt of the day: honey on a dipper 🎬\nCopy it and swap the details for your product:\n\nMacro: a wooden honey dipper above a glass jar. 0-4s: thick golden honey drips slowly back into the jar. 4-8s: the last thread thins and breaks. Static camera, 100mm macro feel. Warm backlight, dark background. Clean unbranded frame.\n\nSettings: 9:16, 8 seconds.\nWant a prompt for your product? Comment PROMPT.\n\n#aivideo #promptengineering #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-23T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-pod-honey",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Prompt of the day — honey on a dipper:\n\nMacro: a wooden honey dipper above a glass jar. 0-4s: thick golden honey drips slowly back into the jar. 4-8s: the last thread thins and breaks. Static camera, 100mm macro feel. Warm backlight, dark background. Clean unbranded frame.\n\nSwap the details for your product. 9:16, 8 seconds.",
+      "publish_at": "2027-01-23T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-cut-on-motion",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-cut-on-motion/01.jpg",
+      "caption": "Cut on motion 💡\nCut while something is moving. The eye follows the motion into the next shot and doesn't notice the cut.\n\nBad: cut after the move stops and the shot sits still\nBetter: cut mid-pour, mid-turn, mid-step\n\nSave this.\n\n#aivideo #promptengineering #aifilmmaking #contentcreator #aitips",
+      "publish_at": "2027-01-24T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-cut-on-motion",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Cut on motion\n\nCut while something is moving. The eye follows the motion into the next shot and doesn't notice the cut.\n\nBad: cut after the move stops and the shot sits still\nBetter: cut mid-pour, mid-turn, mid-step",
+      "publish_at": "2027-01-24T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-pod-lipstick",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-pod-lipstick/01.jpg",
+      "caption": "Prompt of the day: a lipstick twist-up 🎬\nCopy it and swap the details for your product:\n\nMacro: a red lipstick in a gold case on black glass. 0-3s: the lipstick twists up out of the case. 3-6s: slow half orbit, a soft highlight slides across the gold. 6-8s: the camera stops. Hard key light from the left, deep black background. Clean unbranded frame.\n\nSettings: 9:16, 8 seconds.\nWant a prompt for your product? Comment PROMPT.\n\n#aivideo #promptengineering #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-25T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-pod-lipstick",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Prompt of the day — a lipstick twist-up:\n\nMacro: a red lipstick in a gold case on black glass. 0-3s: the lipstick twists up out of the case. 3-6s: slow half orbit, a soft highlight slides across the gold. 6-8s: the camera stops. Hard key light from the left, deep black background. Clean unbranded frame.\n\nSwap the details for your product. 9:16, 8 seconds.",
+      "publish_at": "2027-01-25T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-time-of-day",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-time-of-day/01.jpg",
+      "caption": "Say what time of day it is 💡\n\"Morning light\" and \"golden hour\" make two different ads. Tell the model when it is.\n\nBad: \"nice lighting\"\nBetter: \"low golden-hour sun from the right, long soft shadows\"\n\nSave this.\n\n#aivideo #promptengineering #aifilmmaking #contentcreator #aitips",
+      "publish_at": "2027-01-26T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-time-of-day",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Say what time of day it is\n\n\"Morning light\" and \"golden hour\" make two different ads. Tell the model when it is.\n\nBad: \"nice lighting\"\nBetter: \"low golden-hour sun from the right, long soft shadows\"",
+      "publish_at": "2027-01-26T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-pod-ice",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-pod-ice/01.jpg",
+      "caption": "Prompt of the day: ice into a glass 🎬\nCopy it and swap the details for your product:\n\nClose-up: a tall glass on a dark bar counter. 0-3s: three ice cubes drop in, one by one. 3-6s: sparkling water pours over them, bubbles rise. 6-8s: the glass settles, condensation forms. Eye level, 85mm feel, static camera. Cool backlight. Clean unbranded frame.\n\nSettings: 9:16, 8 seconds.\nWant a prompt for your product? Comment PROMPT.\n\n#aivideo #promptengineering #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-27T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-pod-ice",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Prompt of the day — ice into a glass:\n\nClose-up: a tall glass on a dark bar counter. 0-3s: three ice cubes drop in, one by one. 3-6s: sparkling water pours over them, bubbles rise. 6-8s: the glass settles, condensation forms. Eye level, 85mm feel, static camera. Cool backlight. Clean unbranded frame.\n\nSwap the details for your product. 9:16, 8 seconds.",
+      "publish_at": "2027-01-27T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-product-in-2s",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-product-in-2s/01.jpg",
+      "caption": "Show the product in 2 seconds 💡\nIf people can't tell what you sell by second two, they're gone.\n\nBad: a slow sunrise, then the product at second 6\nBetter: the product in motion from the first frame\n\nSave this.\n\n#aivideo #promptengineering #aifilmmaking #contentcreator #aitips",
+      "publish_at": "2027-01-28T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-product-in-2s",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Show the product in 2 seconds\n\nIf people can't tell what you sell by second two, they're gone.\n\nBad: a slow sunrise, then the product at second 6\nBetter: the product in motion from the first frame",
+      "publish_at": "2027-01-28T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-valentines-what",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-valentines-what/01.jpg",
+      "caption": "Making a Valentine's ad? 🤔\n\n1 — flowers\n2 — sweets and cakes\n3 — a dinner\n4 — jewelry and gifts\n\nReply with a number — I'll write prompts for the top one.\n\n#aivideo #contentcreator #smallbusiness #videomarketing #aiads",
+      "publish_at": "2027-01-29T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-valentines-what",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Making a Valentine's ad?\n\n1 — flowers\n2 — sweets and cakes\n3 — a dinner\n4 — jewelry and gifts\n\nReply with a number — I'll write prompts for the top one.",
+      "publish_at": "2027-01-29T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-pod-ring",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-pod-ring/01.jpg",
+      "caption": "Prompt of the day: a ring box opening 🎬\nCopy it and swap the details for your product:\n\nClose-up: a dark velvet ring box on a soft grey surface. 0-3s: the lid opens slowly. 3-6s: a thin gold ring catches the light, small sparkles. 6-8s: the push-in ends, the camera holds. Soft key light from above left, dark background. Clean unbranded frame.\n\nSettings: 9:16, 8 seconds.\nWant a prompt for your product? Comment PROMPT.\n\n#aivideo #promptengineering #aiads #videomarketing #contentcreator",
+      "publish_at": "2027-01-30T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-pod-ring",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Prompt of the day — a ring box opening:\n\nClose-up: a dark velvet ring box on a soft grey surface. 0-3s: the lid opens slowly. 3-6s: a thin gold ring catches the light, small sparkles. 6-8s: the push-in ends, the camera holds. Soft key light from above left, dark background. Clean unbranded frame.\n\nSwap the details for your product. 9:16, 8 seconds.",
+      "publish_at": "2027-01-30T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-ig-s-side-light",
+      "brand": "salam",
+      "account": "en",
+      "platform": "instagram",
+      "type": "IMAGE",
+      "media": "assets/social/en-s-side-light/01.jpg",
+      "caption": "Side light shows texture 💡\nLight from the side shows fabric, crust and wood grain. Light from the front flattens them.\n\nBad: \"bright even light\"\nBetter: \"low side light from the left, soft shadows on the texture\"\n\nSave this.\n\n#aivideo #promptengineering #aifilmmaking #contentcreator #aitips",
+      "publish_at": "2027-01-31T17:10:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "en-th-s-side-light",
+      "brand": "salam",
+      "account": "en",
+      "platform": "threads",
+      "type": "TEXT",
+      "caption": "Side light shows texture\n\nLight from the side shows fabric, crust and wood grain. Light from the front flattens them.\n\nBad: \"bright even light\"\nBetter: \"low side light from the left, soft shadows on the texture\"",
+      "publish_at": "2027-01-31T17:12:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-photo-ruki",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "PHOTO_DRAFT",
+      "media": [
+        "assets/social/salam-027-ruki/01.jpg",
+        "assets/social/salam-027-ruki/02.jpg",
+        "assets/social/salam-027-ruki/03.jpg",
+        "assets/social/salam-027-ruki/04.jpg",
+        "assets/social/salam-027-ruki/05.jpg",
+        "assets/social/salam-027-ruki/06.jpg"
+      ],
+      "caption": "Странные руки в ИИ-видео? 🖐\nЛишние пальцы, сломанный хват, руки «плывут». Листайте: четыре правки промпта, после которых руки выглядят естественно.\n\nНапишите свой промпт в комментариях — подскажем, что поправить.\n\n#промпт #нейросети #ии #видеомаркетинг #salammotion",
+      "publish_at": "2026-12-11T06:45:00Z",
+      "status": "scheduled"
     }
   ]
 }
