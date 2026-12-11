@@ -733,4 +733,22 @@ console.log('ok 31 TikTok');
 }
 console.log('ok 32 TikTok фото');
 
+// 33. Своя обложка Reels (cover → cover_url); без обложки на сайте запись ждёт
+{
+  assert.deepEqual(validate(post({ cover: 'assets/c.jpg' })), []);
+  assert.ok(validate(post({ type: 'IMAGE', media: 'assets/a.jpg', cover: 'assets/c.jpg' })).some(e => /cover/.test(e)));
+  assert.ok(validate(post({ cover: 'assets/c.png' })).some(e => /cover/.test(e)));
+  let coverLive = false; const calls = []; const ok = okInstagram();
+  const h = (m, u, p) => {
+    if (m === 'HEAD') return { status: u.pathname.endsWith('/c.jpg') && !coverLive ? 404 : 200 };
+    return ok(m, u, p);
+  };
+  const q = await writeQueue([post({ id: 'rc', cover: 'assets/c.jpg' })], 'qc.json');
+  let r = await run('publish', q, fakeFetch(h, calls)); assert.deepEqual(r.s.published, []);
+  coverLive = true; r = await run('publish', q, fakeFetch(h, calls)); assert.deepEqual(r.s.published, ['rc']);
+  const create = calls.find(c => c.method === 'POST' && c.params.media_type === 'REELS');
+  assert.equal(create.params.cover_url, 'https://artega909-del.github.io/assets/c.jpg');
+}
+console.log('ok 33 обложка Reels');
+
 console.log('\nВсе проверки пройдены');
