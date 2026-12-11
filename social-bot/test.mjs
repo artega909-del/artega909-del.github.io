@@ -751,4 +751,50 @@ console.log('ok 32 TikTok фото');
 }
 console.log('ok 33 обложка Reels');
 
+// 34. Тренды, SEO и обложки: своя статистика + тренды YouTube + подсказки + обложки, токены не попадают в отчёт
+{
+  const tr = await import('./trends.mjs');
+  assert.deepEqual(tr.words('ИИ-видео: как сделать рекламу за 5 минут?'), ['видео', 'сделать', 'рекламу', 'минут']);
+  assert.deepEqual(tr.hashtags('Круто #AI #ии_видео'), ['#ai', '#ии_видео']);
+  assert.equal(tr.titleStats(['Привет 🔥', 'ВАУ 3 шага?']).withEmoji, 50);
+  assert.equal(tr.engagement({ reach: 200, likes: 10, saved: 6, shares: 4 }), 10);
+  const root = await mkdtemp(path.join(tmpdir(), 'trends-'));
+  await import('node:fs/promises').then(f => f.mkdir(path.join(root, 'social-bot')));
+  const T = Date.parse('2026-12-11T00:00:00Z');
+  await writeFile(path.join(root, 'social-bot', 'trends-config.json'), JSON.stringify({ days: 14, queries: [{ q: 'ии видео', region: 'RU', lang: 'ru' }] }));
+  await writeFile(path.join(root, 'social-bot', 'queue.json'), JSON.stringify({ posts: [
+    { id: 'r1', platform: 'instagram', type: 'REELS', status: 'published', media_id: 'M1', publish_at: '2026-12-05T17:00:00Z', caption: 'Ролик\nтекст', cover_ms: 0 },
+    { id: 't1', platform: 'threads', type: 'TEXT', status: 'published', media_id: 'T1', publish_at: '2026-12-05T05:10:00Z', caption: 'Пост' },
+    { id: 'y1', platform: 'youtube', type: 'SHORT', status: 'published', media_id: 'Y1', publish_at: '2026-12-05T16:05:00Z', title: 'Шорт #shorts' },
+    { id: 'old', platform: 'instagram', type: 'REELS', status: 'published', media_id: 'M0', publish_at: '2026-01-01T00:00:00Z', caption: 'старый' },
+  ] }));
+  const jpg = await readFile(path.join(path.dirname(new URL(import.meta.url).pathname), 'design', 'logo.png'));
+  const seen = [];
+  const f = async (url, init = {}) => {
+    const u = new URL(url); seen.push(u.host + u.pathname);
+    const J = (o, st = 200, h = {}) => new Response(JSON.stringify(o), { status: st, headers: { 'content-type': 'application/json; charset=utf-8', ...h } });
+    if (u.host === 'oauth2.googleapis.com') return J({ access_token: 'ya29.SECRET' });
+    if (u.pathname.endsWith('/M1/insights')) return J({ data: [{ name: 'views', values: [{ value: 900 }] }, { name: 'reach', values: [{ value: 500 }] }, { name: 'saved', values: [{ value: 20 }] }, { name: 'likes', values: [{ value: 30 }] }] });
+    if (u.pathname.endsWith('/T1/insights')) return J({ data: [{ name: 'views', values: [{ value: 120 }] }, { name: 'likes', values: [{ value: 4 }] }] });
+    if (u.pathname.endsWith('/youtube/v3/search')) { assert.equal(u.searchParams.get('videoDuration'), 'short'); return J({ items: [{ id: { videoId: 'A' } }, { id: { videoId: 'B' } }] }); }
+    if (u.pathname.endsWith('/youtube/v3/videos') && u.searchParams.get('id') === 'Y1') return J({ items: [{ id: 'Y1', statistics: { viewCount: '345', likeCount: '9' } }] });
+    if (u.pathname.endsWith('/youtube/v3/videos')) return J({ items: ['A', 'B'].map((id, i) => ({ id, snippet: { title: i ? 'Реклама нейросеть 🔥 #ии' : 'ИИ видео реклама за минуту', channelTitle: 'К' + i, publishedAt: '2026-12-08T00:00:00Z', tags: ['нейросеть'], thumbnails: { high: { url: `https://i.ytimg.com/vi/${id}/hq.jpg` } } }, statistics: { viewCount: String(100000 * (i + 1)), likeCount: '5' } })) });
+    if (u.host === 'suggestqueries.google.com') return J(['ии видео', ['ии видео из фото', 'ии видео бесплатно']]);
+    if (u.host === 'i.ytimg.com') return new Response(jpg, { status: 200 });
+    return J({ error: { message: 'unhandled ' + u.pathname } }, 404);
+  };
+  const logs = [];
+  const env2 = { INSTAGRAM_ACCESS_TOKEN: 'IGSECRET', THREADS_ACCESS_TOKEN: 'THSECRET', YOUTUBE_CLIENT_ID: 'id', YOUTUBE_CLIENT_SECRET: 'cs', YOUTUBE_REFRESH_TOKEN: 'rt' };
+  const d = await tr.main({ env: env2, fetchFn: f, now: T, root, log: s => logs.push(s) });
+  assert.equal(d.own.rows.length, 3, 'старый пост (больше 60 дней) не считается');
+  assert.equal(d.own.rows.find(r => r.id === 'y1').views, 345);
+  assert.equal(d.trends[0].videos[0].id, 'B');
+  assert.deepEqual(d.suggest['ии видео'], ['ии видео из фото', 'ии видео бесплатно']);
+  const md = await readFile(path.join(root, 'social-bot', 'reports', 'trends-latest.md'), 'utf8');
+  assert.match(md, /Наши посты/); assert.match(md, /ии видео из фото/); assert.match(md, /#ии/); assert.match(md, /Обложки/);
+  assert.ok(!/SECRET|ya29/.test(md + JSON.stringify(d) + logs.join('\n')), 'токены не попадают в отчёт');
+  assert.ok(seen.some(s => s.startsWith('graph.instagram.com')), 'токен IG… идёт в graph.instagram.com');
+}
+console.log('ok 34 тренды, SEO и обложки');
+
 console.log('\nВсе проверки пройдены');

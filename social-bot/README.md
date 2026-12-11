@@ -171,3 +171,11 @@ TikTok сам забирает картинки с GitHub Pages (адрес по
 Ключ обновления TikTok живёт 180 дней и меняется при каждом обновлении, поэтому хранится не в секретах, а в
 `social-bot/tiktok-token.json` (для en — `tiktok-token-en.json`) в зашифрованном виде; бот сам перезаписывает файл.
 Если сменить `TIKTOK_CLIENT_SECRET`, файл перестанет читаться — подключите TikTok заново.
+
+## Тренды, SEO и обложки (еженедельный отчёт)
+
+`social-bot/trends.mjs` по понедельникам (и вручную: Actions → «Тренды, SEO и обложки — отчёт» → Run workflow) собирает:
+нашу статистику за 60 дней (Instagram, Threads, YouTube), самые просматриваемые Shorts ниши за 14 дней по словам из
+`social-bot/trends-config.json`, подсказки поиска YouTube и сравнение обложек (текст, яркость, насыщенность).
+Отчёт: `social-bot/reports/trends-latest.md`. Разбирает его и предлагает правки скилл `.claude/skills/trends-seo-covers`.
+Тренды Instagram и TikTok (и трендовый звук) через API недоступны — их скилл ищет в интернете.

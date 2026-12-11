@@ -1,0 +1,14 @@
+{
+  "_help": "Ключевые слова для анализа трендов YouTube Shorts (social-bot/trends.mjs). region — страна (RU, US…), lang — язык (ru, en). days — за сколько последних дней искать, perQuery — сколько роликов брать на запрос (каждый запрос стоит 100 единиц квоты YouTube из 10 000 в день).",
+  "days": 14,
+  "perQuery": 15,
+  "queries": [
+    { "q": "ии видео", "region": "RU", "lang": "ru" },
+    { "q": "нейросеть видео", "region": "RU", "lang": "ru" },
+    { "q": "ии реклама", "region": "RU", "lang": "ru" },
+    { "q": "мультфильм нейросеть", "region": "RU", "lang": "ru" },
+    { "q": "ai video", "region": "US", "lang": "en" },
+    { "q": "ai commercial", "region": "US", "lang": "en" },
+    { "q": "ai short film", "region": "US", "lang": "en" }
+  ]
+}
