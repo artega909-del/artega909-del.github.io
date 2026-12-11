@@ -601,6 +601,19 @@ console.log('ok 28 Threads: повтор публикации, если конт
   // check показывает канал
   const r7 = await run('check', await writeQueue([]), fakeFetch(mk()), yEnv);
   assert.equal(r7.s.youtube.main, 'Salam Motion');
+  // своя обложка Shorts: ставится после загрузки; если YouTube её не принял — видео всё равно опубликовано, в записи пометка
+  assert.ok(validate(sh({ thumbnail: 'assets/a.gif' })).some(e => /thumbnail/.test(e)));
+  assert.ok(validate(sh({ thumbnail: '../x.jpg' })).some(e => /thumbnail/.test(e)));
+  for (const ok of [true, false]) {
+    const c8 = [];
+    const h8 = (m, u, p) => (u.pathname === '/upload/youtube/v3/thumbnails/set' ? (ok ? { status: 200, json: {} } : { status: 403, json: { error: { message: 'no permission' } } }) : mk()(m, u, p));
+    const q8 = await writeQueue([sh({ thumbnail: 'social-bot/design/logo.png' })], 'q8.json');
+    const r8 = await run('publish', q8, fakeFetch(h8, c8), yEnv);
+    assert.deepEqual(r8.s.published, ['y1']);
+    const t8 = c8.find(c => c.url.endsWith('/thumbnails/set'));
+    assert.ok(t8 && t8.params.bytes > 0, 'картинка загружается');
+    assert.equal(ok ? (await readPosts(q8))[0].note ?? null : !!/обложка/.test((await readPosts(q8))[0].note), ok ? null : true);
+  }
 }
 console.log('ok 29 YouTube Shorts');
 
