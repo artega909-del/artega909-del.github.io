@@ -3505,7 +3505,10 @@
       "media": "assets/social/stories/1211-am-sovet-shumy.jpg",
       "caption": "",
       "publish_at": "2026-12-11T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18026292155948339",
+      "permalink": "https://www.instagram.com/stories/salammotion/4049570842602566786",
+      "published_at": "2026-12-11T05:21:36.817Z"
     },
     {
       "id": "story-1211-pm-zvuk",
@@ -3996,7 +3999,10 @@
       "type": "TEXT",
       "caption": "Звук в ИИ-ролике — это 4 слоя: фон, шумы, реплика, музыка.\n\nГлавная ошибка — две музыки сразу: своя из генерации и своя на монтаже. Получается хаос.\n\nВы звук оставляете из генерации или кладёте свой?",
       "publish_at": "2026-12-11T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18132671590849889",
+      "permalink": "https://www.threads.com/@art_motion909/post/Dgy91LOFsCq",
+      "published_at": "2026-12-11T05:21:42.383Z"
     },
     {
       "id": "th-1212-text",
@@ -4256,7 +4262,11 @@
       "media": "assets/salam-shorts-sm-lemonade-ru.mp4",
       "caption": "Предметная съёмка без съёмки: лимонад из одной фразы 🍹\nОдна фраза → сценарий по секундам → видео, где продукт собирается в воздухе.\n\nНапишите РЕКЛАМА в комментариях.\nИнтерфейс показан схематично. Сценарий и видео сделаны ИИ.\n\n#ии #нейросети #реклама #видеореклама #salammotion",
       "publish_at": "2026-12-10T08:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "note": "черновик во «Входящих» TikTok: откройте уведомление, вставьте подпись из caption и нажмите «Опубликовать»",
+      "media_id": "v_inbox_file~v2.7717911929335023637",
+      "permalink": null,
+      "published_at": "2026-12-11T05:22:15.929Z"
     },
     {
       "id": "en-ig-31-lens",
