@@ -69,6 +69,14 @@ p.note{font:500 30px/1.4 "Inter";color:#8d8a99;margin-top:26px}
 .stack>*+*{margin-top:26px}
 `;
 
+// Надписи на слайдах. Язык задаёт файл данных: export const lang = 'ru' (по умолчанию en).
+const TXT = {
+  en: { swipe: 'swipe →', small: "Link in bio. Save this post so you don't lose it.", comment: 'Comment', bad: 'Bad', better: 'Better', prompt: 'Prompt',
+    pod: 'Prompt of the day', podNote: 'Full prompt in the caption · 9:16 · 8 s', tip: 'Prompt tip', question: 'Question', note: 'Founder note' },
+  ru: { swipe: 'листай →', small: 'Ссылка в шапке профиля. Сохраните пост, чтобы не потерять.', comment: 'Напишите в комментариях', bad: 'Плохо', better: 'Лучше', prompt: 'Промпт',
+    pod: 'Промпт дня', podNote: 'Полный промпт — в подписи · 9:16 · 8 секунд', tip: 'Совет', question: 'Вопрос', note: 'Изнутри Salam Motion' },
+};
+let L = TXT.en;
 const head = (i, n) => `<div class="glow"></div><div class="head"><img src="${LOGO}"><span class="site">salammotion.com</span>${n ? `<span class="num">${String(i).padStart(2, '0')} / ${String(n).padStart(2, '0')}</span>` : ''}</div>`;
 const rows = rs => `<div class="rows">${rs.map(([l, r]) => `<div class="row"><div class="l">${esc(l)}</div><div class="r">${rich(r)}</div></div>`).join('')}</div>`;
 const say = (lab, text, gray) => `<div class="box${gray ? ' gray' : ''}"><div class="lab">${esc(lab)}</div><div class="say">${esc(text)}</div></div>`;
@@ -91,15 +99,15 @@ const SLIDES = {
     <h1>${h1Lines(s.h1).map(l => `<span class="ln">${rich(l)}</span>`).join('')}</h1>
     <p class="lead">${esc(s.p)}</p>`,
   list: s => `${s.kick ? `<div class="kick">${esc(s.kick)}</div>` : ''}${s.h2 ? `<h2>${rich(s.h2)}</h2>` : ''}${s.p ? `<p class="txt" style="margin-bottom:22px">${esc(s.p)}</p>` : ''}${rows(s.rows)}${s.note ? `<p class="note">${esc(s.note)}</p>` : ''}`,
-  code: s => `<div class="kick">${esc(s.kick)}</div><h2>${rich(s.h2)}</h2>${code(s.label || 'Prompt', s.code)}${s.p ? `<p class="txt" style="margin-top:30px">${esc(s.p)}</p>` : ''}`,
+  code: s => `<div class="kick">${esc(s.kick)}</div><h2>${rich(s.h2)}</h2>${code(s.label || L.prompt, s.code)}${s.p ? `<p class="txt" style="margin-top:30px">${esc(s.p)}</p>` : ''}`,
   pairs: s => s.items.map(it => `<div class="pair"><div class="kick">${esc(it.kick)}</div><h3>${rich(it.title)}</h3><p class="txt">${esc(it.text)}</p>${it.code ? `<div class="snip">${esc(it.code)}</div>` : ''}</div>`).join(''),
-  badbetter: s => `<div class="kick">${esc(s.kick)}</div><h2>${rich(s.h2)}</h2>${s.p ? `<p class="txt" style="margin-bottom:30px">${esc(s.p)}</p>` : ''}<div class="stack">${say(s.badLabel || 'Bad', s.bad, true)}${say(s.betterLabel || 'Better', s.better)}</div>`,
-  cta: s => `<h2>${rich(s.h2)}</h2><p class="txt">${esc(s.p)}</p>${s.site !== false ? `<div class="pill">salammotion.com</div><p class="small">${esc(s.small || "Link in bio. Save this post so you don't lose it.")}</p>` : ''}<div style="margin-top:40px">${say('Comment', s.comment)}</div>`,
+  badbetter: s => `<div class="kick">${esc(s.kick)}</div><h2>${rich(s.h2)}</h2>${s.p ? `<p class="txt" style="margin-bottom:30px">${esc(s.p)}</p>` : ''}<div class="stack">${say(s.badLabel || L.bad, s.bad, true)}${say(s.betterLabel || L.better, s.better)}</div>`,
+  cta: s => `<h2>${rich(s.h2)}</h2><p class="txt">${esc(s.p)}</p>${s.site !== false ? `<div class="pill">salammotion.com</div><p class="small">${esc(s.small || L.small)}</p>` : ''}<div style="margin-top:40px">${say(L.comment, s.comment)}</div>`,
   // одиночные посты
-  pod: s => `<div class="kick">Prompt of the day</div><h2>${rich(s.title)}</h2>${code('Prompt', s.prompt)}<p class="note">Full prompt in the caption · 9:16 · 8 s</p>`,
-  tip: s => `<div class="kick">${esc(s.kick || 'Prompt tip')}</div><h2>${rich(s.title)}</h2><p class="txt" style="margin-bottom:36px">${esc(s.text)}</p><div class="stack">${say('Bad', s.bad, true)}${say('Better', s.better)}</div>`,
-  question: s => `<div class="kick">Question</div><h2>${rich(s.title)}</h2>${rows(s.options.map((o, i) => [String(i + 1), o]))}<div style="margin-top:34px">${say('Comment', s.comment)}</div>`,
-  note: s => `<div class="kick">${esc(s.kick || 'Founder note')}</div><h2>${rich(s.title)}</h2><p class="txt">${esc(s.text)}</p><div style="margin-top:40px">${say('Comment', s.comment)}</div>`,
+  pod: s => `<div class="kick">${esc(L.pod)}</div><h2>${rich(s.title)}</h2>${code(L.prompt, s.prompt)}<p class="note">${esc(L.podNote)}</p>`,
+  tip: s => `<div class="kick">${esc(s.kick || L.tip)}</div><h2>${rich(s.title)}</h2><p class="txt" style="margin-bottom:36px">${esc(s.text)}</p><div class="stack">${say(L.bad, s.bad, true)}${say(L.better, s.better)}</div>`,
+  question: s => `<div class="kick">${esc(L.question)}</div><h2>${rich(s.title)}</h2>${rows(s.options.map((o, i) => [String(i + 1), o]))}<div style="margin-top:34px">${say(L.comment, s.comment)}</div>`,
+  note: s => `<div class="kick">${esc(s.kick || L.note)}</div><h2>${rich(s.title)}</h2><p class="txt">${esc(s.text)}</p><div style="margin-top:40px">${say(L.comment, s.comment)}</div>`,
 };
 
 const ANIM_CSS = `
@@ -117,7 +125,7 @@ const ANIM_CSS = `
 
 function page(body, { i, n, swipe, top, anim, extraCss = '' }) {
   return `<!doctype html><html><head><meta charset="utf-8"><style>${CSS}${anim ? ANIM_CSS : ''}${extraCss}</style></head>
-<body><div class="slide${anim ? ' anim' : ''}">${head(i, n)}<div class="body${top ? ' top' : ''}">${body}</div>${swipe ? '<div class="swipe">swipe →</div>' : ''}</div></body></html>`;
+<body><div class="slide${anim ? ' anim' : ''}">${head(i, n)}<div class="body${top ? ' top' : ''}">${body}</div>${swipe ? `<div class="swipe">${L.swipe}</div>` : ''}</div></body></html>`;
 }
 
 // Текст не должен выходить за поля и залезать на нижнюю строку «swipe».
@@ -164,14 +172,19 @@ async function animCover(pg, html, outMp4, tmpDir, label) {
   await rm(tmpDir, { recursive: true, force: true });
 }
 
-export async function build({ carousels = [], singles = [] }, { only = null, anim = true, tmp = path.join(ROOT, '.make-tmp') } = {}) {
+// Папка поста. По умолчанию en-NN-slug / en-s-slug; файл данных может задать свою: export const dirOf = (item, kind) => '…'
+export const dirFor = (data, item, kind) => (data.dirOf ? data.dirOf(item, kind) : kind === 'carousel' ? `en-${item.n}-${item.slug}` : `en-s-${item.slug}`);
+
+export async function build(data, { only = null, anim = true, tmp = path.join(ROOT, '.make-tmp') } = {}) {
+  const { carousels = [], singles = [] } = data;
+  L = TXT[data.lang] || TXT.en;
   const browser = await chromium.launch();
   const pg = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
   const done = [];
   try {
     for (const c of carousels) {
       if (only && !only.includes(c.slug)) continue;
-      const dir = path.join(ROOT, 'assets/social', `en-${c.n}-${c.slug}`); await mkdir(dir, { recursive: true });
+      const dir = path.join(ROOT, 'assets/social', dirFor(data, c, 'carousel')); await mkdir(dir, { recursive: true });
       const n = c.slides.length;
       for (let k = 0; k < n; k++) {
         const s = c.slides[k], i = k + 1, last = i === n;
@@ -179,13 +192,13 @@ export async function build({ carousels = [], singles = [] }, { only = null, ani
         await shot(pg, html, path.join(dir, `${String(i).padStart(2, '0')}.jpg`), `${c.slug} слайд ${i}`);
         if (k === 0 && anim) await animCover(pg, page(SLIDES.cover(s), { i, n, swipe: true, anim: true }), path.join(dir, '01.mp4'), path.join(tmp, c.slug), `${c.slug} обложка`);
       }
-      done.push(c.slug); console.log(`✓ en-${c.n}-${c.slug}: ${n} слайдов`);
+      done.push(c.slug); console.log(`✓ ${dirFor(data, c, 'carousel')}: ${n} слайдов`);
     }
     for (const s of singles) {
       if (only && !only.includes(s.slug)) continue;
-      const dir = path.join(ROOT, 'assets/social', `en-s-${s.slug}`); await mkdir(dir, { recursive: true });
+      const dir = path.join(ROOT, 'assets/social', dirFor(data, s, 'single')); await mkdir(dir, { recursive: true });
       await shot(pg, page(SLIDES[s.t](s), {}), path.join(dir, '01.jpg'), s.slug);
-      done.push(s.slug); console.log(`✓ en-s-${s.slug}`);
+      done.push(s.slug); console.log(`✓ ${dirFor(data, s, 'single')}`);
     }
   } finally { await browser.close(); await rm(tmp, { recursive: true, force: true }); }
   return done;
