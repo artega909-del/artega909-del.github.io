@@ -3546,7 +3546,10 @@
       "media": "assets/social/stories/1212-am-sovet-tret.jpg",
       "caption": "",
       "publish_at": "2026-12-12T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18141489193634404",
+      "permalink": "https://www.instagram.com/stories/salammotion/4050295751645082141",
+      "published_at": "2026-12-12T05:21:51.556Z"
     },
     {
       "id": "story-1212-pm-kvartira",
@@ -4029,7 +4032,10 @@
       "type": "TEXT",
       "caption": "Квартира ещё не построена, а видео-тур по ней уже есть.\n\nПлан: план квартиры поднимается в 3D → камера входит в дверь → гостиная в закатном свете → кухня → вид из окна.\n\nЗастройщики, это для вас. Какой объект показать?",
       "publish_at": "2026-12-12T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18122742665050777",
+      "permalink": "https://www.threads.com/@art_motion909/post/Dg1ip6llVpA",
+      "published_at": "2026-12-12T05:22:03.453Z"
     },
     {
       "id": "th-1213-text",
