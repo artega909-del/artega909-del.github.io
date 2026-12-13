@@ -10,10 +10,10 @@ on:
         required: true
         type: string
       account:
-        description: 'main — Salam Motion, en — Artega, roblox — @bloxforge_ai'
+        description: 'Чей это TikTok? main — Salam Motion, en — Artega, roblox — @bloxforge_ai'
         type: choice
-        options: [main, en, roblox]
-        default: main
+        options: ['— выберите аккаунт —', main, en, roblox]
+        default: '— выберите аккаунт —'
 
 permissions:
   contents: write
@@ -35,10 +35,12 @@ jobs:
         env:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
-          TIKTOK_CODE: ${{ inputs.code }}
+          ACCOUNT: ${{ inputs.account }}
         run: |
-          echo "::add-mask::$TIKTOK_CODE"
-          node social-bot/tiktok.mjs auth "${{ inputs.account }}"
+          # код читаем из события, чтобы он не попал в лог шага
+          TIKTOK_CODE=$(jq -r '.inputs.code' "$GITHUB_EVENT_PATH"); echo "::add-mask::$TIKTOK_CODE"; export TIKTOK_CODE
+          case "$ACCOUNT" in main|en|roblox) ;; *) echo "::error::Выберите аккаунт: main, en или roblox"; exit 1;; esac
+          node social-bot/tiktok.mjs auth "$ACCOUNT"
       - name: Сохранить зашифрованный токен
         run: |
           git config user.name "social-bot"
