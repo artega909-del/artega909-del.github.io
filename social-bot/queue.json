@@ -6374,8 +6374,11 @@
         "ai video"
       ],
       "publish_at": "2026-12-13T16:05:00Z",
-      "status": "scheduled",
-      "thumbnail": "assets/social/reels-2026-12/g-class-ru.jpg"
+      "status": "published",
+      "thumbnail": "assets/social/reels-2026-12/g-class-ru.jpg",
+      "media_id": "TWtIDvov0_w",
+      "permalink": "https://www.youtube.com/shorts/TWtIDvov0_w",
+      "published_at": "2026-12-13T16:11:51.988Z"
     },
     {
       "id": "en-ig-reel-g-class",
