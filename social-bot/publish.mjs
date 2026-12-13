@@ -414,7 +414,7 @@ export async function main({
   const ttKey = (env.TIKTOK_CLIENT_KEY || '').trim(), ttSecret = (env.TIKTOK_CLIENT_SECRET || '').trim();
   const ttFor = name => (ttKey && ttSecret && existsSync(tokenFile(name, repoRoot)) ? ttClient({ fetchFn, clientKey: ttKey, clientSecret: ttSecret, file: tokenFile(name, repoRoot), now }) : null);
   const accounts = { main: { name: 'main', label: 'основной', api, igId, threads, yt: ytFor(''), tt: ttFor('main'), sfx: '' } };
-  for (const name of ['en']) {
+  for (const name of ['en', 'roblox']) { // roblox — только TikTok @bloxforge_ai
     const sfx = '_' + name.toUpperCase();
     const id = (env['INSTAGRAM_ACCOUNT_ID' + sfx] || '').trim();
     const thT = (env['THREADS_ACCESS_TOKEN' + sfx] || '').trim();
