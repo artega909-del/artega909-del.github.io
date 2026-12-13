@@ -3587,7 +3587,10 @@
       "media": "assets/social/stories/1213-am-sovet-fon.jpg",
       "caption": "",
       "publish_at": "2026-12-13T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18126716032977201",
+      "permalink": "https://www.instagram.com/stories/salammotion/4051020527804099755",
+      "published_at": "2026-12-13T05:21:51.670Z"
     },
     {
       "id": "story-1213-pm-duhi",
@@ -4062,7 +4065,10 @@
       "type": "TEXT",
       "caption": "Капля на флаконе — один из лучших первых кадров для парфюма.\n\nОна медленная, понятная и сразу показывает стекло и свет.\n\nВ промпте главное — у капли есть конец: «the drop reaches the stone and stops».",
       "publish_at": "2026-12-13T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18025735412952345",
+      "permalink": "https://www.threads.com/@art_motion909/post/Dg4HcybFsR4",
+      "published_at": "2026-12-13T05:22:03.466Z"
     },
     {
       "id": "th-1214-text",
