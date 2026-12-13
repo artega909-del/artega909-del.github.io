@@ -170,7 +170,7 @@ TikTok сам забирает картинки с GitHub Pages (адрес по
    «TikTok — подключение» с этим кодом.
 
 Ключ обновления TikTok живёт 180 дней и меняется при каждом обновлении, поэтому хранится не в секретах, а в
-`social-bot/tiktok-token.json` (для en — `tiktok-token-en.json`) в зашифрованном виде; бот сам перезаписывает файл.
+`social-bot/tiktok-token.json` (для en — `tiktok-token-en.json`, для roblox — `tiktok-token-roblox.json`) в зашифрованном виде; бот сам перезаписывает файл.
 Если сменить `TIKTOK_CLIENT_SECRET`, файл перестанет читаться — подключите TikTok заново.
 
 ## Тренды, SEO и обложки (еженедельный отчёт)

@@ -10,9 +10,9 @@ on:
         required: true
         type: string
       account:
-        description: 'main — Salam Motion, en — Artega'
+        description: 'main — Salam Motion, en — Artega, roblox — @bloxforge_ai'
         type: choice
-        options: [main, en]
+        options: [main, en, roblox]
         default: main
 
 permissions:
