@@ -3628,7 +3628,8 @@
       "media": "assets/social/stories/1214-am-sovet-sekundy.jpg",
       "caption": "",
       "publish_at": "2026-12-14T05:00:00Z",
-      "status": "scheduled"
+      "status": "failed",
+      "error": "Instagram API 500: An unknown error has occurred. (код 1)"
     },
     {
       "id": "story-1214-pm-istoriya",
@@ -4095,7 +4096,8 @@
       "type": "TEXT",
       "caption": "22 года я монтирую видео. И все эти годы видел одно: малый бизнес не может снимать рекламу каждую неделю.\n\nПоэтому мы сделали Salam Motion: одна фраза — и ИИ расписывает сценарий и делает ролик.\n\nКакой ролик нужен вашему бизнесу?",
       "publish_at": "2026-12-14T05:10:00Z",
-      "status": "scheduled"
+      "status": "failed",
+      "error": "Threads API 500: An unknown error has occurred. (код 1)"
     },
     {
       "id": "th-1215-text",
