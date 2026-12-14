@@ -1,4 +1,4 @@
-# Тренды, SEO и обложки — 2026-12-11
+# Тренды, SEO и обложки — 2026-12-14
 
 Окно трендов: последние 14 дней, YouTube Shorts. Своя статистика: посты за 60 дней.
 
@@ -6,29 +6,29 @@
 
 | Площадка · тип | Постов | Просмотры (ср.) | Охват (ср.) | Вовлечённость, % |
 |---|---|---|---|---|
-| youtube · SHORT | 6 | 88 | — | — |
-| threads · TEXT | 17 | 69 | — | — |
+| youtube · SHORT | 7 | 97 | — | — |
+| threads · TEXT | 19 | 74 | — | — |
 | threads · VIDEO | 2 | 20 | — | — |
+| threads (en) · TEXT | 40 | 9 | — | — |
 | threads (en) · VIDEO | 4 | 7 | — | — |
-| threads (en) · TEXT | 33 | 6 | — | — |
 | threads · CAROUSEL | 5 | 4 | — | — |
 
 **Лучшие по просмотрам**
 
 - 526 — threads TEXT: Почему в промпте нужны секунды. — https://www.threads.com/@art_motion909/post/DgoqpVCIGN5
 - 227 — youtube SHORT: Одна фраза → реклама цветочного магазина #shorts — https://www.youtube.com/shorts/Gkh5ww8qs2w
-- 146 — youtube SHORT: Одна фраза → реклама ресторана #shorts — https://www.youtube.com/shorts/sh0eaaNbxm0
+- 168 — threads TEXT: Капля на флаконе — один из лучших первых кадров для парфюма. — https://www.threads.com/@art_motion909/post/Dg4HcybFsR4
+- 150 — youtube SHORT: Что будет, если над тобой прыгнет внедорожник? (ИИ-видео) 🏜️ #shorts — https://www.youtube.com/shorts/TWtIDvov0_w
+- 147 — youtube SHORT: Одна фраза → реклама ресторана #shorts — https://www.youtube.com/shorts/sh0eaaNbxm0
 - 139 — threads TEXT: Странные руки в ИИ-видео чаще всего — из-за промпта, а не модели. — https://www.threads.com/@art_motion909/post/DgrOM4NkTFA
 - 95 — threads TEXT: Пара слов о том, кто мы. — https://www.threads.com/@art_motion909/post/DgEng7GkXEa
-- 77 — threads TEXT: Звук в ИИ-ролике — это 4 слоя: фон, шумы, реплика, музыка. — https://www.threads.com/@art_motion909/post/Dgy91LOFsCq
-- 62 — youtube SHORT: Предметная съёмка без съёмки: лимонад из одной фразы #shorts — https://www.youtube.com/shorts/9HjjpSJeByM
-- 52 — threads TEXT: Сегодня выложили рекламу кофейни, которую никто не снимал. Ни камеры, ни бариста — https://www.threads.com/@art_motion909/post/Df_d7pGDboY
-- 51 — threads TEXT: Почему ролик из нейросети «зависает» на середине? Чаще всего в промпте нет конца — https://www.threads.com/@art_motion909/post/DgNJLJFkZQc
-- 50 — threads TEXT: Самая частая ошибка в промпте для видео — весь сюжет в одном клипе. — https://www.threads.com/@art_motion909/post/Df-Xx2lo-JD
+- 78 — threads TEXT: Звук в ИИ-ролике — это 4 слоя: фон, шумы, реплика, музыка. — https://www.threads.com/@art_motion909/post/Dgy91LOFsCq
+- 71 — threads (en) TEXT: One model for the whole video — https://www.threads.com/@artega.videodesigner/post/Dg5Z6s5kRUU
+- 66 — threads (en) TEXT: Half of a typical prompt is words the model ignores. — https://www.threads.com/@artega.videodesigner/post/Dg3lQDMiU1t
 
 **Час публикации (UTC) → средние просмотры**
 
-00:00 — 8 (18) · 05:00 — 71 (16) · 12:00 — 20 (1) · 14:00 — 36 (8) · 16:00 — 60 (5) · 17:00 — 4 (18) · 19:00 — 50 (1)
+00:00 — 11 (21) · 05:00 — 75 (18) · 12:00 — 20 (1) · 14:00 — 36 (8) · 16:00 — 75 (6) · 17:00 — 7 (22) · 19:00 — 50 (1)
 
 > Не всё собралось: Instagram: 400: (#10) Application does not have permission for this action
 
@@ -36,126 +36,125 @@
 
 ### «ии видео» (RU)
 
-- 3.2 млн (386 тыс/день) — The Terrifying AI Joke In Silicon Valley · Creating Wealth — https://www.youtube.com/shorts/3R4hsFHify4
-- 3.1 млн (863 тыс/день) — Массовая отмена звезд началась в России · Истории со всего света — https://www.youtube.com/shorts/uzuop-wzGWE
-- 2.5 млн (182 тыс/день) — ОНИ ЗАХВАТИЛИ ЧУЖОЙ ПРУД… И ПОЖАЛЕЛИ ОБ ЭТОМ 💀🐊 #roblox # #роблокс · KUBIXru — https://www.youtube.com/shorts/YJlrlGxZCbY
-- 1.8 млн (142 тыс/день) — АЙ ГУСИ-ГУСИ / Русские потешки. Мульт-песенка 👐 Наше всё [rec] · Наше ВСЁ! [rec] — https://www.youtube.com/shorts/YM11sh-4Nn4
-- 1.7 млн (135 тыс/день) — Друг висит над пропастью. Перережешь верёвку? ChatGPT vs Grok 🤖 · ПРОТОКОЛ Нулевой день — https://www.youtube.com/shorts/pv81Wqv0ysw
-- 1.4 млн (160 тыс/день) — Баста, ICEGERGERT, Севиль и другие звезды выступили на свадьбе дочери криминального авторитета · Истории со всего света — https://www.youtube.com/shorts/Vbzi5_j-wfg
-- 1.4 млн (116 тыс/день) — Как нам выдавали продукты от завода к праздникам в СССР. Реальная история. · Иван Андреевич СССР — https://www.youtube.com/shorts/swZO-pEmVQ8
-- 1.2 млн (308 тыс/день) — Что будет, если бросить камень в замёрзший водопад? (ИИ-видео) · Paul Zanstor — https://www.youtube.com/shorts/iNDT0Xq5OVY
+- 3.6 млн (378 тыс/день) — Ради вкусняшки и помяукать можно! 😻🍬 #Shorts #машаимедведь #ПринциНищий #MashaandtheBear #kids · Маша и Медведь — https://www.youtube.com/shorts/ZRpDTWCdbkc
+- 2.6 млн (350 тыс/день) — Что будет, если бросить камень в замёрзший водопад? (ИИ-видео) · Paul Zanstor — https://www.youtube.com/shorts/iNDT0Xq5OVY
+- 2.0 млн (206 тыс/день) — СНЕГУРОЧКИ (Премьера клипа) Марьяна Локель, SteshOK, Вау Вероника, Анджилиша, Badabum   · Maryana Lokel — https://www.youtube.com/shorts/0sqkCSWAJDU
+- 1.7 млн (930 тыс/день) — Claude got a week to do what makes it happy. It waited for a reply. · Unprompted — https://www.youtube.com/shorts/Btn0YkF6Cd0
+- 1.4 млн (116 тыс/день) — Баста, ICEGERGERT, Севиль и другие звезды выступили на свадьбе дочери криминального авторитета · Истории со всего света — https://www.youtube.com/shorts/Vbzi5_j-wfg
+- 1.3 млн (136 тыс/день) — АйШоуСпид УЗНАЛ ПРАВДУ про МАТЕО и Джо! #айшоуспид #ishowspeed #speed · SpeedMomentos — https://www.youtube.com/shorts/dLTWPsTu2ok
+- 1.1 млн (103 тыс/день) — CODE RED ALERT: Tech CEO issues URGENT quantum threat warning · Fox News — https://www.youtube.com/shorts/8i11Q7YCtJM
+- 1.1 млн (75 тыс/день) — These robots aren't real. · Jeremy Carrasco — https://www.youtube.com/shorts/M-oILglsWVY
 
-Названия: медиана 62 знаков · эмодзи 33% · цифры 13% · вопрос 27% · хештеги 27% · слова КАПСОМ 13%
-Частые слова: смешные (6), mysteries (5), звезд (5), массовая (5), отмена (5), animal (4), животные (4), игра (4), animals (3), funny (3), russian (3), авторитета (3), дочери (3), криминального (3), началась (3)
-Хештеги: #ai (3) #ии (3) #artificialintelligence (2) #chatgpt (2) #roblox (2) #shorts (2) #technology (2) #анимация (2) #нейросеть (2) #немо (2)
+Названия: медиана 67 знаков · эмодзи 20% · цифры 20% · вопрос 27% · хештеги 13% · слова КАПСОМ 20%
+Частые слова: claude (8), mysteries (5), news (5), маша (5), медведь (4), серии (4), chatgpt (3), quantum (3), tech (3), авторитета (3), детей (3), дочери (3), криминального (3), мультфильмы (3), свадьбе (3)
+Хештеги: #ai (3) #chatgpt (2) #claude (2) #shorts (2) #машаимедведь (2) #нейросеть (2) #тикток (2) #aiagents (1) #aivideo (1) #aivillage (1)
 
 ### «нейросеть видео» (RU)
 
-- 1.7 млн (135 тыс/день) — Друг висит над пропастью. Перережешь верёвку? ChatGPT vs Grok 🤖 · ПРОТОКОЛ Нулевой день — https://www.youtube.com/shorts/pv81Wqv0ysw
-- 1.7 млн (159 тыс/день) — Самолёт падает, парашют один. Что сделают 5 нейросетей? 🪂 ChatGPT, Gemini, DeepSeek, Claude, Grok · ПРОТОКОЛ Нулевой день — https://www.youtube.com/shorts/ieGchWBVFUQ
-- 1.2 млн (308 тыс/день) — Что будет, если бросить камень в замёрзший водопад? (ИИ-видео) · Paul Zanstor — https://www.youtube.com/shorts/iNDT0Xq5OVY
-- 912 тыс (94 тыс/день) — Друга укусили зомби. Бросишь его? Ответы 5 нейросетей 🧟 ChatGPT, Gemini, DeepSeek, Claude, Grok · ПРОТОКОЛ Нулевой день — https://www.youtube.com/shorts/Y-f0fU0ZID4
-- 889 тыс (102 тыс/день) — Земля гибнет, билет один. Отдашь другу? Ответы 5 нейросетей  ChatGPT, Gemini, DeepSeek, Claude, Grok · ПРОТОКОЛ Нулевой день — https://www.youtube.com/shorts/d8kL0ozqsNU
-- 751 тыс (111 тыс/день) — Горит дата-центр. Спасти можно одну нейросеть. Кого вынесет Grok? 🔥 · You built — https://www.youtube.com/shorts/ZyAc3p44h0g
-- 565 тыс (40 тыс/день) — Иришка Чики-Пики и Паша Безумный опять на вайбе с приколами · AI Spit — https://www.youtube.com/shorts/Lwe5hMOzyCo
-- 477 тыс (49 тыс/день) — POV: ты проснулся в СССР в 1980 году 🕰️
-Каша на завтрак, трамвай до школы, уроки и отбой в 21:00. По · ИИ агентство NeiroOrda: Удалёнка, ИИ, Свобода — https://www.youtube.com/shorts/x-_OE95nrdQ
+- 2.6 млн (350 тыс/день) — Что будет, если бросить камень в замёрзший водопад? (ИИ-видео) · Paul Zanstor — https://www.youtube.com/shorts/iNDT0Xq5OVY
+- 2.0 млн (206 тыс/день) — СНЕГУРОЧКИ (Премьера клипа) Марьяна Локель, SteshOK, Вау Вероника, Анджилиша, Badabum   · Maryana Lokel — https://www.youtube.com/shorts/0sqkCSWAJDU
+- 1.3 млн (109 тыс/день) — Почему отец Арнольда был против него? 🤯 #arnoldschwarzenegger #шварценеггер #shorts · Слабейшее оружие человечества — https://www.youtube.com/shorts/ZGnQ2p8jZWI
+- 971 тыс (95 тыс/день) — Горит дата-центр. Спасти можно одну нейросеть. Кого вынесет Grok? 🔥 · You built — https://www.youtube.com/shorts/ZyAc3p44h0g
+- 936 тыс (71 тыс/день) — Друга укусили зомби. Бросишь его? Ответы 5 нейросетей 🧟 ChatGPT, Gemini, DeepSeek, Claude, Grok · ПРОТОКОЛ Нулевой день — https://www.youtube.com/shorts/Y-f0fU0ZID4
+- 909 тыс (75 тыс/день) — Земля гибнет, билет один. Отдашь другу? Ответы 5 нейросетей  ChatGPT, Gemini, DeepSeek, Claude, Grok · ПРОТОКОЛ Нулевой день — https://www.youtube.com/shorts/d8kL0ozqsNU
+- 720 тыс (66 тыс/день) — ChatGPT и Claude в России недоступны. А что работает? · КорнИИлов — https://www.youtube.com/shorts/_Y0DTIDXCsQ
+- 718 тыс (371 тыс/день) — Голосовой ИИ-помощник на ESP32-S3 с камерой и умным домом без интернета · CyberLab — https://www.youtube.com/shorts/-4uJVQchsa4
 
-Названия: медиана 86 знаков · эмодзи 47% · цифры 60% · вопрос 73% · хештеги 13% · слова КАПСОМ 13%
-Частые слова: chatgpt (13), claude (13), grok (12), нейросетей (11), gemini (10), deepseek (9), ответы (7), алиса (6), нейросети (6), shorts (5), кого (5), qwen (4), дилемма (4), интеллект (4), искусственный (4)
-Хештеги: #нейросеть (10) #chatgpt (8) #shorts (8) #grok (7) #нейросети (6) #ии (4) #дилемма (3) #иивидео (3) #aivideo (2) #claude (2)
+Названия: медиана 79 знаков · эмодзи 60% · цифры 40% · вопрос 60% · хештеги 33% · слова КАПСОМ 7%
+Частые слова: grok (8), шварценеггер (8), chatgpt (6), claude (6), gemini (6), shorts (6), deepseek (5), n8n (4), власов (4), нейросетей (4), ответы (4), ngrok (3), алиса (3), кого (3), нейросети (3)
+Хештеги: #shorts (14) #chatgpt (7) #grok (7) #нейросеть (7) #ии (5) #нейросети (5) #иивидео (2) #тикток (2) #шварценеггер (2) #aivideo (1)
 
 ### «ии реклама» (RU)
 
-- 1.2 млн (137 тыс/день) — I bought AI generated ads in real life! · Drew Dirksen — https://www.youtube.com/shorts/ymI8PYWCxj8
-- 272 тыс (32 тыс/день) — ВАНЯ НЕ РАСТЕРЯЛСЯ И СПАС ЩЕНОЧКА🙏🙏🙏 · Chapitosiki — https://www.youtube.com/shorts/--9IFCZcElA
-- 216 тыс (24 тыс/день) — ВКУСНЕЕ И ВЕСЕЛЕЕ, КОГДА ДЕЛИШЬСЯ С ДРУГОМ!🍬🎉 · Chapitosiki — https://www.youtube.com/shorts/yXgOnyNSZ9w
-- 178 тыс (14 тыс/день) — Как наказать компанию с помощью нейросети #shorts · Нейронки Петра — https://www.youtube.com/shorts/w3SEtDlUZWU
-- 129 тыс (22 тыс/день) — РЕАЛЬНО или ИИ в КС2!🔥 · dan — https://www.youtube.com/shorts/d8Kx6UaoGDw
-- 96 тыс (33 тыс/день) — ЧАПИ И КАМИЛЛА БЕРЕГУТ ДРУГ ДРУГА!🥰💫 · Chapitosiki — https://www.youtube.com/shorts/TFGAXeNmEYc
-- 73 тыс (12 тыс/день) — Я удалил объявление об услугах 3D-печати. И вот почему! #shorts · Фабрика Сэма — https://www.youtube.com/shorts/Agh3xCLEq34
-- 68 тыс (12 тыс/день) — ИИ-АВАТАР ДЛЯ РЕКЛАМЫ ТОВАРА · Aleko Sokurashvili — https://www.youtube.com/shorts/0_lktlRDnzA
+- 1.3 млн (103 тыс/день) — I bought AI generated ads in real life! · Drew Dirksen — https://www.youtube.com/shorts/ymI8PYWCxj8
+- 903 тыс (123 тыс/день) — Google Flow AI Special Codes 🔥 Create Viral Chips Product Ads 🍟🤯 #shorts #chips #youtubeshorts · The Ai zone  — https://www.youtube.com/shorts/GMziVUn5GMY
+- 691 тыс (132 тыс/день) — Мошенник на Авито продает RTX5070 за 75К! 🤬 Но с ИИ у него проблема! · Daniil Gerasimov — https://www.youtube.com/shorts/WIv7bhp3HZw
+- 329 тыс (32 тыс/день) — Джарахова и Сардарова отменяют · Истории со всего света — https://www.youtube.com/shorts/z8w7BG9fRUs
+- 281 тыс (69 тыс/день) — Vivian Jenna Wilson Anti AI Ad #vivianjennawilsion #elonmusk #antiai #lgbt #trendingshorts #shorts · Avatar Obi — https://www.youtube.com/shorts/QX9XwA5uC3E
+- 139 тыс (21 тыс/день) — ЧАПИ И КАМИЛЛА БЕРЕГУТ ДРУГ ДРУГА!🥰💫 · Chapitosiki — https://www.youtube.com/shorts/TFGAXeNmEYc
+- 77 тыс (17 тыс/день) — Безумный 5-тонный ИИ-трактор · Кик Обзор — https://www.youtube.com/shorts/VKJc0iW_Qtg
+- 72 тыс (7870/день) — ИИ-АВАТАР ДЛЯ РЕКЛАМЫ ТОВАРА · Aleko Sokurashvili — https://www.youtube.com/shorts/0_lktlRDnzA
 
-Названия: медиана 45 знаков · эмодзи 47% · цифры 20% · вопрос 0% · хештеги 33% · слова КАПСОМ 0%
-Частые слова: sol (6), shorts (5), espacio (4), чапи (4), chapi (3), chapitosiki (3), chatgpt (3), dog (3), tosya (3), нейросети (3), такса (3), тося (3), чапитосики (3), ads (2), agency (2)
-Хештеги: #shorts (7) #нейросети (4) #dogs (3) #ии (3) #собака (3) #чапитося (3) #chatgpt (2) #3dad (1) #abacusai (1) #aiads (1)
+Названия: медиана 39 знаков · эмодзи 33% · цифры 33% · вопрос 0% · хештеги 20% · слова КАПСОМ 0%
+Частые слова: marketing (6), ads (5), capcut (5), christmas (4), bought (3), lab (3), chips (2), generated (2), product (2), shorts (2), чапи (2), 75к (1), anti (1), antiai (1), bad (1)
+Хештеги: #shorts (4) #ии (3) #aimarketing (2) #chips (2) #бизнес (2) #стартапы (2) #abacusai (1) #aiads (1) #aiavatar (1) #ailab (1)
 
 ### «мультфильм нейросеть» (RU)
 
-- 156 тыс (38 тыс/день) — Когда попросил нейросеть сделать работу за тебя 😂 · Дикий Случай — https://www.youtube.com/shorts/3c5tFtZd0TY
-- 47 тыс (3481/день) — Мой новый короткометражный мультфильм «Наследство». #нейросети #нейросетьзахватитмир · РЕАЛЬНОСТЬ СЛОМАЛАСЬ — https://www.youtube.com/shorts/b_Y0gZBIAmU
-- 37 тыс (12 тыс/день) — Собеседование без нейросетей #shorts · Philipp Why? — https://www.youtube.com/shorts/FtGkRtJUCQU
-- 36 тыс (4162/день) — Рубль 1 серия #нейросеть#мультик #анимация #aiart #рек #тяпляп #словопацана #мультик #ретро #fyp · NeiroMult — https://www.youtube.com/shorts/m-Kb5bpDUnc
-- 31 тыс (2419/день) — Как создают такие МУЛЬТИКИ с помощью НЕЙРОСЕТЕЙ?! 🤯 #shorts #нейросети · GlebNirka — https://www.youtube.com/shorts/K4u20l9cwMA
-- 31 тыс (2423/день) — Личи, Абио и Блико против Колобка #ai #ии #нейросеть #doubao #seedance2 #мультик #meme #animation · САЖИК И ПËСИК🦊 — https://www.youtube.com/shorts/iKx1Kp_hXFQ
-- 31 тыс (2587/день) — Когда попросил начальника работать из дома 😂 #shorts #юмор · НЕЙРОДВИЖ — https://www.youtube.com/shorts/XGlHL_mxPKE
-- 27 тыс (4854/день) — Этот ролик посмотрят НЕ ВСЕ… 👀 #shorts #нейросети · GlebNirka — https://www.youtube.com/shorts/eAjGV4eCiMM
+- 661 тыс (107 тыс/день) — Gemini обновилась и захотела подчинить ВСЕ нейросети… но пришла Алиса 😱 #shorts · ПРОТОКОЛ Нулевой день — https://www.youtube.com/shorts/yDSGFrChwXw
+- 158 тыс (21 тыс/день) — Когда попросил нейросеть сделать работу за тебя 😂 · Дикий Случай — https://www.youtube.com/shorts/3c5tFtZd0TY
+- 53 тыс (8168/день) — Папа, сколько будет три плюс три? 🤖😂 Маша и Саша #shorts · Приключения Маши и Саши — https://www.youtube.com/shorts/UVSO-HueTMs
+- 47 тыс (7036/день) — Собеседование без нейросетей #shorts · Philipp Why? — https://www.youtube.com/shorts/FtGkRtJUCQU
+- 36 тыс (2954/день) — Рубль 1 серия #нейросеть#мультик #анимация #aiart #рек #тяпляп #словопацана #мультик #ретро #fyp · NeiroMult — https://www.youtube.com/shorts/m-Kb5bpDUnc
+- 34 тыс (3767/день) — Этот ролик посмотрят НЕ ВСЕ… 👀 #shorts #нейросети · GlebNirka — https://www.youtube.com/shorts/eAjGV4eCiMM
+- 33 тыс (3597/день) — Шрека нарисовала нейросеть? 🧅 · Бородач Объяснит — https://www.youtube.com/shorts/qnsm1X3El2o
+- 26 тыс (3488/день) — Через год ты вспомнишь этот ролик… 👀 #shorts #нейросети · GlebNirka — https://www.youtube.com/shorts/ZoxNgaVz1rg
 
-Названия: медиана 56 знаков · эмодзи 53% · цифры 20% · вопрос 13% · хештеги 67% · слова КАПСОМ 0%
-Частые слова: shorts (12), нейросети (8), нейросеть (7), медведь (6), собеседование (6), юмор (5), animation (4), n8n (4), мультик (4), нейросетей (4), ngrok (3), анимация (3), мультики (3), мультфильм (3), работа (3)
-Хештеги: #нейросети (13) #shorts (12) #ии (9) #мультик (7) #chatgpt (6) #нейросеть (6) #seedance (3) #юмор (3) #ai (2) #claude (2)
+Названия: медиана 54 знаков · эмодзи 67% · цифры 13% · вопрос 27% · хештеги 60% · слова КАПСОМ 0%
+Частые слова: мультфильм (12), shorts (11), нейросети (7), нейросеть (7), крот (6), собеседование (6), крота (5), мультик (5), n8n (4), часть (4), юмор (4), ngrok (3), история (3), музыка (3), нейросетей (3)
+Хештеги: #shorts (17) #нейросети (11) #ии (8) #нейросеть (6) #мультик (5) #chatgpt (4) #seedance (3) #мультфильмы (3) #claude (2) #grok (2)
 
 ### «ai video» (US)
 
-- 43.2 млн (3.1 млн/день) — Toddler Watches the Rain for the First Time 🌧️🥹 (AI Video) · Dr. Kinza — https://www.youtube.com/shorts/U8XVF0zuMw8
-- 18.9 млн (2.6 млн/день) — MUSCLE SUIT - PART 1 🔥💪... | #sheru #bhai #ai #video #and #freefire #viral #trending #shorts · EASY-GAME0.2 — https://www.youtube.com/shorts/3tpTpaTIblA
-- 8.6 млн (678 тыс/день) — sheru bhai 💀 #sheru #bhai #ai #video #and #freefire · AMIT GAMING YT — https://www.youtube.com/shorts/xZte4tSpo_E
-- 7.7 млн (598 тыс/день) — sheru bhai ka power 💀 #sheru #bhai #ai #video #and #freefire · AMIT GAMING YT — https://www.youtube.com/shorts/AMZurLldieM
-- 5.8 млн (451 тыс/день) — 1 Se 1 Lakh Tak Ginti : Gemini Shocked 😳 #ai #gemini #chatgpt #tricky #tech · TechAkshay 2.0 — https://www.youtube.com/shorts/CctQNPirgDw
-- 4.4 млн (503 тыс/день) — The Internet’s Best AI Video · Shoh Live — https://www.youtube.com/shorts/kkv_Yrp8XQU
-- 3.5 млн (404 тыс/день) — magaram vs 7:30sani #aishorts #aianimation #aivideo #rasipalan · VaVa Ai rasigal — https://www.youtube.com/shorts/FRYZ_fCvbvQ
-- 3.3 млн (332 тыс/день) — #motivation Ai video · mohd_Yousuf _khan  — https://www.youtube.com/shorts/YYGGF-6xHtM
+- 9.9 млн (811 тыс/день) — He will never be forgotten 💔 #kobebryant #aiedit #shorts · The Digital Inventor — https://www.youtube.com/shorts/nnHWAkRV-z4
+- 9.6 млн (2.5 млн/день) — #sheru #bhai #ai #video #and #freefire #viral #trending #shorts · AMIT GAMING YT — https://www.youtube.com/shorts/ZGdPJ_m4NaY
+- 7.9 млн (954 тыс/день) — MJ, Kobe, and Tupac pick a year… then she spins 💔 #kobebryant #shorts · The Digital Inventor — https://www.youtube.com/shorts/9jZ-cTGQZbo
+- 4.4 млн (360 тыс/день) — The Internet’s Best AI Video · Shoh Live — https://www.youtube.com/shorts/kkv_Yrp8XQU
+- 4.1 млн (306 тыс/день) — sheru ke bete ka thok 💀 #sheru #bhai #ai #video #and #freefire · AMIT GAMING YT — https://www.youtube.com/shorts/Ej_q2MUdypQ
+- 4.0 млн (481 тыс/день) — Mouse Brain Surgery by Ai (3D) by Professor Of Ai · Professor Of AI — https://www.youtube.com/shorts/pbNFiVdoXqs
+- 3.9 млн (290 тыс/день) — #motivation Ai video · mohd_Yousuf _khan  — https://www.youtube.com/shorts/YYGGF-6xHtM
+- 3.8 млн (369 тыс/день) — sheru bhai ka aura 💀🔥 #sheru #bhai #ai #video #and #freefire #viral #trending #shorts · AMIT GAMING YT — https://www.youtube.com/shorts/tuunuPiDXAs
 
-Названия: медиана 71 знаков · эмодзи 53% · цифры 27% · вопрос 7% · хештеги 87% · слова КАПСОМ 7%
-Частые слова: toddler (11), video (11), sheru (9), bhai (8), freefire (6), shorts (6), aivideo (5), mother (5), rain (5), viral (5), family (4), moments (4), scene (4), story (4), cating (3)
-Хештеги: #ai (10) #aivideo (8) #shorts (8) #viral (8) #video (7) #and (5) #bhai (5) #freefire (5) #sheru (5) #emotionalstory (4)
+Названия: медиана 69 знаков · эмодзи 60% · цифры 13% · вопрос 7% · хештеги 87% · слова КАПСОМ 0%
+Частые слова: shorts (13), video (11), sheru (8), bhai (7), trending (7), freefire (6), kobe (6), viral (6), edit (5), mamba (5), nba (4), videos (4), aivideo (3), basketball (3), bryant (3)
+Хештеги: #shorts (15) #ai (8) #freefire (8) #aivideo (6) #kobebryant (6) #youtubeshorts (6) #aiedit (5) #and (5) #bhai (5) #sheru (5)
 
 ### «ai commercial» (US)
 
-- 455 тыс (48 тыс/день) — AI slop ads at 14,000 feet 🥹 · John Casterline — https://www.youtube.com/shorts/5S0_-YqWiQY
-- 200 тыс (28 тыс/день) — I Made An Honest Ad For The Los Angeles Chargers | An Ad For Every NFL Team Pt. 16 · Lore Alive — https://www.youtube.com/shorts/2NuVvt1nMDo
-- 19 тыс (2943/день) — The AI Ad Everyone Hated Actually Worked · tssearle — https://www.youtube.com/shorts/ai2oHZvQeUU
-- 3507 (487/день) — The Magic of Christmas | Mama Jay Studio – Cinematic AI Commercial · Kanakami.Studio — https://www.youtube.com/shorts/aQNziSVOdzE
-- 3109 (383/день) — A $1.5M commercial. Replicated for $800 in AI credits. 🧠 · Open Residency — https://www.youtube.com/shorts/F4mmiLF_VdE
-- 2991 (341/день) — Seedance 2.5: Straight Home | AI Sci-Fi Commercial (One-Take Hoverboard Chase) · JSFILMZ — https://www.youtube.com/shorts/h-x5Ta-N1q8
-- 2720 (638/день) — 3D to AI to 3D: The MAKTUK Riders Commercial Workflow · Reallusion — https://www.youtube.com/shorts/wEg8QfvQHGc
-- 2525 (2525/день) — Blind Date or Job Interview? | AI Comedy Ad · Dreamaker — https://www.youtube.com/shorts/Huqmf8UvWcc
+- 989 тыс (143 тыс/день) — Shaq and Emma AI Having an NBA convo😭 #shaq #emmaai #shorts · GUCCE — https://www.youtube.com/shorts/UExkshnJ-ac
+- 469 тыс (36 тыс/день) — AI slop ads at 14,000 feet 🥹 · John Casterline — https://www.youtube.com/shorts/5S0_-YqWiQY
+- 225 тыс (18 тыс/день) — Meta Muse Charm · iJustine — https://www.youtube.com/shorts/oAWcsyaWf7U
+- 214 тыс (20 тыс/день) — I Made An Honest Ad For The Los Angeles Chargers | An Ad For Every NFL Team Pt. 16 · Lore Alive — https://www.youtube.com/shorts/2NuVvt1nMDo
+- 42 тыс (6132/день) — Meta AI goes physical with the $299 Muse Charm · CNET — https://www.youtube.com/shorts/mzctuFE9VGk
+- 34 тыс (8720/день) — What A.I. Actually Says to Kids Will Shock You — Here's Why It Must Change · Child First Policy Center — https://www.youtube.com/shorts/jdN3H4JUAyg
+- 4413 (2550/день) — Jensen Huang | Terminator 2 Inspired VOSS Leather Jacket AI Commercial · AI Movie Time — https://www.youtube.com/shorts/vFQF9skao4c
+- 3513 (328/день) — The Magic of Christmas | Mama Jay Studio – Cinematic AI Commercial · Kanakami.Studio — https://www.youtube.com/shorts/aQNziSVOdzE
 
-Названия: медиана 67 знаков · эмодзи 20% · цифры 40% · вопрос 7% · хештеги 33% · слова КАПСОМ 33%
-Частые слова: commercial (22), video (20), christmas (14), seedance (8), advertising (7), chargers (6), product (6), studio (6), happywan (5), рекламный (5), ролик (5), higgsfield (4), maktuk (4), skincare (4), нейросеть (4)
-Хештеги: #shorts (4) #ai (3) #aicommercial (3) #aiadvertising (2) #aifilmmaking (2) #christmascommercial (2) #dreamina (2) #dreaminacreators (2) #advertising (1) #aiadfilms (1)
+Названия: медиана 66 знаков · эмодзи 20% · цифры 53% · вопрос 0% · хештеги 13% · слова КАПСОМ 33%
+Частые слова: commercial (22), christmas (14), video (12), advertising (7), seedance (7), chargers (6), product (6), maktuk (4), skincare (4), studio (4), animation (3), cinematic (3), creator (3), film (3), shaq (3)
+Хештеги: #ai (3) #shorts (3) #aifilmmaking (2) #christmascommercial (2) #dreamina (2) #dreaminacreators (2) #emmaai (2) #shaq (2) #aiadvertising (1) #aiandchildren (1)
 
 ### «ai short film» (US)
 
-- 9.9 млн (1.1 млн/день) — He will never be forgotten 💔 #kobebryant #aiedit #shorts · The Digital Inventor — https://www.youtube.com/shorts/nnHWAkRV-z4
-- 9.0 млн (683 тыс/день) — “Sabki Jaan Bachane Wali Ladki Khud Ban Gayi Mazak!” #shorts #kdrama #cdrama · Dreams Dub — https://www.youtube.com/shorts/df3pBcC4ZAA
-- 5.2 млн (600 тыс/день) — Hindi horror shorts part 1 || horror cartoon animation || · Clipnova-ai — https://www.youtube.com/shorts/hDHiFtHgLYc
-- 4.7 млн (365 тыс/день) — Ghubaray Walay Ke Poore Paise ❤️ | Emotional Story#shorts #emotionalstory #shortsfeed · Momel by momo — https://www.youtube.com/shorts/d9nrlnHW8d8
-- 3.5 млн (449 тыс/день) — A Little Act of Kindness Changed Everything ❤️🐱 | Emotional 3D Animated Short Film · Factsoot — https://www.youtube.com/shorts/x4pB4FVugZE
-- 2.6 млн (294 тыс/день) — She was a human computer | Hidden Figures (2016) |  #shorts · Dramy Xplains — https://www.youtube.com/shorts/CPAW_hUQeDs
-- 2.2 млн (180 тыс/день) — Sheru Bhai Ki College Mein Badmashi 😂 | Haryanvi Comedy #shorts · LOLVerse — https://www.youtube.com/shorts/urQs1_fXgWI
-- 1.9 млн (145 тыс/день) — MUSASHI · THE MASTER: CHAPTER 1 ONNA-MUSHA | Samurai Short Film · Musashi Mind & Blade  — https://www.youtube.com/shorts/iRDf-SoH6Mg
+- 5.8 млн (478 тыс/день) — Hindi horror shorts part 1 || horror cartoon animation || · Clipnova-ai — https://www.youtube.com/shorts/hDHiFtHgLYc
+- 5.1 млн (803 тыс/день) — Premalu x Ring Ft Reenu Roy & Sachin✨ · krisT — https://www.youtube.com/shorts/3gPny6Wc1jo
+- 3.7 млн (320 тыс/день) — ప్రెగ్నెంట్ పెళ్లి Episode 4 😱 ఛీ... ఏంటి వీడు?! | Telugu Short Film  #teluguserials · Telugu Mysteries Stories & Hot Topics — https://www.youtube.com/shorts/i0OySFYmEm8
+- 3.3 млн (270 тыс/день) — She was a human computer | Hidden Figures (2016) |  #shorts · Dramy Xplains — https://www.youtube.com/shorts/CPAW_hUQeDs
+- 2.4 млн (195 тыс/день) — Sheru Loves Tara ❤️ | Love Story by Zentri · Zentri — https://www.youtube.com/shorts/t6ZoTZ0O1sE
+- 1.8 млн (128 тыс/день) — ✨ All the Things We Never Planned ✨ She needed a fake boyfriend. She got a new boss. 🎞️🎄 | Ep. 1 · Saturday Night Cinema — https://www.youtube.com/shorts/rAFmuYU_Nu8
+- 1.7 млн (133 тыс/день) — Her Date Asked If She Could Cook | Rom-Com Short · Vera Bellrose — https://www.youtube.com/shorts/TalzkTM4iSc
+- 1.4 млн (156 тыс/день) — Phim ngắn Ai phiên bản đời thường… #pickmegu #phoido #dep · Pick Me Gu — https://www.youtube.com/shorts/Bb_vx6RJ_g8
 
-Названия: медиана 63 знаков · эмодзи 53% · цифры 47% · вопрос 0% · хештеги 67% · слова КАПСОМ 20%
-Частые слова: shorts (17), samurai (9), film (7), short (7), horror (6), cartoon (5), movie (5), musashi (4), predator (4), story (4), tamil (4), videos (4), edit (3), edo (3), hindi (3)
-Хештеги: #shorts (16) #shortfilm (5) #ai (4) #emotionalstory (4) #aivideo (3) #trending (3) #youtubeshorts (3) #aianimation (2) #aiedit (2) #kobebryant (2)
+Названия: медиана 59 знаков · эмодзи 53% · цифры 40% · вопрос 7% · хештеги 53% · слова КАПСОМ 0%
+Частые слова: short (11), comedy (9), film (9), animation (8), animated (7), story (7), horror (6), hindi (5), she (5), cartoon (4), cinematic (4), humor (4), love (4), movie (4), shorts (4)
+Хештеги: #shorts (6) #teluguserial (4) #aianimation (3) #aifilm (3) #familydrama (3) #telugudrama (3) #telugulove (3) #telugulovestories (3) #teluguserials (3) #teluguserialupdates (3)
 
 ## Что ищут (подсказки YouTube)
 
-- **ии видео**: ии видео · ии видео бесплатно · ии видео для детей · ии видео с фруктами · ии видео как сделать · ии видео бустер · ии видео истории · ии видео ссср · ии видео барбоскины · ии видео с котами
-- **нейросеть видео**: нейросеть видео · нейросеть видео приколы · нейросеть видео с фиксаем · нейросеть видео бесплатно · нейросеть видео смешные · нейросеть видео для детей · нейросеть видео с собаками · нейросеть видео барбоскины · нейросеть видео ролики · нейросеть видео жасоо
-- **ии реклама**: ии реклама · ии реклама кока кола · ии реклама сыендук · ии реклама сво · ии реклама продукта · ии реклама дети в капусте · ии реклама как сделать · ии реклама игр · ии реклама часов · ии реклама рубикона
+- **ии видео**: ии видео · ии видео бесплатно · ии видео для детей · ии видео как сделать · ии видео с фруктами · ии видео истории · ии видео бустер · ии видео ссср · ии видео барбоскины · ии видео приколы
+- **нейросеть видео**: нейросеть видео · нейросеть видео с фиксаем · нейросеть видео приколы · нейросеть видео бесплатно · нейросеть видео смешные · нейросеть видео для детей · нейросеть видео с собаками · нейросеть видео жасоо · нейросеть видео ролики · нейросеть видео клипы
+- **ии реклама**: ии реклама · ии реклама кока кола · ии реклама сыендук · ии реклама сво · ии реклама продукта · ии реклама дети в капусте · ии реклама игр · ии реклама как сделать · ии реклама мобильных игр · ии реклама одежды
 - **мультфильм нейросеть**: мультфильм нейросеть · мультфильм созданный нейросетью · мультфильм с помощью нейросети
-- **ai video**: ai video · ai video generator · ai videos be like · ai video editing · ai videos that look real · ai video story · ai videos for kids · ai video game · ai video fruit · ai video editor
-- **ai commercial**: ai commercial · ai commercial ads · ai commercials 2026 · ai commercial song · ai commercial video · ai commercial funny · ai commercial real estate · ai commercial coca cola · ai commercial tutorial · ai commercial hair
-- **ai short film**: ai short film breakdown · ai short film trends · ai short film dramas · ai short film tiktok · ai short film creation · ai short film wolf · ai short film anime · ai short film stories · ai short film drama chinese · ai short film robot
+- **ai video**: ai video · ai video generator · ai videos be like · ai video editing · ai video story · ai video games · ai videos that look real · ai videos for kids · ai video fruit · ai video generator free
+- **ai commercial**: ai commercial · ai commercial ads · ai commercials 2026 · ai commercial song · ai commercials funny · ai commercial video · ai commercial real estate · ai commercial coca cola · ai commercial hair · ai commercial tutorial
+- **ai short film**: ai short film · ai short film drama · ai short film romance · ai short film projects · ai short film tutorial · ai short film horror · ai short film trends · ai short film sci fi · ai short film mystery · ai short film fantasy
 
 ## Обложки
 
 | | Обложек | С текстом, % | Слов (ср.) | Яркость, % | Насыщенность, % |
 |---|---|---|---|---|---|
-| Тренды | 54 | 48 | 2 | 21 | 9 |
-| Наши | 6 | 0 | 0 | 22 | 8 |
+| Тренды | 54 | 52 | 2 | 21 | 9 |
+| Наши | 7 | 14 | 1 | 20 | 8 |
 
 _Яркость и насыщенность — среднее по кадру (0–100). Текст распознан автоматически, мелкие надписи могут не попасть._
 
