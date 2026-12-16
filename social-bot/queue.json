@@ -3695,7 +3695,10 @@
       "media": "assets/social/stories/1215-pm-tekst.jpg",
       "caption": "",
       "publish_at": "2026-12-15T14:05:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18019336505985355",
+      "permalink": "https://www.instagram.com/stories/salammotion/4053411469735928391",
+      "published_at": "2026-12-16T12:32:16.537Z"
     },
     {
       "id": "story-1216-am-sovet-akcent",
@@ -3705,7 +3708,10 @@
       "media": "assets/social/stories/1216-am-sovet-akcent.jpg",
       "caption": "",
       "publish_at": "2026-12-16T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18133289488855402",
+      "permalink": "https://www.instagram.com/stories/salammotion/4053411597192432635",
+      "published_at": "2026-12-16T12:32:30.851Z"
     },
     {
       "id": "story-1216-pm-fitnes",
@@ -4142,7 +4148,10 @@
       "type": "TEXT",
       "caption": "Видео из текста — когда нужна идея и настроение.\nВидео из картинки — когда товар должен остаться точно таким.\n\nВо втором случае не пересказывайте картинку. Пишите только движение, камеру и свет.\n\nЧем пользуетесь чаще?",
       "publish_at": "2026-12-15T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18111461672563848",
+      "permalink": "https://www.threads.com/@art_motion909/post/DhAnHuDESPM",
+      "published_at": "2026-12-16T12:32:45.823Z"
     },
     {
       "id": "th-1216-text",
@@ -4151,7 +4160,10 @@
       "type": "TEXT",
       "caption": "Реклама спортзала держится на одном моменте: последний подход. Усилие, выдох, гриф встаёт на место.\n\nКамера снизу, медленный наезд, в конце — лицо.\n\nКакую нишу расписать по секундам следующей?",
       "publish_at": "2026-12-16T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18107798657036337",
+      "permalink": "https://www.threads.com/@art_motion909/post/DhAnJaPERI6",
+      "published_at": "2026-12-16T12:32:57.767Z"
     },
     {
       "id": "th-1217-text",
@@ -6456,7 +6468,11 @@
       "media": "assets/social/reels-2026-12/miami-night-intro-ru.mp4",
       "caption": "ИИ-видео, которое выглядит как реальность: ночной Майами, неон и дым из-под колёс — без единой камеры 🌴\nСамое сложное здесь не машина, а «селфи»-камера: дрожь в руке, блики, живая улыбка. Не опишешь их — и кадр выглядит как рендер.\n\nСохраните, если хотите такой ролик про себя 📌\nВидео сделано ИИ, лицо — моё. Не реклама автомобильного бренда.\n\n#иивидео #нейросеть #ии #aivideo #майами",
       "publish_at": "2026-12-15T08:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "note": "черновик во «Входящих» TikTok: откройте уведомление, вставьте подпись из caption и нажмите «Опубликовать»",
+      "media_id": "v_inbox_file~v2.7719878732541970439",
+      "permalink": null,
+      "published_at": "2026-12-16T12:33:30.728Z"
     },
     {
       "id": "reel-ru-miami-night",
@@ -6467,7 +6483,10 @@
       "cover": "assets/social/reels-2026-12/miami-night-ru.jpg",
       "caption": "ИИ-видео, которое выглядит как реальность: ночной Майами, неон и дым из-под колёс — без единой камеры 🌴\nСамое сложное здесь не машина, а «селфи»-камера: дрожь в руке, блики, живая улыбка. Не опишешь их — и кадр выглядит как рендер.\n\nСохраните, если хотите такой ролик про себя 📌\nВидео сделано ИИ, лицо — моё. Не реклама автомобильного бренда.\n\n#иивидео #нейросеть #ии #aivideo #майами",
       "publish_at": "2026-12-15T17:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18139297364510043",
+      "permalink": "https://www.instagram.com/reel/DhAnPnMT0dB/",
+      "published_at": "2026-12-16T12:34:02.544Z"
     },
     {
       "id": "yt-ru-miami-night",
