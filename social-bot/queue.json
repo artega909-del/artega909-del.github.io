@@ -3749,7 +3749,10 @@
       "media": "assets/social/stories/1217-am-sovet-snizu.jpg",
       "caption": "",
       "publish_at": "2026-12-17T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18123272606091257",
+      "permalink": "https://www.instagram.com/stories/salammotion/4054061641473578164",
+      "published_at": "2026-12-17T10:03:56.717Z"
     },
     {
       "id": "story-1217-pm-razbor",
@@ -4190,7 +4193,10 @@
       "type": "TEXT",
       "caption": "Выбираем следующий разбор по секундам:\n1 — бургерная\n2 — ювелирный магазин\n3 — доставка цветов\n\nГолосуйте номером в ответах. Победитель получит полный монтажный лист и промпты.",
       "publish_at": "2026-12-17T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18149020453718612",
+      "permalink": "https://www.threads.com/@art_motion909/post/DhC66UOm3do",
+      "published_at": "2026-12-17T10:04:08.361Z"
     },
     {
       "id": "th-1218-text",
@@ -6551,7 +6557,11 @@
       "media": "assets/social/reels-2026-12/zombie-dance-intro-ru.mp4",
       "caption": "Что будет, если станцевать на ночной улице с толпой зомби? 🧟 ИИ-видео с моим лицом.\nНи массовки, ни грима, ни перекрытой улицы. 22 года я монтировал то, что снимали другие. Теперь сцена, на которую нужна была съёмочная ночь и полсотни человек, начинается с описания.\n\nКакой ролик мне сделать следующим? Пишите 👇\nВидео сделано ИИ.\n\n#иивидео #нейросеть #ии #aivideo #танец",
       "publish_at": "2026-12-17T08:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "note": "черновик во «Входящих» TikTok: откройте уведомление, вставьте подпись из caption и нажмите «Опубликовать»",
+      "media_id": "v_inbox_file~v2.7720211535817361414",
+      "permalink": null,
+      "published_at": "2026-12-17T10:04:32.051Z"
     },
     {
       "id": "reel-ru-zombie-dance",
