@@ -3188,7 +3188,10 @@
       "media": "assets/social/salam-036-vopros-razbor/01.jpg",
       "caption": "Какую рекламу разобрать по секундам следующей? 🗳\n1 — бургерная\n2 — ювелирный магазин\n3 — доставка цветов\n4 — свой вариант\n\nНапишите номер в комментариях. Победитель получит полный разбор: монтажный лист и промпт для каждого клипа.\n\n#ии #нейросети #видеореклама #реклама #малыйбизнес",
       "publish_at": "2026-12-17T14:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18124818646981224",
+      "permalink": "https://www.instagram.com/p/DhDobcGjSkQ/",
+      "published_at": "2026-12-17T16:41:50.449Z"
     },
     {
       "id": "salam-037-pravila-montazha",
@@ -3762,7 +3765,10 @@
       "media": "assets/social/stories/1217-pm-razbor.jpg",
       "caption": "",
       "publish_at": "2026-12-17T14:05:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "17891294613501726",
+      "permalink": "https://www.instagram.com/stories/salammotion/4054261977740786271",
+      "published_at": "2026-12-17T16:41:58.696Z"
     },
     {
       "id": "story-1218-am-sovet-sverhu",
@@ -6590,8 +6596,11 @@
         "ai video"
       ],
       "publish_at": "2026-12-17T16:05:00Z",
-      "status": "scheduled",
-      "thumbnail": "assets/social/reels-2026-12/zombie-dance-ru.jpg"
+      "status": "published",
+      "thumbnail": "assets/social/reels-2026-12/zombie-dance-ru.jpg",
+      "media_id": "f8ubBtmP0Jw",
+      "permalink": "https://www.youtube.com/shorts/f8ubBtmP0Jw",
+      "published_at": "2026-12-17T16:42:04.389Z"
     },
     {
       "id": "en-ig-reel-zombie-dance",
@@ -8379,7 +8388,11 @@
       "media": "assets/social/roblox/s5-zero-to-3m.mp4",
       "caption": "$0 → $3,000,000 in 10 minutes 💸🎣 Level 3 to Level 50, new rod unlocked\n\nHow much do you have right now? 👇\n\n#roblox #robloxfishing #fishing #lucky #robloxgame",
       "publish_at": "2026-12-17T13:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "note": "черновик во «Входящих» TikTok: откройте уведомление, вставьте подпись из caption и нажмите «Опубликовать»",
+      "media_id": "v_inbox_file~v2.7720313911018342420",
+      "permalink": null,
+      "published_at": "2026-12-17T16:43:01.098Z"
     },
     {
       "id": "tt-roblox-s6-ostrich",
