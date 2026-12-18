@@ -3,7 +3,7 @@
 //   node social-bot/design/cover.mjs <data.mjs>        — данные: export default [{ out, video, t, kick, title, handle, tag }]
 // shorts: true — раскладка для YouTube Shorts (текст выше и левее интерфейса); overlay: true — прозрачный PNG без кадра,
 // его накладывает на начало ролика shorts-intro.mjs.
-// title: строки через <br>, акцент — <span class="pk">…</span>.
+// title: строки через <br>, акцент — <span class="pk">…</span>. logo: false — без логотипа Salam Motion (чужие аккаунты, например Roblox).
 import { createRequire } from 'node:module';
 import { readFile, mkdir, mkdtemp } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
@@ -37,11 +37,13 @@ body.shorts .body{bottom:600px;right:170px}
 body.shorts h1{font-size:116px}
 body.shorts .shade{background:linear-gradient(180deg,rgba(14,13,18,.45) 0%,rgba(14,13,18,.08) 22%,rgba(14,13,18,.5) 42%,rgba(14,13,18,.86) 62%,rgba(14,13,18,.7) 100%)}
 body.overlay,html.overlay{background:transparent}
+/* blur: кадр размыт и притушен — когда в самом ролике уже есть текст (игры, чужие надписи) */
+body.blur .bg{filter:blur(22px) brightness(.62) saturate(1.15);transform:scale(1.12)}
 `;
 
-const page = c => `<!doctype html><html class="${c.overlay ? 'overlay' : ''}"><head><meta charset="utf-8"><style>${css}</style></head><body class="${c.shorts ? 'shorts' : ''} ${c.overlay ? 'overlay' : ''}">
+const page = c => `<!doctype html><html class="${c.overlay ? 'overlay' : ''}"><head><meta charset="utf-8"><style>${css}</style></head><body class="${c.shorts ? 'shorts' : ''} ${c.overlay ? 'overlay' : ''} ${c.blur ? 'blur' : ''}">
 ${c.overlay ? '' : `<div class="bg" style="background-image:url('${c.frame}')"></div>`}<div class="shade"></div>
-<div class="top"><img src="${LOGO}"><div class="h">${c.handle}</div>${c.tag ? `<div class="tag">${c.tag}</div>` : ''}</div>
+<div class="top">${c.logo === false ? '' : `<img src="${LOGO}">`}<div class="h">${c.handle}</div>${c.tag ? `<div class="tag">${c.tag}</div>` : ''}</div>
 <div class="body"><div class="kick">${c.kick}</div><h1>${c.title}</h1></div></body></html>`;
 
 export async function build(items) {
