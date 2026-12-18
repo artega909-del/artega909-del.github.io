@@ -3790,7 +3790,10 @@
       "media": "assets/social/stories/1218-am-sovet-sverhu.jpg",
       "caption": "",
       "publish_at": "2026-12-18T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18075635006609457",
+      "permalink": "https://www.instagram.com/stories/salammotion/4054644941786781563",
+      "published_at": "2026-12-18T05:22:58.098Z"
     },
     {
       "id": "story-1218-pm-montazh",
@@ -4223,7 +4226,10 @@
       "type": "TEXT",
       "caption": "Правило монтажа, которое я нарушал первые годы: одна мысль на экран.\n\nТекст в рекламе — примерно три слова в секунду. Если больше, его не читают.\n\nА какое правило монтажа вы узнали на своих ошибках?",
       "publish_at": "2026-12-18T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "17976207063209225",
+      "permalink": "https://www.threads.com/@art_motion909/post/DhE_jV2JWLx",
+      "published_at": "2026-12-18T05:23:11.918Z"
     },
     {
       "id": "th-1219-text",
