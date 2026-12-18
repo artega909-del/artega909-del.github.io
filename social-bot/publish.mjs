@@ -14,7 +14,8 @@
 // TikTok (platform: tiktok, type DRAFT — черновик во «Входящие»): TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET и зашифрованный
 // файл токена social-bot/tiktok-token[-en].json (создаётся workflow «TikTok — подключение», см. tiktok.mjs).
 // Токены не печатаются в логах и не попадают в файлы.
-import { readFile, writeFile } from 'node:fs/promises';
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { execFileSync } from 'node:child_process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
 import { existsSync } from 'node:fs';
@@ -48,8 +49,51 @@ function validateYouTube(item, errs) { // YouTube Shorts: вертикально
   return errs;
 }
 
+// Повтор ролика с новым хуком: hook.overlay — заставка 1080×1920 (прозрачный PNG или непрозрачная карточка JPG), она лежит
+// поверх первых секунд ролика и плавно исчезает (как у shorts-intro.mjs). Видео собирается при публикации во временную папку .render/ и в репозиторий
+// не попадает: сайт на GitHub Pages ограничен 1 ГБ, а каждая копия ролика — ещё 10–30 МБ.
+//   "hook": { "overlay": "assets/…/x.png", "hold": 1.2, "fade": 0.4, "trim": 0.5 }  (trim — срезать начало исходника, сек)
+const HOOK_TYPES = { instagram: 'REELS', youtube: 'SHORT', tiktok: 'DRAFT' };
+function hookErrors(item) {
+  const h = item.hook, errs = [];
+  if (!h || typeof h !== 'object') return ['hook: объект { overlay: "assets/….png" }'];
+  if (HOOK_TYPES[item.platform] !== item.type) errs.push('hook бывает только у видео: REELS, SHORT или черновика TikTok');
+  const local = m => typeof m === 'string' && !/^[a-z][a-z0-9+.-]*:/i.test(m) && !m.split('/').includes('..');
+  if (!local(h.overlay) || !/\.(png|jpe?g)$/i.test(h.overlay)) errs.push('hook.overlay: картинка .png (прозрачная) или .jpg (карточка во весь экран) из репозитория');
+  if (!local(item.media) || !isVideo(item.media)) errs.push('с hook media — исходный ролик .mp4 из репозитория (assets/…)');
+  for (const k of ['hold', 'fade', 'trim']) if (h[k] !== undefined && !(typeof h[k] === 'number' && h[k] >= 0 && h[k] <= 10)) errs.push(`hook.${k}: число секунд от 0 до 10`);
+  return errs;
+}
+export function hookArgs(h, src, overlay, out) {
+  const hold = h.hold ?? 1.2, fade = h.fade ?? 0.4;
+  return ['-v', 'error', '-y', ...(h.trim ? ['-ss', String(h.trim)] : []), '-i', src, '-loop', '1', '-t', String(hold + fade), '-i', overlay,
+    '-filter_complex', `[1:v][0:v]scale2ref=flags=lanczos[o0][b];[o0]format=rgba,fade=t=out:st=${hold}:d=${fade}:alpha=1[o];[b][o]overlay=0:0:eof_action=pass,format=yuv420p[v]`,
+    '-map', '[v]', '-map', '0:a?', '-c:v', 'libx264', '-crf', '20', '-preset', 'veryfast', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out];
+}
+let ffmpegReady = false;
+export async function renderHook(item, ctx) {
+  const rel = `.render/${item.id}.mp4`, out = path.join(ctx.repoRoot, rel);
+  if (existsSync(out)) return rel;
+  for (const f of [item.media, item.hook.overlay]) if (!existsSync(path.join(ctx.repoRoot, f))) throw new Error(`нет файла ${f}`);
+  if (!ffmpegReady) {
+    try { execFileSync('ffmpeg', ['-version'], { stdio: 'ignore' }); }
+    catch { ctx.log('ffmpeg не найден — ставлю'); execFileSync('sudo', ['apt-get', 'update', '-qq'], { stdio: 'ignore' }); execFileSync('sudo', ['apt-get', 'install', '-y', '-qq', 'ffmpeg'], { stdio: 'ignore' }); }
+    ffmpegReady = true;
+  }
+  await mkdir(path.dirname(out), { recursive: true });
+  try { execFileSync('ffmpeg', hookArgs(item.hook, path.join(ctx.repoRoot, item.media), path.join(ctx.repoRoot, item.hook.overlay), out), { stdio: ['ignore', 'ignore', 'pipe'] }); }
+  catch (e) { throw new Error('не удалось собрать ролик с заставкой: ' + String(e.stderr || e.message).trim().slice(-300)); }
+  return rel;
+}
+
 // Проверка записи очереди. Возвращает список проблем (пустой — всё в порядке).
 export function validate(item) {
+  const errs = validateBase(item);
+  if (item.hook !== undefined) errs.push(...hookErrors(item));
+  return errs;
+}
+
+function validateBase(item) {
   const errs = [];
   if (!item.id) errs.push('нет id');
   const threads = item.platform === 'threads';
@@ -126,7 +170,7 @@ function graphClient({ fetchFn, token, host = 'https://graph.facebook.com', vers
     }
     return data;
   }
-  return { call, redact, token };
+  return { call, redact, token, version };
 }
 
 // Проверка, что все файлы поста доступны по публичной ссылке. bad — первый недоступный файл.
@@ -146,7 +190,8 @@ async function checkFiles(item, ctx) {
 async function publishOne(item, ctx) {
   const { api, igId, fetchFn, sleep } = ctx;
   // Файлы должны уже быть доступны по ссылке (GitHub Pages обновляется не мгновенно) — иначе ждём следующего запуска.
-  const files = await checkFiles(item.cover ? { ...item, media: [].concat(item.media, item.cover) } : item, ctx);
+  // localFile — ролик собран при публикации (hook) и загружается напрямую, по ссылке проверяем только обложку
+  const files = await checkFiles(item.localFile ? { media: item.cover ? [item.cover] : undefined } : item.cover ? { ...item, media: [].concat(item.media, item.cover) } : item, ctx);
   if (files.bad) return { skipped: `файл пока не доступен по ссылке (${files.bad.status}): ${files.bad.url}` };
   const url = files.urls[0];
   const waitReady = async id => { // ждём, пока Instagram обработает файл
@@ -175,7 +220,8 @@ async function publishOne(item, ctx) {
     delete params.caption; params.media_type = 'STORIES';
     if (/\.(mp4|mov)(\?|#|$)/i.test(url)) params.video_url = url; else params.image_url = url;
   } else if (item.type === 'REELS') {
-    params.media_type = 'REELS'; params.video_url = url; params.share_to_feed = 'true';
+    params.media_type = 'REELS'; params.share_to_feed = 'true';
+    if (item.localFile) params.upload_type = 'resumable'; else params.video_url = url;
     if (item.cover_ms !== undefined) params.thumb_offset = String(item.cover_ms);
     if (item.cover) params.cover_url = mediaUrl(item.cover, ctx.site);
   } else if (item.type === 'CAROUSEL') { // сначала каждый слайд отдельно, потом общий контейнер
@@ -188,11 +234,24 @@ async function publishOne(item, ctx) {
   } else params.image_url = url;
 
   const created = await api.call('POST', `/${igId}/media`, params);
+  if (item.localFile) await uploadResumable(created, item.localFile, ctx);
   await waitReady(created.id);
   const pub = await api.call('POST', `/${igId}/media_publish`, { creation_id: created.id });
   let permalink = null;
   try { permalink = (await api.call('GET', `/${pub.id}`, { fields: 'permalink' })).permalink || null; } catch { /* ссылка не обязательна */ }
   return { media_id: pub.id, permalink };
+}
+
+// Загрузка своего файла в контейнер Instagram (upload_type=resumable): байты уходят на rupload.facebook.com.
+async function uploadResumable(created, rel, ctx) {
+  const bytes = await readFile(path.join(ctx.repoRoot, rel));
+  const url = created.uri || `https://rupload.facebook.com/ig-api-upload/${ctx.api.version}/${created.id}`;
+  let res;
+  try { res = await ctx.fetchFn(url, { method: 'POST', headers: { authorization: 'OAuth ' + ctx.api.token, offset: '0', file_size: String(bytes.length) }, body: bytes }); }
+  catch (e) { throw new Error('нет связи с сервером загрузки Instagram: ' + (e && e.message)); }
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok || data.success === false || data.error)
+    throw new Error(ctx.api.redact(`Instagram не принял файл ролика (${res.status}): ${(data.error && data.error.message) || (data.debug_info && data.debug_info.message) || 'без пояснения'}`));
 }
 
 // Threads: порядок тот же, что у Instagram, — контейнер → ожидание обработки → публикация.
@@ -390,7 +449,7 @@ export async function main({
   queuePath = DEFAULT_QUEUE,
   log = console.log,
 } = {}) {
-  if (!['check', 'dry-run', 'publish'].includes(mode)) throw new Error(`Неизвестный режим «${mode}». Допустимо: check, dry-run, publish`);
+  if (!['check', 'dry-run', 'publish', 'upload-test'].includes(mode)) throw new Error(`Неизвестный режим «${mode}». Допустимо: check, dry-run, publish, upload-test`);
   const missing = ['INSTAGRAM_ACCESS_TOKEN', 'INSTAGRAM_ACCOUNT_ID'].filter(k => !(env[k] || '').trim());
   if (missing.length) throw new Error('Не заданы секреты: ' + missing.join(', ') + ' (GitHub → Settings → Secrets and variables → Actions)');
   const token = env.INSTAGRAM_ACCESS_TOKEN.trim();
@@ -530,6 +589,27 @@ export async function main({
   // ожидание обработки видео: до ~5 минут на пост (3 поста × 5 мин укладываются в лимит задания)
   const ctx = { api, threads, igId, fetchFn, sleep, log, repoRoot, site: env.SITE_URL || SITE, pollMs: Number(env.POLL_MS) || 5000, maxPolls: Number(env.MAX_POLLS) || 60 };
 
+  if (mode === 'upload-test') { // собрать ролик с хуком и загрузить его в Instagram, НЕ публикуя (контейнер истечёт сам)
+    for (const a of Object.values(accounts).filter(x => x.api && x.igId)) {
+      const item = posts.find(p => p.status === 'scheduled' && p.hook && p.platform === 'instagram' && (p.account || 'main') === a.name);
+      if (!item) { log(`upload-test ${a.label}: нет записей Instagram с hook`); continue; }
+      try {
+        const ictx = { ...ctx, api: a.api, igId: a.igId }, t0 = Date.now();
+        const rel = await renderHook(item, ictx);
+        log(`ролик ${item.id} собран за ${Math.round((Date.now() - t0) / 1000)} с`);
+        const created = await a.api.call('POST', `/${a.igId}/media`, { media_type: 'REELS', upload_type: 'resumable', share_to_feed: 'false', caption: '' });
+        await uploadResumable(created, rel, ictx);
+        for (let i = 0; ; i++) {
+          const st = await a.api.call('GET', `/${created.id}`, { fields: 'status_code,status' });
+          if (st.status_code === 'FINISHED') { log(`✅ upload-test ${a.label}: Instagram принял и обработал ролик (не опубликован)`); break; }
+          if (['ERROR', 'EXPIRED'].includes(st.status_code)) throw new Error(`Instagram не обработал ролик: ${st.status_code} ${st.status || ''}`);
+          if (i >= ctx.maxPolls) throw new Error('Instagram слишком долго обрабатывает ролик');
+          await sleep(ctx.pollMs);
+        }
+      } catch (e) { summary.failed.push('upload-test-' + a.name); log(`❌ upload-test ${a.label}: ${redact(e.message)}`); }
+    }
+    return summary;
+  }
   if (mode === 'publish') { // токены «входа через Instagram» живут 60 дней: продлеваем при каждой публикации
     for (const a of Object.values(accounts).filter(x => x.igLogin && x.api)) {
       try {
@@ -595,8 +675,13 @@ export async function main({
 
     try {
       const ictx = { ...ctx, api: acc.api, igId: acc.igId, threads: acc.threads, yt: acc.yt, tt: acc.tt };
-      const r = await (item.platform === 'threads' ? publishThreads(item, ictx) : item.platform === 'youtube' ? publishYouTube(item, ictx)
-        : item.platform === 'tiktok' ? publishTikTok(item, ictx) : publishOne(item, ictx));
+      let it = item;
+      if (item.hook) { // повтор с новым хуком: собираем ролик здесь же
+        const rel = await renderHook(item, ictx);
+        it = item.platform === 'instagram' ? { ...item, localFile: rel } : { ...item, media: rel };
+      }
+      const r = await (it.platform === 'threads' ? publishThreads(it, ictx) : it.platform === 'youtube' ? publishYouTube(it, ictx)
+        : it.platform === 'tiktok' ? publishTikTok(it, ictx) : publishOne(it, ictx));
       if (r.note) { item.note = r.note; log(`⚠️  ${item.id}: ${r.note}`); }
       if (r.skipped) { summary.skipped.push(item.id); log(`⏳ ${item.id}: ${r.skipped}`); continue; }
       item.status = 'published';

@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'check — проверить доступ, dry-run — показать, что вышло бы, publish — опубликовать'
+        description: 'check — проверить доступ, dry-run — показать, что вышло бы, publish — опубликовать, upload-test — загрузить ролик с хуком в Instagram без публикации'
         type: choice
-        options: [check, dry-run, publish]
+        options: [check, dry-run, publish, upload-test]
         default: check
   push: # проверка доступа при изменениях бота на рабочей ветке (ничего не публикует)
     branches: [ccr-c4657446-m4wbw4]

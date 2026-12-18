@@ -810,4 +810,36 @@ console.log('ok 33 обложка Reels');
 }
 console.log('ok 34 тренды, SEO и обложки');
 
+{ // повтор ролика с новым хуком: ролик собирается при публикации и уходит в Instagram загрузкой файла (resumable)
+  const { execFileSync } = await import('node:child_process');
+  const fs = await import('node:fs/promises');
+  const root = path.join(dir, 'hookroot'); await fs.mkdir(path.join(root, 'assets'), { recursive: true });
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i', 'color=c=blue:s=108x192:d=2', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest', '-c:v', 'libx264', '-c:a', 'aac', path.join(root, 'assets/base.mp4')]);
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i', 'color=c=red@0.5:s=1080x1920,format=rgba', '-frames:v', '1', path.join(root, 'assets/hook.png')]);
+  assert.deepEqual(validate(post({ media: 'assets/base.mp4', hook: { overlay: 'assets/hook.png', trim: 0.5 } })), []);
+  assert.ok(validate(post({ type: 'IMAGE', media: 'assets/a.jpg', hook: { overlay: 'assets/hook.png' } })).length, 'hook только у видео');
+  assert.ok(validate(post({ media: 'assets/base.mp4', hook: { overlay: 'https://x/h.png' } })).length, 'заставка только из репозитория');
+  const calls = [];
+  const f = fakeFetch((m, u, p) => {
+    if (m === 'HEAD') return { status: 200 };
+    if (u.pathname.endsWith('/1784/media') && m === 'GET') return { status: 200, json: { data: [] } };
+    if (u.pathname.endsWith('/1784/media')) { assert.equal(p.upload_type, 'resumable'); assert.ok(!p.video_url); return { status: 200, json: { id: 'C1', uri: 'https://rupload.facebook.com/ig-api-upload/v23.0/C1' } }; }
+    if (u.hostname === 'rupload.facebook.com') { assert.equal(p.__headers.authorization, 'OAuth ' + TOKEN); assert.equal(Number(p.__headers.file_size), p.bytes); assert.ok(p.bytes > 1000); return { status: 200, json: { success: true } }; }
+    if (u.pathname.endsWith('/C1')) return { status: 200, json: { status_code: 'FINISHED' } };
+    if (u.pathname.endsWith('/media_publish')) return { status: 200, json: { id: 'M9' } };
+    if (u.pathname.endsWith('/M9')) return { status: 200, json: { permalink: 'https://instagram.com/reel/M9' } };
+  }, calls);
+  const q = await writeQueue([post({ id: 'h1', media: 'assets/base.mp4', cover: 'assets/c.jpg', hook: { overlay: 'assets/hook.png', trim: 0.5 } })], 'hook.json');
+  const s = await main({ mode: 'publish', env: { ...env, REPO_ROOT: root }, fetchFn: f, now: () => NOW, sleep: async () => {}, queuePath: q, log: () => {} });
+  assert.deepEqual(s.published, ['h1']);
+  const out = path.join(root, '.render/h1.mp4');
+  const dur = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out]).toString());
+  assert.ok(dur > 1.3 && dur < 1.7, 'trim срезает начало исходника: ' + dur);
+  assert.ok(calls.some(c => c.url.startsWith('https://rupload.facebook.com')));
+  assert.ok(!calls.some(c => c.method === 'HEAD' && c.url.endsWith('base.mp4')), 'ссылку на исходник не проверяем — файл загружается напрямую');
+  const saved = JSON.parse(await readFile(q, 'utf8')).posts[0];
+  assert.equal(saved.media, 'assets/base.mp4', 'в очереди остаётся исходный ролик');
+}
+console.log('ok 35 повтор ролика с новым хуком');
+
 console.log('\nВсе проверки пройдены');
