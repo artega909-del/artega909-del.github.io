@@ -3836,7 +3836,10 @@
       "media": "assets/social/stories/1219-am-sovet-veter.jpg",
       "caption": "",
       "publish_at": "2026-12-19T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18176252875462398",
+      "permalink": "https://www.instagram.com/stories/salammotion/4055369172938325906",
+      "published_at": "2026-12-19T05:21:47.612Z"
     },
     {
       "id": "story-1219-pm-odezhda",
@@ -4263,7 +4266,10 @@
       "type": "TEXT",
       "caption": "Рекламу одежды можно сделать без модели и фотосессии.\n\nГлавное в промпте — движение ткани: ветер, проход, разворот. Без движения одежда в ИИ-видео выглядит как манекен.\n\nКакой бренд показать следующим?",
       "publish_at": "2026-12-19T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18126026044979549",
+      "permalink": "https://www.threads.com/@art_motion909/post/DhHkNfhljWu",
+      "published_at": "2026-12-19T05:22:04.321Z"
     },
     {
       "id": "th-1220-text",
