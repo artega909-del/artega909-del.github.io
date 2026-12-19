@@ -2764,7 +2764,10 @@
       "media": "assets/social/en-s-trust/01.jpg",
       "caption": "Would you run an AI-made ad for your brand? 🤔\n\n1 — yes, already do\n2 — yes, if it looks real\n3 — not yet\n\nReply with a number — and tell me why.\n\n#aivideo #contentcreator #smallbusiness #videomarketing #aiads",
       "publish_at": "2026-12-19T17:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "17914604085669984",
+      "permalink": "https://www.instagram.com/p/DhI2oEDlmAJ/",
+      "published_at": "2026-12-19T17:22:12.407Z"
     },
     {
       "id": "en-th-s-trust",
@@ -2774,7 +2777,10 @@
       "type": "TEXT",
       "caption": "Would you run an AI-made ad for your brand?\n\n1 — yes, already do\n2 — yes, if it looks real\n3 — not yet\n\nReply with a number — and tell me why.",
       "publish_at": "2026-12-19T17:12:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18208700047328318",
+      "permalink": "https://www.threads.com/@artega.videodesigner/post/DhI2qA7HYP0",
+      "published_at": "2026-12-19T17:22:25.824Z"
     },
     {
       "id": "en-ig-s-pod-jewelry",
@@ -6698,7 +6704,10 @@
       "cover": "assets/social/reels-2026-12/superhero-gift-ru.jpg",
       "caption": "ИИ-реклама парфюма, которую никто не снимал: супергерой пролетает над ночной Москвой и дарит подарок 🎁\nВ финале — флакон на мраморе, как в настоящей рекламе. Ни костюма, ни полёта, ни съёмочной группы: это ИИ-видео с моим лицом.\n\nКому бы вы подарили такой ролик? Пишите 👇\nВидео сделано ИИ. Фанатская фантазия, не связана с правообладателями и брендами.\n\n#иивидео #нейросеть #ииреклама #aivideo #новыйгод",
       "publish_at": "2026-12-19T17:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "17999979687067007",
+      "permalink": "https://www.instagram.com/reel/DhI2sxFCY7D/",
+      "published_at": "2026-12-19T17:23:10.550Z"
     },
     {
       "id": "yt-ru-superhero-gift",
@@ -6716,8 +6725,11 @@
         "новый год"
       ],
       "publish_at": "2026-12-19T16:05:00Z",
-      "status": "scheduled",
-      "thumbnail": "assets/social/reels-2026-12/superhero-gift-ru.jpg"
+      "status": "published",
+      "thumbnail": "assets/social/reels-2026-12/superhero-gift-ru.jpg",
+      "media_id": "Q1P78qcko7I",
+      "permalink": "https://www.youtube.com/shorts/Q1P78qcko7I",
+      "published_at": "2026-12-19T17:23:15.529Z"
     },
     {
       "id": "en-ig-reel-superhero-gift",
