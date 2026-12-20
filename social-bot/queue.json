@@ -3877,7 +3877,10 @@
       "media": "assets/social/stories/1220-am-sovet-angl.jpg",
       "caption": "",
       "publish_at": "2026-12-20T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18125729674990985",
+      "permalink": "https://www.instagram.com/stories/salammotion/4056094205629395614",
+      "published_at": "2026-12-20T05:22:17.944Z"
     },
     {
       "id": "story-1220-pm-angl",
@@ -4296,7 +4299,10 @@
       "type": "TEXT",
       "caption": "Пишете промпты по-русски?\n\nБольшинство видеомоделей лучше понимают английский. Описание кадра — по-английски, а реплику героя — на языке, на котором он говорит.\n\nПример: Dialogue: «Ваш капучино».",
       "publish_at": "2026-12-20T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18024078599963596",
+      "permalink": "https://www.threads.com/@art_motion909/post/DhKJEOIDqEL",
+      "published_at": "2026-12-20T05:22:32.601Z"
     },
     {
       "id": "th-1221-text",
