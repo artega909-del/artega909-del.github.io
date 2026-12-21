@@ -3918,7 +3918,10 @@
       "media": "assets/social/stories/1221-am-sovet-otrazheniya.jpg",
       "caption": "",
       "publish_at": "2026-12-21T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18130272302473544",
+      "permalink": "https://www.instagram.com/stories/salammotion/4056818930518162067",
+      "published_at": "2026-12-21T05:22:11.982Z"
     },
     {
       "id": "story-1221-pm-startovyj",
@@ -4329,7 +4332,10 @@
       "type": "TEXT",
       "caption": "Стартовый кадр для товара — 4 части:\n1. товар первым словом\n2. на чём стоит\n3. один свет с направлением\n4. пустое место сверху\n\nПотом этот кадр оживляете в видео. Какой у вас товар?",
       "publish_at": "2026-12-21T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "17964725451275275",
+      "permalink": "https://www.threads.com/@art_motion909/post/DhMt2QXDRgQ",
+      "published_at": "2026-12-21T05:22:23.704Z"
     },
     {
       "id": "th-1222-text",
