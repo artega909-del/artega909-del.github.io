@@ -2830,7 +2830,10 @@
       "media": "assets/social/en-s-one-music/01.jpg",
       "caption": "One music at a time 💡\nIf your clip has its own sound, your music goes quiet underneath. Two tracks at once feel like chaos.\n\nBad: \"music + the clip's own soundtrack at full volume\"\nBetter: \"one track; clip sound soft underneath\"\n\nWhat's your rule? Reply.\n\n#aivideo #promptengineering #aifilmmaking #contentcreator #aitips",
       "publish_at": "2026-12-21T17:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18657397816062024",
+      "permalink": "https://www.instagram.com/p/DhOAUoZD0-n/",
+      "published_at": "2026-12-21T17:23:12.408Z"
     },
     {
       "id": "en-th-s-one-music",
@@ -2840,7 +2843,10 @@
       "type": "TEXT",
       "caption": "One music at a time\n\nIf your clip has its own sound, your music goes quiet underneath. Two tracks at once feel like chaos.\n\nBad: \"music + the clip's own soundtrack at full volume\"\nBetter: \"one track; clip sound soft underneath\"",
       "publish_at": "2026-12-21T17:12:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "17899463655434992",
+      "permalink": "https://www.threads.com/@artega.videodesigner/post/DhOAXH0Ae5C",
+      "published_at": "2026-12-21T17:23:19.200Z"
     },
     {
       "id": "yt-test-flowers-ru",
@@ -6811,7 +6817,10 @@
       "cover": "assets/social/reels-2026-12/rain-scooter-ru.jpg",
       "caption": "Мультфильм, созданный нейросетью: дождь, мопед и мы в стиле старого аниме 🌧️\nВсего семь секунд, а настроение на весь день. Ни художника, ни аниматора — это ИИ-видео с нашими лицами.\n\nСохраните, если тоже хотите мультфильм про себя 📌\nВидео сделано ИИ.\n\n#иивидео #нейросеть #мультфильм #aivideo #аниме",
       "publish_at": "2026-12-21T17:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18028438628945070",
+      "permalink": "https://www.instagram.com/reel/DhOAdzsJ27Q/",
+      "published_at": "2026-12-21T17:24:35.713Z"
     },
     {
       "id": "yt-ru-rain-scooter",
@@ -6829,8 +6838,11 @@
         "ai animation"
       ],
       "publish_at": "2026-12-21T16:05:00Z",
-      "status": "scheduled",
-      "thumbnail": "assets/social/reels-2026-12/rain-scooter-ru.jpg"
+      "status": "published",
+      "thumbnail": "assets/social/reels-2026-12/rain-scooter-ru.jpg",
+      "media_id": "uSEelv8Hdgo",
+      "permalink": "https://www.youtube.com/shorts/uSEelv8Hdgo",
+      "published_at": "2026-12-21T17:24:41.302Z"
     },
     {
       "id": "en-ig-reel-rain-scooter",
