@@ -3959,7 +3959,10 @@
       "media": "assets/social/stories/1222-am-sovet-chasticy.jpg",
       "caption": "",
       "publish_at": "2026-12-22T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18106512833063995",
+      "permalink": "https://www.instagram.com/stories/salammotion/4057543592146481942",
+      "published_at": "2026-12-22T05:22:02.286Z"
     },
     {
       "id": "story-1222-pm-parfyum",
@@ -4362,7 +4365,10 @@
       "type": "TEXT",
       "caption": "Реклама парфюма — это про невидимое: запах нельзя показать.\n\nПоэтому показывают свет, стекло, каплю и лепестки. Медленно и в макро.\n\nЧто бы вы показали, чтобы передать запах?",
       "publish_at": "2026-12-22T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18129972379898816",
+      "permalink": "https://www.threads.com/@art_motion909/post/DhPSn_BEceJ",
+      "published_at": "2026-12-22T05:22:14.261Z"
     },
     {
       "id": "th-1223-text",
