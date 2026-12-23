@@ -10597,6 +10597,17 @@
       "repeat_of": "s1-sphinx",
       "publish_at": "2027-01-31T13:00:00Z",
       "status": "scheduled"
+    },
+    {
+      "id": "avatar-001-kabluk",
+      "brand": "salam",
+      "platform": "instagram",
+      "type": "REELS",
+      "media": "assets/social/avatar/kabluk.mp4",
+      "caption": "«Индивидуальный подход» пишут все. А каблук отвалился сейчас.\nСкиньте текст своей вывески или рекламы, самые интересные разберу в следующих роликах.\n\nМастерская придумана, ведущий и кадры сделаны ИИ.\n\n#маркетинг #копирайтинг #малыйбизнес #реклама",
+      "cover_ms": 2300,
+      "publish_at": "2026-12-24T17:00:00Z",
+      "status": "scheduled"
     }
   ]
 }
