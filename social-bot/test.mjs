@@ -842,4 +842,25 @@ console.log('ok 34 тренды, SEO и обложки');
 }
 console.log('ok 35 повтор ролика с новым хуком');
 
+// 36. отметка об ИИ в Instagram: стоит по умолчанию, у карусели только на общем контейнере, снимается через ai: false,
+// а если Instagram её не принял — пост выходит без неё и только один раз
+{
+  const send = async (item, reject) => {
+    const calls = []; let n = 0; const st = { polls: 1 };
+    const h = (m, u, p) => {
+      if (m === 'POST' && u.pathname.endsWith('/1784/media')) return reject && p.is_ai_generated ? { status: 400, json: { error: { code: 100, message: 'Invalid parameter is_ai_generated' } } } : { status: 200, json: { id: 'C' + (item.type === 'CAROUSEL' ? 'H' + (++n) : '1') } };
+      if (/\/CH\d$/.test(u.pathname)) return { status: 200, json: { status_code: 'FINISHED' } };
+      return okInstagram(st)(m, u, p);
+    };
+    const q = await writeQueue([item], 'q-ai.json'); await run('publish', q, fakeFetch(h, calls));
+    assert.equal((await readPosts(q))[0].status, 'published'); assert.equal(calls.filter(c => c.url.endsWith('/media_publish')).length, 1);
+    return calls.filter(c => c.method === 'POST' && c.url.endsWith('/1784/media')).map(c => c.params.is_ai_generated);
+  };
+  assert.deepEqual(await send(post()), ['true']);
+  assert.deepEqual(await send(post({ ai: false })), [undefined]);
+  assert.deepEqual(await send(post({ type: 'CAROUSEL', media: ['assets/c/01.jpg', 'assets/c/02.jpg'] })), [undefined, undefined, 'true']);
+  assert.deepEqual(await send(post(), true), ['true', undefined]);
+  console.log('ok 36 отметка об ИИ в Instagram');
+}
+
 console.log('\nВсе проверки пройдены');
