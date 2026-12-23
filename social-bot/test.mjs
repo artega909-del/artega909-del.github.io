@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { mkdtemp, readFile, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { main, mediaUrl, validate } from './publish.mjs';
 
 const TOKEN = 'EAAtest-SECRET-token-123';
@@ -781,7 +782,7 @@ console.log('ok 33 обложка Reels');
     { id: 'y1', platform: 'youtube', type: 'SHORT', status: 'published', media_id: 'Y1', publish_at: '2026-12-05T16:05:00Z', title: 'Шорт #shorts' },
     { id: 'old', platform: 'instagram', type: 'REELS', status: 'published', media_id: 'M0', publish_at: '2026-01-01T00:00:00Z', caption: 'старый' },
   ] }));
-  const jpg = await readFile(path.join(path.dirname(new URL(import.meta.url).pathname), 'design', 'logo.png'));
+  const jpg = await readFile(path.join(path.dirname(fileURLToPath(import.meta.url)), 'design', 'logo.png'));
   const seen = [];
   const f = async (url, init = {}) => {
     const u = new URL(url); seen.push(u.host + u.pathname);
