@@ -233,7 +233,16 @@ async function publishOne(item, ctx) {
     params.media_type = 'CAROUSEL'; params.children = children.join(',');
   } else params.image_url = url;
 
-  const created = await api.call('POST', `/${igId}/media`, params);
+  // Отметка «Информация об ИИ»: без неё Instagram не рекомендует реалистичные ИИ-посты неподписчикам (с 02.12.2026).
+  // У карусели — только на общем контейнере. Настоящая съёмка: "ai": false в записи.
+  if (item.ai !== false) params.is_ai_generated = 'true';
+  let created;
+  try { created = await api.call('POST', `/${igId}/media`, params); }
+  catch (e) {
+    if (!params.is_ai_generated || !/is_ai_generated/i.test(e.message)) throw e;
+    ctx.log(`⚠️  ${item.id}: Instagram не принял отметку об ИИ (${e.message}), публикую без неё`);
+    delete params.is_ai_generated; created = await api.call('POST', `/${igId}/media`, params);
+  }
   if (item.localFile) await uploadResumable(created, item.localFile, ctx);
   await waitReady(created.id);
   const pub = await api.call('POST', `/${igId}/media_publish`, { creation_id: created.id });
