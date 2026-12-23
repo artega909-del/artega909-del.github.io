@@ -3988,7 +3988,10 @@
       "media": "assets/social/stories/1223-am-sovet-sneg.jpg",
       "caption": "",
       "publish_at": "2026-12-23T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18663124921008677",
+      "permalink": "https://www.instagram.com/stories/salammotion/4058457490831790616",
+      "published_at": "2026-12-23T11:37:42.816Z"
     },
     {
       "id": "story-1223-pm-novyj-god",
@@ -4383,7 +4386,10 @@
       "type": "TEXT",
       "caption": "До Нового года — неделя. Пять роликов, которые малый бизнес может сделать без съёмки:\n— кофейня: латте и снег за окном\n— подарки: коробка открывается сама\n— салон: праздничная укладка\n— ресторан: стол накрывается сам\n— доставка: курьер в снегу",
       "publish_at": "2026-12-23T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18137150542836085",
+      "permalink": "https://www.threads.com/@art_motion909/post/DhSiaYPIJAs",
+      "published_at": "2026-12-23T11:37:56.133Z"
     },
     {
       "id": "th-1224-text",
@@ -6897,7 +6903,11 @@
       "media": "assets/social/reels-2026-12/autumn-road-intro-ru.mp4",
       "caption": "Нейросеть превратила нас в героев мультфильма: кабриолет, красные клёны и сон на плече 🍁\nСелфи, чипсы, дорога в осень — мультфильм, который никто не рисовал. Это ИИ-видео с нашими лицами.\n\nОтметьте того, с кем поехали бы так же 👇\nВидео сделано ИИ. Не реклама брендов.\n\n#иивидео #нейросеть #мультфильм #aivideo #осень",
       "publish_at": "2026-12-23T08:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "note": "черновик во «Входящих» TikTok: откройте уведомление, вставьте подпись из caption и нажмите «Опубликовать»",
+      "media_id": "v_inbox_file~v2.7722461916974860295",
+      "permalink": null,
+      "published_at": "2026-12-23T11:38:28.206Z"
     },
     {
       "id": "reel-ru-autumn-road",
