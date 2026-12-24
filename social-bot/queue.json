@@ -10768,6 +10768,545 @@
       "caption": "Хлопья в рекламе часто заливают клеем. В молоке они быстро размокнут, а на клее лежат сухие и красивые хоть весь день.\n\nЧто ещё в рекламе ненастоящее? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#реклама #еда #съёмка #интересныефакты",
       "publish_at": "2026-12-27T08:00:00Z",
       "status": "scheduled"
+    },
+    {
+      "id": "avatar-006-telega",
+      "brand": "salam",
+      "platform": "instagram",
+      "type": "REELS",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/telega.mp4",
+      "caption": "Корзина тяжёлая, и ты быстро идёшь на кассу. А большую тележку легко катить, и ты берёшь ещё.\n\nА ты зачем зашёл и с чем вышел? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#магазин #покупки #маркетинг #интересныефакты",
+      "cover_ms": 5400,
+      "publish_at": "2026-12-28T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "yt-avatar-006-telega",
+      "brand": "salam",
+      "platform": "youtube",
+      "type": "SHORT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/telega.mp4",
+      "title": "Почему тележка в магазине такая большая #shorts",
+      "caption": "Корзина тяжёлая, и ты быстро идёшь на кассу. А большую тележку легко катить, и ты берёшь ещё.\n\nА ты зачем зашёл и с чем вышел? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "tags": [
+        "реклама",
+        "магазин",
+        "покупки",
+        "маркетинг",
+        "интересные факты"
+      ],
+      "publish_at": "2026-12-28T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "th-avatar-006-telega",
+      "brand": "salam",
+      "platform": "threads",
+      "type": "VIDEO",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/telega.mp4",
+      "caption": "Корзина тяжёлая, и ты быстро идёшь на кассу. А большую тележку легко катить, и ты берёшь ещё.\n\nА ты зачем зашёл и с чем вышел? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "publish_at": "2026-12-28T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-avatar-006-telega",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/telega.mp4",
+      "caption": "Корзина тяжёлая, и ты быстро идёшь на кассу. А большую тележку легко катить, и ты берёшь ещё.\n\nА ты зачем зашёл и с чем вышел? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#магазин #покупки #маркетинг #интересныефакты",
+      "publish_at": "2026-12-28T08:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "avatar-007-cena",
+      "brand": "salam",
+      "platform": "instagram",
+      "type": "REELS",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/cena.mp4",
+      "caption": "Сто и девяносто девять отличаются на одну монету, а кажется, что намного дешевле. Мы читаем слева направо, и первая цифра решает.\n\nКакая цена обманула тебя? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#цена #покупки #маркетинг #интересныефакты",
+      "cover_ms": 1500,
+      "publish_at": "2026-12-29T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "yt-avatar-007-cena",
+      "brand": "salam",
+      "platform": "youtube",
+      "type": "SHORT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/cena.mp4",
+      "title": "Почему цена 99, а не 100 #shorts",
+      "caption": "Сто и девяносто девять отличаются на одну монету, а кажется, что намного дешевле. Мы читаем слева направо, и первая цифра решает.\n\nКакая цена обманула тебя? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "tags": [
+        "цена",
+        "скидки",
+        "магазин",
+        "маркетинг",
+        "интересные факты"
+      ],
+      "publish_at": "2026-12-29T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "th-avatar-007-cena",
+      "brand": "salam",
+      "platform": "threads",
+      "type": "VIDEO",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/cena.mp4",
+      "caption": "Сто и девяносто девять отличаются на одну монету, а кажется, что намного дешевле. Мы читаем слева направо, и первая цифра решает.\n\nКакая цена обманула тебя? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "publish_at": "2026-12-29T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-avatar-007-cena",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/cena.mp4",
+      "caption": "Сто и девяносто девять отличаются на одну монету, а кажется, что намного дешевле. Мы читаем слева направо, и первая цифра решает.\n\nКакая цена обманула тебя? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#цена #покупки #маркетинг #интересныефакты",
+      "publish_at": "2026-12-29T08:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "avatar-008-kivi",
+      "brand": "salam",
+      "platform": "instagram",
+      "type": "REELS",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/kivi.mp4",
+      "caption": "Раньше киви звали китайским крыжовником. В 1959 году продавцы поменяли название, и фрукт узнал весь мир.\n\nКак бы ты назвал картошку, чтобы её брали дороже? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#киви #фрукты #маркетинг #интересныефакты",
+      "cover_ms": 1500,
+      "publish_at": "2026-12-30T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "yt-avatar-008-kivi",
+      "brand": "salam",
+      "platform": "youtube",
+      "type": "SHORT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/kivi.mp4",
+      "title": "Как киви назывался раньше #shorts",
+      "caption": "Раньше киви звали китайским крыжовником. В 1959 году продавцы поменяли название, и фрукт узнал весь мир.\n\nКак бы ты назвал картошку, чтобы её брали дороже? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "tags": [
+        "киви",
+        "фрукты",
+        "маркетинг",
+        "названия",
+        "интересные факты"
+      ],
+      "publish_at": "2026-12-30T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "th-avatar-008-kivi",
+      "brand": "salam",
+      "platform": "threads",
+      "type": "VIDEO",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/kivi.mp4",
+      "caption": "Раньше киви звали китайским крыжовником. В 1959 году продавцы поменяли название, и фрукт узнал весь мир.\n\nКак бы ты назвал картошку, чтобы её брали дороже? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "publish_at": "2026-12-30T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-avatar-008-kivi",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/kivi.mp4",
+      "caption": "Раньше киви звали китайским крыжовником. В 1959 году продавцы поменяли название, и фрукт узнал весь мир.\n\nКак бы ты назвал картошку, чтобы её брали дороже? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#киви #фрукты #маркетинг #интересныефакты",
+      "publish_at": "2026-12-30T08:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "avatar-009-morkov",
+      "brand": "salam",
+      "platform": "instagram",
+      "type": "REELS",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/morkov.mp4",
+      "caption": "Ешь морковку, будешь видеть в темноте. Так во время войны объясняли успехи британских лётчиков, чтобы не выдать радар.\n\nЧто ещё тебе в детстве говорили про еду? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#морковь #мифы #история #интересныефакты",
+      "cover_ms": 1500,
+      "publish_at": "2026-12-31T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "yt-avatar-009-morkov",
+      "brand": "salam",
+      "platform": "youtube",
+      "type": "SHORT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/morkov.mp4",
+      "title": "Морковь и зрение: откуда взялась эта история #shorts",
+      "caption": "Ешь морковку, будешь видеть в темноте. Так во время войны объясняли успехи британских лётчиков, чтобы не выдать радар.\n\nЧто ещё тебе в детстве говорили про еду? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "tags": [
+        "морковь",
+        "зрение",
+        "мифы о еде",
+        "история",
+        "интересные факты"
+      ],
+      "publish_at": "2026-12-31T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "th-avatar-009-morkov",
+      "brand": "salam",
+      "platform": "threads",
+      "type": "VIDEO",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/morkov.mp4",
+      "caption": "Ешь морковку, будешь видеть в темноте. Так во время войны объясняли успехи британских лётчиков, чтобы не выдать радар.\n\nЧто ещё тебе в детстве говорили про еду? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "publish_at": "2026-12-31T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-avatar-009-morkov",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/morkov.mp4",
+      "caption": "Ешь морковку, будешь видеть в темноте. Так во время войны объясняли успехи британских лётчиков, чтобы не выдать радар.\n\nЧто ещё тебе в детстве говорили про еду? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#морковь #мифы #история #интересныефакты",
+      "publish_at": "2026-12-31T08:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "avatar-010-morozhenoe",
+      "brand": "salam",
+      "platform": "instagram",
+      "type": "REELS",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/morozhenoe.mp4",
+      "caption": "Настоящее мороженое под лампами течёт за минуты. Поэтому для съёмки часто берут картофельное пюре и красят.\n\nТы бы отличил? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#мороженое #реклама #съёмка #интересныефакты",
+      "cover_ms": 1500,
+      "publish_at": "2027-01-01T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "yt-avatar-010-morozhenoe",
+      "brand": "salam",
+      "platform": "youtube",
+      "type": "SHORT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/morozhenoe.mp4",
+      "title": "Это мороженое не тает. Оно из картошки #shorts",
+      "caption": "Настоящее мороженое под лампами течёт за минуты. Поэтому для съёмки часто берут картофельное пюре и красят.\n\nТы бы отличил? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "tags": [
+        "мороженое",
+        "еда в рекламе",
+        "фуд стайлинг",
+        "съёмка еды",
+        "интересные факты"
+      ],
+      "publish_at": "2027-01-01T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "th-avatar-010-morozhenoe",
+      "brand": "salam",
+      "platform": "threads",
+      "type": "VIDEO",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/morozhenoe.mp4",
+      "caption": "Настоящее мороженое под лампами течёт за минуты. Поэтому для съёмки часто берут картофельное пюре и красят.\n\nТы бы отличил? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "publish_at": "2027-01-01T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-avatar-010-morozhenoe",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/morozhenoe.mp4",
+      "caption": "Настоящее мороженое под лампами течёт за минуты. Поэтому для съёмки часто берут картофельное пюре и красят.\n\nТы бы отличил? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#мороженое #реклама #съёмка #интересныефакты",
+      "publish_at": "2027-01-01T08:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "avatar-011-zavtrak",
+      "brand": "salam",
+      "platform": "instagram",
+      "type": "REELS",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/zavtrak.mp4",
+      "caption": "В двадцатые годы бекон брали плохо. Продавец нанял специалиста по рекламе, тот опросил врачей, и газеты написали: врачи за яичницу с беконом.\n\nА что на завтрак у тебя? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#завтрак #яичница #реклама #интересныефакты",
+      "cover_ms": 1500,
+      "publish_at": "2027-01-02T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "yt-avatar-011-zavtrak",
+      "brand": "salam",
+      "platform": "youtube",
+      "type": "SHORT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/zavtrak.mp4",
+      "title": "Кто посоветовал тебе яичницу с беконом #shorts",
+      "caption": "В двадцатые годы бекон брали плохо. Продавец нанял специалиста по рекламе, тот опросил врачей, и газеты написали: врачи за яичницу с беконом.\n\nА что на завтрак у тебя? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "tags": [
+        "завтрак",
+        "яичница",
+        "бекон",
+        "реклама",
+        "интересные факты"
+      ],
+      "publish_at": "2027-01-02T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "th-avatar-011-zavtrak",
+      "brand": "salam",
+      "platform": "threads",
+      "type": "VIDEO",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/zavtrak.mp4",
+      "caption": "В двадцатые годы бекон брали плохо. Продавец нанял специалиста по рекламе, тот опросил врачей, и газеты написали: врачи за яичницу с беконом.\n\nА что на завтрак у тебя? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "publish_at": "2027-01-02T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-avatar-011-zavtrak",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/zavtrak.mp4",
+      "caption": "В двадцатые годы бекон брали плохо. Продавец нанял специалиста по рекламе, тот опросил врачей, и газеты написали: врачи за яичницу с беконом.\n\nА что на завтрак у тебя? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#завтрак #яичница #реклама #интересныефакты",
+      "publish_at": "2027-01-02T08:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "avatar-012-kolco",
+      "brand": "salam",
+      "platform": "instagram",
+      "type": "REELS",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/kolco.mp4",
+      "caption": "Кольцо с бриллиантом на помолвку кажется древней традицией. Массовой её сделала реклама, которая началась в 1938 году.\n\nКакая традиция тебе кажется рекламой? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#кольцо #помолвка #реклама #интересныефакты",
+      "cover_ms": 1500,
+      "publish_at": "2027-01-03T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "yt-avatar-012-kolco",
+      "brand": "salam",
+      "platform": "youtube",
+      "type": "SHORT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/kolco.mp4",
+      "title": "Кольцо с бриллиантом: традиция или реклама? #shorts",
+      "caption": "Кольцо с бриллиантом на помолвку кажется древней традицией. Массовой её сделала реклама, которая началась в 1938 году.\n\nКакая традиция тебе кажется рекламой? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "tags": [
+        "кольцо",
+        "помолвка",
+        "бриллиант",
+        "реклама",
+        "интересные факты"
+      ],
+      "publish_at": "2027-01-03T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "th-avatar-012-kolco",
+      "brand": "salam",
+      "platform": "threads",
+      "type": "VIDEO",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/kolco.mp4",
+      "caption": "Кольцо с бриллиантом на помолвку кажется древней традицией. Массовой её сделала реклама, которая началась в 1938 году.\n\nКакая традиция тебе кажется рекламой? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "publish_at": "2027-01-03T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-avatar-012-kolco",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/kolco.mp4",
+      "caption": "Кольцо с бриллиантом на помолвку кажется древней традицией. Массовой её сделала реклама, которая началась в 1938 году.\n\nКакая традиция тебе кажется рекламой? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#кольцо #помолвка #реклама #интересныефакты",
+      "publish_at": "2027-01-03T08:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "avatar-013-hrust",
+      "brand": "salam",
+      "platform": "instagram",
+      "type": "REELS",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/hrust.mp4",
+      "caption": "Учёные делали хруст в наушниках громче, и людям казалось, что чипсы свежее. Менялся только звук.\n\nЗахотелось чипсов? Пиши в комментарии, честно.\n\nВедущий и кадры созданы ИИ.\n\n#чипсы #звук #реклама #интересныефакты",
+      "cover_ms": 800,
+      "publish_at": "2027-01-04T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "yt-avatar-013-hrust",
+      "brand": "salam",
+      "platform": "youtube",
+      "type": "SHORT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/hrust.mp4",
+      "title": "Почему в рекламе чипсы так хрустят #shorts",
+      "caption": "Учёные делали хруст в наушниках громче, и людям казалось, что чипсы свежее. Менялся только звук.\n\nЗахотелось чипсов? Пиши в комментарии, честно.\n\nВедущий и кадры созданы ИИ.",
+      "tags": [
+        "чипсы",
+        "хруст",
+        "реклама",
+        "звук",
+        "интересные факты"
+      ],
+      "publish_at": "2027-01-04T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "th-avatar-013-hrust",
+      "brand": "salam",
+      "platform": "threads",
+      "type": "VIDEO",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/hrust.mp4",
+      "caption": "Учёные делали хруст в наушниках громче, и людям казалось, что чипсы свежее. Менялся только звук.\n\nЗахотелось чипсов? Пиши в комментарии, честно.\n\nВедущий и кадры созданы ИИ.",
+      "publish_at": "2027-01-04T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-avatar-013-hrust",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/hrust.mp4",
+      "caption": "Учёные делали хруст в наушниках громче, и людям казалось, что чипсы свежее. Менялся только звук.\n\nЗахотелось чипсов? Пиши в комментарии, честно.\n\nВедущий и кадры созданы ИИ.\n\n#чипсы #звук #реклама #интересныефакты",
+      "publish_at": "2027-01-04T08:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "avatar-014-dver",
+      "brand": "salam",
+      "platform": "instagram",
+      "type": "REELS",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/dver.mp4",
+      "caption": "Глухой и мягкий хлопок двери кажется дорогим, звонкий и жестяной дешёвым. Поэтому инженеры подбирают резинки, замок и металл.\n\nКак хлопает твоя? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#авто #машина #звук #интересныефакты",
+      "cover_ms": 700,
+      "publish_at": "2027-01-05T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "yt-avatar-014-dver",
+      "brand": "salam",
+      "platform": "youtube",
+      "type": "SHORT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/dver.mp4",
+      "title": "Звук двери машины придумали инженеры #shorts",
+      "caption": "Глухой и мягкий хлопок двери кажется дорогим, звонкий и жестяной дешёвым. Поэтому инженеры подбирают резинки, замок и металл.\n\nКак хлопает твоя? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "tags": [
+        "машина",
+        "дверь машины",
+        "звук",
+        "авто",
+        "интересные факты"
+      ],
+      "publish_at": "2027-01-05T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "th-avatar-014-dver",
+      "brand": "salam",
+      "platform": "threads",
+      "type": "VIDEO",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/dver.mp4",
+      "caption": "Глухой и мягкий хлопок двери кажется дорогим, звонкий и жестяной дешёвым. Поэтому инженеры подбирают резинки, замок и металл.\n\nКак хлопает твоя? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "publish_at": "2027-01-05T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-avatar-014-dver",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/dver.mp4",
+      "caption": "Глухой и мягкий хлопок двери кажется дорогим, звонкий и жестяной дешёвым. Поэтому инженеры подбирают резинки, замок и металл.\n\nКак хлопает твоя? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#авто #машина #звук #интересныефакты",
+      "publish_at": "2027-01-05T08:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "avatar-015-zapah",
+      "brand": "salam",
+      "platform": "instagram",
+      "type": "REELS",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/zapah.mp4",
+      "caption": "Жидкость для рта сто лет назад продавалась плохо. Тогда взяли редкое медицинское слово и напугали: от тебя пахнет, а друзья молчат.\n\nЧем реклама пугает тебя? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#реклама #маркетинг #история #интересныефакты",
+      "cover_ms": 1500,
+      "publish_at": "2027-01-06T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "yt-avatar-015-zapah",
+      "brand": "salam",
+      "platform": "youtube",
+      "type": "SHORT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/zapah.mp4",
+      "title": "Как реклама научила стыдиться запаха изо рта #shorts",
+      "caption": "Жидкость для рта сто лет назад продавалась плохо. Тогда взяли редкое медицинское слово и напугали: от тебя пахнет, а друзья молчат.\n\nЧем реклама пугает тебя? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "tags": [
+        "реклама",
+        "история рекламы",
+        "маркетинг",
+        "психология",
+        "интересные факты"
+      ],
+      "publish_at": "2027-01-06T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "th-avatar-015-zapah",
+      "brand": "salam",
+      "platform": "threads",
+      "type": "VIDEO",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/zapah.mp4",
+      "caption": "Жидкость для рта сто лет назад продавалась плохо. Тогда взяли редкое медицинское слово и напугали: от тебя пахнет, а друзья молчат.\n\nЧем реклама пугает тебя? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "publish_at": "2027-01-06T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-avatar-015-zapah",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/zapah.mp4",
+      "caption": "Жидкость для рта сто лет назад продавалась плохо. Тогда взяли редкое медицинское слово и напугали: от тебя пахнет, а друзья молчат.\n\nЧем реклама пугает тебя? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#реклама #маркетинг #история #интересныефакты",
+      "publish_at": "2027-01-06T08:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "avatar-016-puzyri",
+      "brand": "salam",
+      "platform": "instagram",
+      "type": "REELS",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/puzyri.mp4",
+      "caption": "Пузырьки быстро лопаются, поэтому для съёмки в стакан могут капнуть средство для посуды. А лёд часто пластиковый.\n\nЧто ещё проверить? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#газировка #реклама #съёмка #интересныефакты",
+      "cover_ms": 1500,
+      "publish_at": "2027-01-07T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "yt-avatar-016-puzyri",
+      "brand": "salam",
+      "platform": "youtube",
+      "type": "SHORT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/puzyri.mp4",
+      "title": "Газировку из рекламы нельзя пить #shorts",
+      "caption": "Пузырьки быстро лопаются, поэтому для съёмки в стакан могут капнуть средство для посуды. А лёд часто пластиковый.\n\nЧто ещё проверить? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "tags": [
+        "газировка",
+        "еда в рекламе",
+        "фуд стайлинг",
+        "съёмка еды",
+        "интересные факты"
+      ],
+      "publish_at": "2027-01-07T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "th-avatar-016-puzyri",
+      "brand": "salam",
+      "platform": "threads",
+      "type": "VIDEO",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/puzyri.mp4",
+      "caption": "Пузырьки быстро лопаются, поэтому для съёмки в стакан могут капнуть средство для посуды. А лёд часто пластиковый.\n\nЧто ещё проверить? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.",
+      "publish_at": "2027-01-07T15:00:00Z",
+      "status": "scheduled"
+    },
+    {
+      "id": "tt-avatar-016-puzyri",
+      "brand": "salam",
+      "platform": "tiktok",
+      "type": "DRAFT",
+      "media": "https://github.com/artega909-del/artega909-del.github.io/releases/download/avatar-1/puzyri.mp4",
+      "caption": "Пузырьки быстро лопаются, поэтому для съёмки в стакан могут капнуть средство для посуды. А лёд часто пластиковый.\n\nЧто ещё проверить? Пиши в комментарии.\n\nВедущий и кадры созданы ИИ.\n\n#газировка #реклама #съёмка #интересныефакты",
+      "publish_at": "2027-01-07T08:00:00Z",
+      "status": "scheduled"
     }
   ]
 }
