@@ -4049,7 +4049,10 @@
       "media": "assets/social/stories/1225-am-sovet-bez-brendov.jpg",
       "caption": "",
       "publish_at": "2026-12-25T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "17877024777645145",
+      "permalink": "https://www.instagram.com/stories/salammotion/4059717902948485344",
+      "published_at": "2026-12-25T05:21:55.849Z"
     },
     {
       "id": "story-1225-pm-igrushka",
@@ -4428,7 +4431,10 @@
       "type": "TEXT",
       "caption": "Новогодний совет для промпта: снег — медленно.\n\nБыстрые снежинки в ИИ-видео похожи на помехи. «Soft snowflakes drifting slowly» — и кадр становится праздничным.",
       "publish_at": "2026-12-25T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18041349533672531",
+      "permalink": "https://www.threads.com/@art_motion909/post/DhXA_zZjnHs",
+      "published_at": "2026-12-25T05:22:08.924Z"
     },
     {
       "id": "th-1226-text",
