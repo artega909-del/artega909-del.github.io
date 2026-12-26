@@ -4078,7 +4078,10 @@
       "media": "assets/social/stories/1226-am-sovet-stop.jpg",
       "caption": "",
       "publish_at": "2026-12-26T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18124957400057625",
+      "permalink": "https://www.instagram.com/stories/salammotion/4060442673076339494",
+      "published_at": "2026-12-26T05:21:55.102Z"
     },
     {
       "id": "story-1226-pm-detejling",
@@ -4449,7 +4452,10 @@
       "type": "TEXT",
       "caption": "Детейлинг — идеальная ниша для ИИ-рекламы: всё решают отражения.\n\nВ промпте — тёмная студия и длинные полосы света сверху. Они отражаются в краске и показывают, как блестит машина.\n\nКакой бизнес показать в январе?",
       "publish_at": "2026-12-26T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18096883451228261",
+      "permalink": "https://www.threads.com/@art_motion909/post/DhZlypqEbxI",
+      "published_at": "2026-12-26T05:22:07.667Z"
     },
     {
       "id": "th-1227-text",
