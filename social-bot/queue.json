@@ -4107,7 +4107,10 @@
       "media": "assets/social/stories/1227-am-sovet-zhest.jpg",
       "caption": "",
       "publish_at": "2026-12-27T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "17995242696102547",
+      "permalink": "https://www.instagram.com/stories/salammotion/4061167393442880844",
+      "published_at": "2026-12-27T05:21:50.599Z"
     },
     {
       "id": "story-1227-pm-sekundy",
@@ -4470,7 +4473,10 @@
       "type": "TEXT",
       "caption": "Сколько действий в одном клипе?\n\n4–5 секунд — один жест.\n8 секунд — 2–3 действия по секундам.\nБольше — путаница. Лучше два клипа и склейка.",
       "publish_at": "2026-12-27T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18088383005406109",
+      "permalink": "https://www.threads.com/@art_motion909/post/DhcKk8ykbau",
+      "published_at": "2026-12-27T05:22:04.615Z"
     },
     {
       "id": "th-1228-text",
