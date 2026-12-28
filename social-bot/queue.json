@@ -4136,7 +4136,10 @@
       "media": "assets/social/stories/1228-am-sovet-detali.jpg",
       "caption": "",
       "publish_at": "2026-12-28T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18132496403290471",
+      "permalink": "https://www.instagram.com/stories/salammotion/4061892228699195284",
+      "published_at": "2026-12-28T05:21:58.016Z"
     },
     {
       "id": "story-1228-pm-podarki",
@@ -4491,7 +4494,10 @@
       "type": "TEXT",
       "caption": "Магазину подарков в декабре нужен один ролик: коробка, которая открывается сама.\n\nЛента развязывается, крышка поднимается, изнутри — тёплый свет. Пять клипов, двадцать секунд, без съёмки.",
       "publish_at": "2026-12-28T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "17998603512110082",
+      "permalink": "https://www.threads.com/@art_motion909/post/DhevYrFm_tE",
+      "published_at": "2026-12-28T05:22:11.103Z"
     },
     {
       "id": "th-1229-text",
