@@ -4165,7 +4165,10 @@
       "media": "assets/social/stories/1229-am-sovet-vzglyad.jpg",
       "caption": "",
       "publish_at": "2026-12-29T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18135186925833910",
+      "permalink": "https://www.instagram.com/stories/salammotion/4062617036844206211",
+      "published_at": "2026-12-29T05:22:00.712Z"
     },
     {
       "id": "story-1229-pm-nisha",
@@ -4512,7 +4515,10 @@
       "type": "TEXT",
       "caption": "Планируем январь. Для какого бизнеса расписать рекламу по секундам?\n1 — кофейня или ресторан\n2 — салон или одежда\n3 — недвижимость\n4 — свой вариант\n\nНапишите в ответах.",
       "publish_at": "2026-12-29T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18089594879719192",
+      "permalink": "https://www.threads.com/@art_motion909/post/DhhUL3-AFOG",
+      "published_at": "2026-12-29T05:22:05.741Z"
     },
     {
       "id": "th-1230-text",
