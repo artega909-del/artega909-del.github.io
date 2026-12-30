@@ -4194,7 +4194,10 @@
       "media": "assets/social/stories/1230-am-sovet-pauza.jpg",
       "caption": "",
       "publish_at": "2026-12-30T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "17989440741130515",
+      "permalink": "https://www.instagram.com/stories/salammotion/4063341747916584045",
+      "published_at": "2026-12-30T05:21:54.204Z"
     },
     {
       "id": "story-1230-pm-kakao",
@@ -4533,7 +4536,10 @@
       "type": "TEXT",
       "caption": "Последний промпт дня в этом году: какао у окна, за окном снег.\n\nДва света в кадре: тёплая лампа справа и холодный дневной свет из окна. Контраст тёплого и холодного делает кадр уютным.",
       "publish_at": "2026-12-30T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18186346555447895",
+      "permalink": "https://www.threads.com/@art_motion909/post/Dhj498-jpzE",
+      "published_at": "2026-12-30T05:22:00.792Z"
     },
     {
       "id": "th-1231-text",
