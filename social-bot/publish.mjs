@@ -353,7 +353,8 @@ export function ytClient({ fetchFn, clientId, clientSecret, refreshToken }) {
 
 async function publishYouTube(item, ctx) {
   const yt = ctx.yt;
-  const files = await checkFiles(item, ctx);
+  // ролик с заставкой (hook) собран в .render/ на диске, по ссылке его нет — проверять нечего
+  const files = await checkFiles(item.hook ? { media: undefined } : item, ctx);
   if (files.bad) return { skipped: `файл пока не доступен по ссылке (${files.bad.status}): ${files.bad.url}` };
   const title = item.title.trim();
   if (!item.repeat) { // защита от повтора: такое же название среди последних загрузок канала
@@ -370,6 +371,7 @@ async function publishYouTube(item, ctx) {
   // файл: из репозитория (бот работает в его копии), иначе скачиваем по ссылке
   let bytes = null;
   if (!/^https:\/\//i.test(item.media)) bytes = await readFile(path.join(ctx.repoRoot, item.media)).catch(() => null);
+  if (!bytes && item.hook) throw new Error('не найден собранный ролик с заставкой: ' + item.media);
   if (!bytes) { const r = await ctx.fetchFn(files.urls[0]); if (!r.ok) throw new Error(`не удалось скачать видео (${r.status})`); bytes = Buffer.from(await r.arrayBuffer()); }
   const privacy = item.privacy || 'public';
   const meta = { snippet: { title, description: item.caption || '', tags: item.tags || [], categoryId: item.category || '22' },

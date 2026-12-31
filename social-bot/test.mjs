@@ -840,6 +840,21 @@ console.log('ok 34 тренды, SEO и обложки');
   assert.ok(!calls.some(c => c.method === 'HEAD' && c.url.endsWith('base.mp4')), 'ссылку на исходник не проверяем — файл загружается напрямую');
   const saved = JSON.parse(await readFile(q, 'utf8')).posts[0];
   assert.equal(saved.media, 'assets/base.mp4', 'в очереди остаётся исходный ролик');
+  // YouTube: собранный ролик берётся с диска — по ссылке .render/ на сайте не существует (404)
+  const yCalls = [];
+  const yf = fakeFetch((m, u) => {
+    if (m === 'HEAD') return { status: u.pathname.includes('.render') ? 404 : 200 };
+    if (u.host === 'oauth2.googleapis.com') return { status: 200, json: { access_token: 'AT', expires_in: 3599 } };
+    if (u.pathname === '/youtube/v3/channels') return { status: 200, json: { items: [{ contentDetails: { relatedPlaylists: { uploads: 'UU1' } } }] } };
+    if (u.pathname === '/youtube/v3/playlistItems') return { status: 200, json: { items: [] } };
+    if (u.pathname === '/upload/youtube/v3/videos' && m === 'POST') return { status: 200, json: {}, headers: { location: 'https://www.googleapis.com/upload/youtube/v3/videos?upload_id=U1' } };
+    if (u.pathname === '/upload/youtube/v3/videos' && m === 'PUT') return { status: 200, json: { id: 'VID9', status: { privacyStatus: 'public' } } };
+    return okInstagram()(m, u, {});
+  }, yCalls);
+  const yq = await writeQueue([{ id: 'yh1', brand: 'salam', platform: 'youtube', type: 'SHORT', media: 'assets/base.mp4', title: 'Повтор', caption: 'x', hook: { overlay: 'assets/hook.png', trim: 0.5 }, publish_at: '2026-12-01T09:00:00Z', status: 'scheduled' }], 'hook-yt.json');
+  const ys = await main({ mode: 'publish', env: { ...env, REPO_ROOT: root, YOUTUBE_CLIENT_ID: 'cid', YOUTUBE_CLIENT_SECRET: 'cs', YOUTUBE_REFRESH_TOKEN: 'rt' }, fetchFn: yf, now: () => NOW, sleep: async () => {}, queuePath: yq, log: () => {} });
+  assert.deepEqual(ys.published, ['yh1'], 'повтор с заставкой выходит на YouTube');
+  assert.equal(yCalls.find(c => c.method === 'PUT').params.bytes, (await fs.stat(path.join(root, '.render/yh1.mp4'))).size, 'загружен именно собранный ролик');
 }
 console.log('ok 35 повтор ролика с новым хуком');
 
