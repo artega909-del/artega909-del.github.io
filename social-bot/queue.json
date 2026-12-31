@@ -5507,7 +5507,10 @@
       "media": "assets/social/en-s-last-2026/01.jpg",
       "caption": "Last post of 2026\n\nThank you for reading, saving and asking. Next year: more breakdowns, more niches, and honest AI — always labeled.\n\nHappy New Year! 🎉\n\n#founder #startup #aivideo #buildinpublic #salammotion",
       "publish_at": "2026-12-31T17:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18122818268275524",
+      "permalink": "https://www.instagram.com/p/DhnwLG7Das-/",
+      "published_at": "2026-12-31T17:22:10.107Z"
     },
     {
       "id": "en-th-s-last-2026",
@@ -5517,7 +5520,10 @@
       "type": "TEXT",
       "caption": "Last post of 2026\n\nThank you for reading, saving and asking. Next year: more breakdowns, more niches, and honest AI — always labeled.\n\nHappy New Year! 🎉",
       "publish_at": "2026-12-31T17:12:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "17967697761253920",
+      "permalink": "https://www.threads.com/@artega.videodesigner/post/DhnwMQCnmED",
+      "published_at": "2026-12-31T17:22:21.978Z"
     },
     {
       "id": "en-ig-s-pod-sparkler",
@@ -8892,7 +8898,7 @@
       "id": "reel-ru-superhero-gift-r2",
       "brand": "salam",
       "media": "assets/social/reels-2026-12/superhero-gift.mp4",
-      "status": "scheduled",
+      "status": "published",
       "repeat_of": "superhero-gift",
       "platform": "instagram",
       "type": "REELS",
@@ -8903,7 +8909,10 @@
       },
       "cover": "assets/social/repeats-2027-01/superhero-gift-r2-ru.jpg",
       "caption": "Последний ролик года — подарок, который никто не снимал 🎁\nСупергерой над ночной Москвой, флакон на мраморе в финале. Ни костюма, ни тросов, ни съёмочной группы: только ИИ-видео с моим лицом.\n\nКакой ролик про себя вы загадали бы на Новый год? 👇\nВидео сделано ИИ. Фанатская фантазия, не связана с правообладателями и брендами.\n\n#иивидео #нейросеть #новыйгод #ииреклама #aivideo",
-      "publish_at": "2026-12-31T17:00:00Z"
+      "publish_at": "2026-12-31T17:00:00Z",
+      "media_id": "17943498462127496",
+      "permalink": "https://www.instagram.com/reel/DhnwSPCxsJf/",
+      "published_at": "2026-12-31T17:23:32.499Z"
     },
     {
       "id": "en-ig-reel-superhero-gift-r2",
