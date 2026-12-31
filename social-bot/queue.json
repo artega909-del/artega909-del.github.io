@@ -8918,7 +8918,7 @@
       "id": "en-ig-reel-superhero-gift-r2",
       "brand": "salam",
       "media": "assets/social/reels-2026-12/superhero-gift.mp4",
-      "status": "scheduled",
+      "status": "published",
       "repeat_of": "superhero-gift",
       "account": "en",
       "platform": "instagram",
@@ -8930,7 +8930,10 @@
       },
       "cover": "assets/social/repeats-2027-01/superhero-gift-r2-en.jpg",
       "caption": "Last video of the year: a gift nobody filmed 🎁\nA superhero over snowy Moscow, a bottle on marble at the end. No suit, no wires, no crew — AI video with my face.\n\nWhat video of yourself would you wish for in the new year? 👇\nMade with AI. Fan fantasy, not affiliated with any studio or brand.\n\n#aivideo #aicommercial #newyear #holiday #creativeai",
-      "publish_at": "2026-12-31T21:10:00Z"
+      "publish_at": "2026-12-31T21:10:00Z",
+      "media_id": "18121120349109664",
+      "permalink": "https://www.instagram.com/reel/DhoPruKplB6/",
+      "published_at": "2026-12-31T21:57:54.158Z"
     },
     {
       "id": "tt-reel-g-class-r2",
