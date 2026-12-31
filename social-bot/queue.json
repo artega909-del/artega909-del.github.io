@@ -4223,7 +4223,10 @@
       "media": "assets/social/stories/1231-am-novyj-god.jpg",
       "caption": "",
       "publish_at": "2026-12-31T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18123669871996097",
+      "permalink": "https://www.instagram.com/stories/salammotion/4064066539627591047",
+      "published_at": "2026-12-31T05:21:54.902Z"
     },
     {
       "id": "story-1231-pm-itogi",
@@ -4554,7 +4557,10 @@
       "type": "TEXT",
       "caption": "Спасибо, что были с нами в 2026 году.\n\nЗа этот год Salam Motion стал победителем регионального этапа Startup World Cup в Ашхабаде, вышел в финал в Сан-Франциско и занял 2 место на AICA Awards.\n\nЧто разобрать в 2027? С наступающим!",
       "publish_at": "2026-12-31T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "17949341859385142",
+      "permalink": "https://www.threads.com/@art_motion909/post/Dhmdw5CnHjj",
+      "published_at": "2026-12-31T05:22:06.495Z"
     },
     {
       "id": "tt-phrase-restaurant",
