@@ -8897,7 +8897,7 @@
       "id": "yt-ru-superhero-gift-r2",
       "brand": "salam",
       "media": "assets/social/reels-2026-12/superhero-gift.mp4",
-      "status": "scheduled",
+      "status": "published",
       "repeat_of": "superhero-gift",
       "platform": "youtube",
       "type": "SHORT",
@@ -8916,7 +8916,10 @@
         "супергерой"
       ],
       "thumbnail": "assets/social/repeats-2027-01/superhero-gift-r2-ru.jpg",
-      "publish_at": "2026-12-31T16:05:00Z"
+      "publish_at": "2026-12-31T16:05:00Z",
+      "media_id": "r9O690jmTOI",
+      "permalink": "https://www.youtube.com/shorts/r9O690jmTOI",
+      "published_at": "2027-01-01T17:30:49.504Z"
     },
     {
       "id": "reel-ru-superhero-gift-r2",
