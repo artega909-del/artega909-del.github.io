@@ -7246,7 +7246,10 @@
       "media": "assets/social/stories/0101-am-pustaya-tret.jpg",
       "caption": "",
       "publish_at": "2027-01-01T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18359804302271959",
+      "permalink": "https://www.instagram.com/stories/salammotion/4064791338856440954",
+      "published_at": "2027-01-01T05:21:58.445Z"
     },
     {
       "id": "th-0101-text",
@@ -7255,7 +7258,10 @@
       "type": "TEXT",
       "caption": "С Новым годом!\n\nУ малого бизнеса каждый год одни и те же поводы для рекламы: 14 февраля, 23 февраля и 8 марта, Навруз, лето, Новый год.\n\nРаспишите их сейчас. Для каждого — одна фраза: что продаёте, для кого и какой момент показать.\n\nС какого начнёте?",
       "publish_at": "2027-01-01T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18127329535967529",
+      "permalink": "https://www.threads.com/@art_motion909/post/DhpCkQXEcbP",
+      "published_at": "2027-01-01T05:22:11.062Z"
     },
     {
       "id": "salam-051-reklama-na-god",
