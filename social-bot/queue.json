@@ -7316,7 +7316,10 @@
       "media": "assets/social/stories/0102-am-medlennyj-sneg.jpg",
       "caption": "",
       "publish_at": "2027-01-02T05:00:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18097764191215256",
+      "permalink": "https://www.instagram.com/stories/salammotion/4065516057897163393",
+      "published_at": "2027-01-02T05:21:51.879Z"
     },
     {
       "id": "th-0102-text",
@@ -7325,7 +7328,10 @@
       "type": "TEXT",
       "caption": "Промпт дня — чай в стеклянной чашке:\n\nClose-up: a clear glass cup on a dark wooden tray. 0-3s: amber tea pours in and fills it. 3-6s: steam rises and curls in warm backlight. 6-8s: the pour stops, the surface settles. Eye level, 85mm feel, static camera. Dark background. Clean unbranded frame.\n\nМеняйте детали под свой товар. 9:16, 8 секунд.",
       "publish_at": "2027-01-02T05:10:00Z",
-      "status": "scheduled"
+      "status": "published",
+      "media_id": "18195788506416685",
+      "permalink": "https://www.threads.com/@art_motion909/post/DhrnWVSEa3j",
+      "published_at": "2027-01-02T05:22:04.058Z"
     },
     {
       "id": "salam-052-prompt-dnya-chaj",
